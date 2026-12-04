@@ -904,7 +904,7 @@ uci.foreach(uciconf, ucipgrp, (cfg) => {
 		url: cfg.url,
 		interval: cfg.url ? durationToSecond(cfg.interval) ?? 600 : null,
 		timeout: cfg.url ? strToInt(cfg.timeout) || 5000 : null,
-		lazy: (cfg.lazy === '0') ? false : null,
+		lazy: (cfg.lazy === '0') ? false : true,
 		"expected-status": cfg.url ? cfg.expected_status || '204' : null,
 		"max-failed-times": cfg.url ? strToInt(cfg.max_failed_times) ?? 5 : null,
 		// General fields
@@ -937,15 +937,6 @@ uci.foreach(uciconf, uciprov, (cfg) => {
 			proxy: get_proxy(cfg.proxy),
 			"age-secret-key": cfg.age_private_key,
 			header: cfg.header ? json(cfg.header) : null,
-			/* Health fields */
-			"health-check": cfg.health_enable === '0' ? {enable: false} : {
-				enable: true,
-				url: cfg.health_url,
-				interval: durationToSecond(cfg.health_interval) ?? 600,
-				timeout: strToInt(cfg.health_timeout) || 5000,
-				lazy: (cfg.health_lazy === '0') ? false : null,
-				"expected-status": cfg.health_expected_status || '204'
-			},
 			/* Override fields */
 			override: {
 				"additional-prefix": cfg.override_prefix,
@@ -970,7 +961,16 @@ uci.foreach(uciconf, uciprov, (cfg) => {
 			filter: parse_filter(cfg.filter),
 			"exclude-filter": parse_filter(cfg.exclude_filter),
 			"exclude-type": parse_filter(cfg.exclude_type)
-		})
+		}),
+		/* Health fields */
+		"health-check": strToBool(cfg.health_enable) ? {
+			enable: true,
+			url: cfg.health_url,
+			interval: durationToSecond(cfg.health_interval) ?? 600,
+			timeout: strToInt(cfg.health_timeout) || 5000,
+			lazy: (cfg.health_lazy === '0') ? false : true,
+			"expected-status": cfg.health_expected_status || '204'
+		} : {enable: false},
 	};
 });
 /* Provider END */

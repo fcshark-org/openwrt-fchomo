@@ -212,6 +212,11 @@ function renderListeners(s, uciconfig, isClient) {
 	o.modalonly = true;
 
 	/* Sudoku fields */
+	o = s.taboption('field_general', form.ListValue, 'sudoku_version', _('Version'));
+	o.value('1', _('v1'));
+	o.value('2', _('v2'));
+	o.depends('type', 'sudoku');
+
 	const sudoku_keytypes = [
 		['sudoku-keypair', _('sudoku-keypair')],
 		['uuid', _('UUID')]
@@ -267,11 +272,48 @@ function renderListeners(s, uciconfig, isClient) {
 		return node;
 	}
 	o.rmempty = false;
-	o.depends('type', 'sudoku');
+	o.depends({type: 'sudoku', sudoku_version: '1'});
 	o.modalonly = true;
 
 	o = s.taboption('field_general', hm.CopyValue, 'sudoku_client_key', _('Client private key'));
-	o.depends('type', 'sudoku');
+	o.depends({type: 'sudoku', sudoku_version: '1'});
+	o.modalonly = true;
+
+	o = s.taboption('field_general', hm.GenValue, 'sudoku_server_privkey', _('Server private key'),
+		_('Sudoku v2 server private key.'));
+	o.password = true;
+	o.hm_options = {
+		type: 'sudoku-v2-keypair',
+		callback: function(result) {
+			return [
+				[this.option, result.private_key],
+				['sudoku_server_pubkey', result.public_key]
+			]
+		}
+	}
+	o.renderWidget = function(section_id, option_index, cfgvalue) {
+		let node = form.Value.prototype.renderWidget.apply(this, arguments);
+
+		(node.querySelector('.control-group') || node).appendChild(E('button', {
+			class: 'cbi-button cbi-button-add',
+			title: _('Generate'),
+			click: ui.createHandlerFn(this, hm.handleGenKey, section_id, this.hm_options || this.option)
+		}, [ _('Generate') ]));
+
+		return node;
+	}
+	o.rmempty = false;
+	o.depends({type: 'sudoku', sudoku_version: '2'});
+	o.modalonly = true;
+
+	o = s.taboption('field_general', hm.CopyValue, 'sudoku_server_pubkey', _('Server public key'));
+	o.depends({type: 'sudoku', sudoku_version: '2'});
+	o.modalonly = true;
+
+	o = s.taboption('field_general', form.DynamicList, 'sudoku_users', _('Users'));
+	o.placeholder = '<client-credential>[:<alias>]';
+	o.rmempty = false;
+	o.depends({type: 'sudoku', sudoku_version: '2'});
 	o.modalonly = true;
 
 	o = s.taboption('field_general', form.ListValue, 'sudoku_aead_method', _('Chipher'));
@@ -287,7 +329,7 @@ function renderListeners(s, uciconfig, isClient) {
 
 		return true;
 	}
-	o.depends('type', 'sudoku');
+	o.depends({type: 'sudoku', sudoku_version: '1'});
 	o.modalonly = true;
 
 	o = s.taboption('field_general', form.ListValue, 'sudoku_table_type', _('Obfuscate type'));
@@ -295,7 +337,7 @@ function renderListeners(s, uciconfig, isClient) {
 	o.value('prefer_entropy', _('Obfuscated as %s').format(_('Low-entropy data stream')));
 	o.value('up_ascii_down_entropy', _('UP: %s; DOWN: %s').format(_('ASCII data stream'), _('Low-entropy data stream')));
 	o.value('up_entropy_down_ascii', _('UP: %s; DOWN: %s').format(_('Low-entropy data stream'), _('ASCII data stream')));
-	o.depends('type', 'sudoku');
+	o.depends({type: 'sudoku', sudoku_version: '1'});
 	o.modalonly = true;
 
 	o = s.taboption('field_general', form.DynamicList, 'sudoku_custom_tables', _('Custom byte layout'),
@@ -312,54 +354,52 @@ function renderListeners(s, uciconfig, isClient) {
 		return node;
 	}
 	o.validate = hm.validateSudokuCustomTable;
-	o.depends({sudoku_table_type: /^(prefer_entropy|up_ascii_down_entropy|up_entropy_down_ascii)$/});
+	o.depends({sudoku_version: '1', sudoku_table_type: /^(prefer_entropy|up_ascii_down_entropy|up_entropy_down_ascii)$/});
 	o.modalonly = true;
 
-	o = s.taboption('field_general', form.RangeSliderValue, 'sudoku_padding_min', _('Minimum padding rate'));
-	o.datatype = 'and(uinteger, range(0, 100))';
-	o.default = 1;
-	o.min = 0;
-	o.max = 100;
-	o.step = 1;
-	o.calcunits = '%';
-	o.rmempty = false;
-	o.depends('type', 'sudoku');
-	o.modalonly = true;
-
-	o = s.taboption('field_general', form.RangeSliderValue, 'sudoku_padding_max', _('Maximum padding rate'));
-	o.datatype = 'and(uinteger, range(0, 100))';
-	o.default = 15;
-	o.min = 0;
-	o.max = 100;
-	o.step = 1;
-	o.calcunits = '%';
-	o.rmempty = false;
-	o.validate = function(section_id, value) {
-		const padding_min = this.section.getOption('sudoku_padding_min').formvalue(section_id);
-
-		if (value < padding_min)
-			return _('Expecting: %s').format(_('Maximum padding rate must be greater than or equal to the minimum padding rate.'));
-
-		return true;
-	}
-	o.depends('type', 'sudoku');
+	o = s.taboption('field_general', form.Value, 'sudoku_padding_rate', _('Padding rate'));
+	o.datatype = 'range(0, 1)';
+	o.placeholder = '0';
+	o.depends({type: 'sudoku', sudoku_version: /^(1|2)$/});
 	o.modalonly = true;
 
 	o = s.taboption('field_general', form.Value, 'sudoku_handshake_timeout', _('Handshake timeout'),
 		_('In seconds.'));
 	o.datatype = 'uinteger';
 	o.placeholder = 5;
-	o.depends('type', 'sudoku');
+	o.depends({type: 'sudoku', sudoku_version: '1'});
 	o.modalonly = true;
 
 	o = s.taboption('field_general', form.Flag, 'sudoku_enable_pure_downlink', _('Enable obfuscate for downlink'),
 		_('false = bandwidth optimized downlink; true = pure Sudoku downlink.'));
 	o.default = o.enabled;
-	o.depends('type', 'sudoku');
+	o.depends({type: 'sudoku', sudoku_version: '1'});
+	o.modalonly = true;
+
+	o = s.taboption('field_general', form.ListValue, 'sudoku_udp_mode', _('UDP mode'));
+	o.default = 'on';
+	o.value('on', _('UDP over native UDP/QUIC'));
+	o.value('off', _('UDP over TCP'));
+	o.value('force', _('TCP/UDP over native UDP/QUIC'));
+	o.depends({type: 'sudoku', sudoku_version: '2'});
 	o.modalonly = true;
 
 	o = s.taboption('field_general', form.Flag, 'sudoku_http_mask', _('HTTP mask'));
 	o.default = o.enabled;
+	o.validate = function(section_id, value) {
+		const widget = this.getUIElement(section_id).node.querySelector('input');
+		const udp_mode = this.section.getOption('sudoku_udp_mode').formvalue(section_id);
+
+		// Force disabled
+		if (udp_mode === 'force') {
+			widget.checked = false;
+			widget.disabled = true;
+		} else {
+			widget.disabled = false;
+		}
+
+		return true;
+	}
 	o.depends('type', 'sudoku');
 	o.modalonly = true;
 
@@ -370,11 +410,11 @@ function renderListeners(s, uciconfig, isClient) {
 	o.value('poll', _('poll') + ' - ' + _('CDN support'));
 	o.value('auto', _('Auto') + ' - ' + _('CDN support'));
 	o.value('ws', _('WebSocket') + ' - ' + _('CDN support'));
-	o.depends('sudoku_http_mask', '1');
+	o.depends({sudoku_version: '1', sudoku_http_mask: '1'});
 	o.modalonly = true;
 
 	o = s.taboption('field_general', form.Value, 'sudoku_path_root', _('HTTP root path'));
-	o.depends('sudoku_http_mask', '1');
+	o.depends({sudoku_version: '1', sudoku_http_mask: '1'});
 	o.modalonly = true;
 
 	o = s.taboption('field_general', form.Value, 'sudoku_fallback', _('Fallback'));

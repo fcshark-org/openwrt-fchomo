@@ -403,6 +403,9 @@ msgstr "客戶端認證憑證路徑"
 msgid "Client Auth type"
 msgstr "客戶端認證類型"
 
+msgid "Client credential"
+msgstr "用戶端憑證"
+
 msgid "Client fingerprint"
 msgstr "客戶端指紋"
 
@@ -1392,6 +1395,9 @@ msgstr "最大 Realms 數量"
 msgid "Max realms per client IP"
 msgstr "每客戶端 IP 最大 Realms 數量"
 
+msgid "Max receive buffer per stream"
+msgstr "每條資料流的最大接收緩衝區"
+
 msgid "Max request times"
 msgstr "最大請求次數"
 
@@ -1414,14 +1420,6 @@ msgstr ""
 "在開啟新連線之前，連線中的最大多路復用流數量。<br/>與 <code>%s</code> 和 "
 "<code>%s</code> 衝突。"
 
-msgid "Maximum padding rate"
-msgstr "最大填充率"
-
-msgid ""
-"Maximum padding rate must be greater than or equal to the minimum padding "
-"rate."
-msgstr "最大填充率必須大於等于最小填充率。"
-
 msgid "Maximum streams"
 msgstr "最大流數量"
 
@@ -1443,9 +1441,6 @@ msgstr "POST 請求最小間隔時間"
 msgid ""
 "Minimum multiplexed streams in a connection before opening a new connection."
 msgstr "在開啟新連線之前，連線中的最小多路復用流數量。"
-
-msgid "Minimum padding rate"
-msgstr "最小填充率"
 
 msgid "Minimum streams"
 msgstr "最小流數量"
@@ -1551,6 +1546,9 @@ msgstr "過濾節點"
 
 msgid "Node switch tolerance"
 msgstr "節點切換容差"
+
+msgid "Node use the same %s and %s as this network."
+msgstr "使用與本網路相同的 %s 和 %s 的節點。"
 
 msgid "None"
 msgstr "無"
@@ -1668,6 +1666,9 @@ msgstr "數據包編碼"
 
 msgid "Padding bytes"
 msgstr "填充位元組"
+
+msgid "Padding rate"
+msgstr "填充率"
 
 msgid "Padding scheme"
 msgstr "填充方案"
@@ -2155,6 +2156,9 @@ msgstr "伺服器位址"
 msgid "Server hostname"
 msgstr "伺服器主機名稱"
 
+msgid "Server private key"
+msgstr "伺服器私鑰"
+
 msgid "Server public key"
 msgstr "伺服器公鑰"
 
@@ -2268,6 +2272,15 @@ msgstr "已成功上傳。"
 msgid "Sudoku"
 msgstr ""
 
+msgid "Sudoku v2 server private key."
+msgstr "Sudoku v2 伺服器私鑰"
+
+msgid "Sudoku v2 server public key."
+msgstr "Sudoku v2 伺服器公鑰"
+
+msgid "Sudoku v2 user private key."
+msgstr "Sudoku v2 用戶私鑰"
+
 msgid "Support %s, default %s."
 msgstr "支援 %s，預設 %s。"
 
@@ -2303,6 +2316,9 @@ msgid "TCP-Keep-Alive interval"
 msgstr "TCP-Keep-Alive 間隔"
 
 msgid "TCP/UDP"
+msgstr ""
+
+msgid "TCP/UDP over native UDP/QUIC"
 msgstr ""
 
 msgid "TFO"
@@ -2490,6 +2506,15 @@ msgstr "UDP"
 msgid "UDP NAT expiration time"
 msgstr "UDP NAT 過期時間"
 
+msgid "UDP mode"
+msgstr "UDP 模式"
+
+msgid "UDP over TCP"
+msgstr ""
+
+msgid "UDP over native UDP/QUIC"
+msgstr ""
+
 msgid "UDP over stream"
 msgstr "UDP over stream"
 
@@ -2568,9 +2593,6 @@ msgstr "對傳出的 HELLO 封包使用 協定-13 擴充加密。"
 msgid "Use sub rule"
 msgstr "使用子規則"
 
-msgid "Node use the same %s and %s as this network."
-msgstr "使用與本網路相同的 %s 和 %s 的節點。"
-
 msgid "Used to forward traffic to the specified nodes for external access."
 msgstr "用於將流量轉送至指定節點，以供外部存取。"
 
@@ -2602,11 +2624,11 @@ msgstr "用於驗證傳回的憑證上的主機名稱。"
 msgid "User Authentication"
 msgstr "使用者認證"
 
-msgid "User-hint is mandatory"
-msgstr "User-hint 是必填項"
-
 msgid "Username"
 msgstr "使用者名稱"
+
+msgid "Users"
+msgstr "使用者"
 
 msgid "Users filter mode"
 msgstr "使用者過濾模式"

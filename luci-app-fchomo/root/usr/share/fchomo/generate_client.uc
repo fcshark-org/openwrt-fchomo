@@ -9,7 +9,7 @@ import { cursor } from 'uci';
 import { urldecode, urlencode } from 'luci.http';
 
 import {
-	isEmpty, strToBool, strToInt, bytesizeToByte, durationToSecond,
+	isEmpty, strToBool, strToInt, strToDbl, bytesizeToByte, durationToSecond,
 	arrToObj, removeBlankAttrs,
 	parseListener,
 	HM_DIR, RUN_DIR, PRESET_OUTBOUND, RULES_LOGICAL_TYPE
@@ -541,13 +541,15 @@ uci.foreach(uciconf, ucinode, (cfg) => {
 		"traffic-pattern": cfg.mieru_traffic_pattern,
 
 		/* Sudoku */
-		key: cfg.sudoku_key,
+		key: cfg.sudoku_client_privkey || cfg.sudoku_key,
+		"server-key": cfg.sudoku_server_pubkey,
 		"aead-method": replace(cfg.sudoku_aead_method || '', 'chacha20-ietf-poly1305', 'chacha20-poly1305') || null,
-		"padding-min": strToInt(cfg.sudoku_padding_min),
-		"padding-max": strToInt(cfg.sudoku_padding_max),
+		"padding-rate": strToDbl(cfg.sudoku_padding_rate),
 		"table-type": cfg.sudoku_table_type,
 		"custom-tables": cfg.sudoku_custom_tables,
 		"enable-pure-downlink": (cfg.sudoku_enable_pure_downlink === '0') ? false : null,
+		"udp-mode": cfg.sudoku_udp_mode,
+		conns: strToInt(cfg.sudoku_conns),
 		...(cfg.type === 'sudoku' ? {
 			httpmask: (cfg.sudoku_http_mask === '0') ? { disable: true } : {
 				disable: false,

@@ -193,7 +193,7 @@ const inbound_type = [
 	['mixed', _('Mixed') + ' - ' + _('TCP/UDP')],
 	['shadowsocks', _('Shadowsocks') + ' - ' + _('TCP/UDP')],
 	['mieru', _('Mieru') + ' - ' + _('TCP/UDP')],
-	['sudoku', _('Sudoku') + ' - ' + _('TCP')],
+	['sudoku', _('Sudoku') + ' - ' + _('TCP/UDP')],
 	['snell', _('Snell') + ' - ' + _('TCP')],
 	['vmess', _('VMess') + ' - ' + _('TCP')],
 	['vless', _('VLESS') + ' - ' + _('TCP')],
@@ -230,7 +230,7 @@ const outbound_type = [
 	['ss', _('Shadowsocks') + ' - ' + _('TCP/UDP')],
 	//['ssr', _('ShadowsocksR')], // Deprecated
 	['mieru', _('Mieru') + ' - ' + _('TCP/UDP')],
-	['sudoku', _('Sudoku') + ' - ' + _('TCP')],
+	['sudoku', _('Sudoku') + ' - ' + _('TCP/UDP')],
 	['snell', _('Snell') + ' - ' + _('TCP')],
 	['vmess', _('VMess') + ' - ' + _('TCP')],
 	['vless', _('VLESS') + ' - ' + _('TCP')],

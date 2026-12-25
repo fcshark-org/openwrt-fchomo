@@ -390,10 +390,41 @@ return view.extend({
 		so.modalonly = true;
 
 		/* Sudoku fields */
+		so = ss.taboption('field_general', form.ListValue, 'sudoku_version', _('Version'));
+		so.value('1', _('v1'));
+		so.value('2', _('v2'));
+		so.depends('type', 'sudoku');
+
 		so = ss.taboption('field_general', form.Value, 'sudoku_key', _('Key'),
 			_('The ED25519 available private key or UUID provided by Sudoku server.'));
 		so.rmempty = false;
-		so.depends('type', 'sudoku');
+		so.depends({type: 'sudoku', sudoku_version: '1'});
+		so.modalonly = true;
+
+		so = ss.taboption('field_general', hm.GenValue, 'sudoku_client_privkey', _('Client private key'),
+			_('Sudoku v2 user private key.'));
+		so.password = true;
+		so.hm_options = {
+			type: 'sudoku-v2-user',
+			callback: function(result) {
+				return [
+					[this.option, result.private_key],
+					['sudoku_client_credential', result.credential]
+				]
+			}
+		}
+		so.rmempty = false;
+		so.depends({type: 'sudoku', sudoku_version: '2'});
+		so.modalonly = true;
+
+		so = ss.taboption('field_general', hm.CopyValue, 'sudoku_client_credential', _('Client credential'));
+		so.depends({type: 'sudoku', sudoku_version: '2'});
+		so.modalonly = true;
+
+		so = ss.taboption('field_general', form.Value, 'sudoku_server_pubkey', _('Server public key'),
+			_('Sudoku v2 server public key.'));
+		so.rmempty = false;
+		so.depends({type: 'sudoku', sudoku_version: '2'});
 		so.modalonly = true;
 
 		so = ss.taboption('field_general', form.ListValue, 'sudoku_aead_method', _('Chipher'));
@@ -409,7 +440,7 @@ return view.extend({
 
 			return true;
 		}
-		so.depends('type', 'sudoku');
+		so.depends({type: 'sudoku', sudoku_version: '1'});
 		so.modalonly = true;
 
 		so = ss.taboption('field_general', form.ListValue, 'sudoku_table_type', _('Obfuscate type'));
@@ -417,41 +448,49 @@ return view.extend({
 		so.value('prefer_entropy', _('Obfuscated as %s').format(_('Low-entropy data stream')));
 		so.value('up_ascii_down_entropy', _('UP: %s; DOWN: %s').format(_('ASCII data stream'), _('Low-entropy data stream')));
 		so.value('up_entropy_down_ascii', _('UP: %s; DOWN: %s').format(_('Low-entropy data stream'), _('ASCII data stream')));
-		so.depends('type', 'sudoku');
-		so.modalonly = true;
-
-		so = ss.taboption('field_general', form.DynamicList, 'sudoku_custom_tables', _('Custom byte layout'),
-			_('Only applies to the %s.').format(_('Low-entropy data stream')));
-		so.validate = hm.validateSudokuCustomTable;
-		so.depends({sudoku_table_type: /^(prefer_entropy|up_ascii_down_entropy|up_entropy_down_ascii)$/});
-		so.modalonly = true;
-
-		so = ss.taboption('field_general', form.Value, 'sudoku_padding_min', _('Minimum padding rate'));
-		so.datatype = 'and(uinteger, range(0, 100))';
-		so.default = 2;
-		so.rmempty = false;
-		so.depends('type', 'sudoku');
-		so.modalonly = true;
-
-		so = ss.taboption('field_general', form.Value, 'sudoku_padding_max', _('Maximum padding rate'));
-		so.datatype = 'and(uinteger, range(0, 100))';
-		so.default = 7;
-		so.rmempty = false;
 		so.validate = function(section_id, value) {
-			const padding_min = this.section.getOption('sudoku_padding_min').formvalue(section_id);
+			const version = this.section.getOption('sudoku_version').formvalue(section_id);
 
-			if (value < padding_min)
-				return _('Expecting: %s').format(_('Maximum padding rate must be greater than or equal to the minimum padding rate.'));
+			if (version === '2' && !['prefer_ascii', 'prefer_entropy'].includes(value))
+				return _('Expecting: Only support %s.').format(
+					_('Obfuscated as %s').format(_('ASCII data stream')) +
+					' / ' + _('Obfuscated as %s').format(_('Low-entropy data stream')));
 
 			return true;
 		}
 		so.depends('type', 'sudoku');
 		so.modalonly = true;
 
+		so = ss.taboption('field_general', form.DynamicList, 'sudoku_custom_tables', _('Custom byte layout'),
+			_('Only applies to the %s.').format(_('Low-entropy data stream')));
+		so.validate = hm.validateSudokuCustomTable;
+		so.depends({sudoku_version: '1', sudoku_table_type: /^(prefer_entropy|up_ascii_down_entropy|up_entropy_down_ascii)$/});
+		so.modalonly = true;
+
+		so = ss.taboption('field_general', form.Value, 'sudoku_padding_rate', _('Padding rate'));
+		so.datatype = 'range(0, 1)';
+		so.placeholder = '0';
+		so.depends({type: 'sudoku', sudoku_version: /^(1|2)$/});
+		so.modalonly = true;
+
+		so = ss.taboption('field_general', form.Value, 'sudoku_conns', _('Max connections'));
+		so.datatype = 'uinteger';
+		so.placeholder = '2';
+		so.depends({type: 'sudoku', sudoku_version: '2'});
+		so.modalonly = true;
+
 		so = ss.taboption('field_general', form.Flag, 'sudoku_enable_pure_downlink', _('Enable obfuscate for downlink'),
 			_('false = bandwidth optimized downlink; true = pure Sudoku downlink.'));
 		so.default = so.enabled;
-		so.depends('type', 'sudoku');
+		so.depends({type: 'sudoku', sudoku_version: '1'});
+		so.modalonly = true;
+
+		so = ss.taboption('field_general', form.ListValue, 'sudoku_udp_mode', _('UDP mode'));
+		so.default = 'on';
+		so.value('on', _('UDP over native UDP/QUIC'));
+		so.value('off', _('UDP over TCP'));
+		so.value('force', _('TCP/UDP over native UDP/QUIC'));
+		so.depends({type: 'sudoku', sudoku_version: '2'});
 		so.modalonly = true;
 
 		so = ss.taboption('field_general', form.Flag, 'sudoku_http_mask', _('HTTP mask'));
@@ -466,22 +505,24 @@ return view.extend({
 		so.value('poll', _('poll') + ' - ' + _('CDN support'));
 		so.value('auto', _('Auto') + ' - ' + _('CDN support'));
 		so.value('ws', _('WebSocket') + ' - ' + _('CDN support'));
-		so.depends('sudoku_http_mask', '1');
+		so.depends({sudoku_version: '1', sudoku_http_mask: '1'});
 		so.modalonly = true;
 
 		so = ss.taboption('field_general', form.Flag, 'sudoku_http_mask_tls', _('HTTP mask: %s').format(_('TLS')));
 		so.default = so.disabled;
-		so.depends({sudoku_http_mask_mode: /^(stream|poll|auto|ws)$/});
+		so.depends({sudoku_version: '1', sudoku_http_mask_mode: /^(stream|poll|auto|ws)$/});
+		so.depends({sudoku_version: '2', sudoku_http_mask: '1'});
 		so.modalonly = true;
 
 		so = ss.taboption('field_general', form.Value, 'sudoku_http_mask_host', _('HTTP mask: %s').format(_('Host/SNI override')));
 		so.datatype = 'or(hostname, hostport)';
 		so.placeholder = 'example.com[:443]';
 		so.depends({sudoku_http_mask_mode: /^(stream|poll|auto|ws)$/});
+		so.depends({sudoku_version: '2', sudoku_http_mask: '1'});
 		so.modalonly = true;
 
 		so = ss.taboption('field_general', form.Value, 'sudoku_path_root', _('HTTP root path'));
-		so.depends('sudoku_http_mask', '1');
+		so.depends({sudoku_version: '1', sudoku_http_mask: '1'});
 		so.modalonly = true;
 
 		so = ss.taboption('field_general', form.RichListValue, 'sudoku_http_mask_multiplex', _('HTTP mask multiplex'),
@@ -500,7 +541,7 @@ return view.extend({
 
 			return true;
 		}
-		so.depends('type', 'sudoku');
+		so.depends({type: 'sudoku', sudoku_version: '1'});
 		so.modalonly = true;
 
 		/* Snell fields */

@@ -433,6 +433,9 @@ msgstr "常用端口（绕过 P2P 流量）"
 msgid "Complete"
 msgstr "完成"
 
+msgid "Concurrency"
+msgstr "并发数"
+
 msgid "Configuration Document"
 msgstr "配置文档"
 
@@ -481,8 +484,14 @@ msgstr "自定义直连列表"
 msgid "Custom HTTP header."
 msgstr "自定义 HTTP header。"
 
+msgid "Custom HTTP headers"
+msgstr "自定义 HTTP headers"
+
 msgid "Custom Proxy List"
 msgstr "自定义代理列表"
+
+msgid "Custom Trust Root"
+msgstr "自定义信任根"
 
 msgid "Custom byte layout"
 msgstr "自定义字节布局"
@@ -849,6 +858,9 @@ msgstr "防火墙"
 msgid "Flow"
 msgstr "流控"
 
+msgid "Flow idle timeout. Checked once per minute."
+msgstr "数据流空闲超时。每分钟检查一次。"
+
 msgid ""
 "For details, see <a target=\"_blank\" href=\"%s\" rel=\"noreferrer "
 "noopener\">%s</a>."
@@ -981,6 +993,9 @@ msgid ""
 "HTTP3 server behavior when authentication fails.<br/>A 404 page will be "
 "returned if empty."
 msgstr "身份验证失败时的 HTTP3 服务器响应。默认返回 404 页面。"
+
+msgid "HTTPS"
+msgstr ""
 
 msgid "HTTPUpgrade"
 msgstr ""
@@ -1196,6 +1211,11 @@ msgstr "引入所有代理节点及供应商。"
 
 msgid "Includes all Proxy Node."
 msgstr "引入所有代理节点。"
+
+msgid ""
+"Increasing the number of concurrent tunnels reduces the effectiveness of "
+"traffic analysis protection."
+msgstr "增加并发隧道数量会降低流量分析防护的有效性。"
 
 msgid "Info"
 msgstr "信息"
@@ -1495,6 +1515,9 @@ msgstr "原生 UDP"
 
 msgid "Native appearance"
 msgstr "原生外观"
+
+msgid "Naïve"
+msgstr ""
 
 msgid "Network"
 msgstr ""
@@ -2029,6 +2052,9 @@ msgstr "房间名称"
 msgid "Room secret"
 msgstr "房间密码"
 
+msgid "Rotation cycle for HTTPS and QUIC tunnel partitions."
+msgstr "HTTPS 和 QUIC 隧道分区的轮换周期。"
+
 msgid "Routing Control"
 msgstr "路由控制"
 
@@ -2392,6 +2418,11 @@ msgid ""
 "The first padding must have a probability of 100% and at least 35 bytes."
 msgstr "首个填充必须为 100% 的概率并且至少 35 字节。"
 
+msgid ""
+"The limit for tunnels that have expired or been rotated is reduced to "
+"<code>1/10</code> of the original value."
+msgstr "对于已过期或已轮换的隧道，其限额会降至原始值的 <code>1/10</code>。"
+
 msgid "The matching <code>%s</code> will be deemed as not-poisoned."
 msgstr "匹配 <code>%s</code> 的将被视为未被投毒污染。"
 
@@ -2493,6 +2524,9 @@ msgstr "Tun 堆栈"
 msgid "Tunnel"
 msgstr ""
 
+msgid "Tunnel timeout"
+msgstr "隧道超时"
+
 msgid "Turns TCP relay off."
 msgstr "关闭 TCP 中继。"
 
@@ -2579,6 +2613,11 @@ msgstr "上传密钥"
 
 msgid "Upload..."
 msgstr "上传..."
+
+msgid ""
+"Upon expiration, the next dial attempt will trigger a rotation. existing "
+"streams may continue to be used."
+msgstr "到期后，下一次拨号尝试将触发轮换。现有数据流可继续使用。"
 
 msgid "Use DHCP"
 msgstr "使用 DHCP"

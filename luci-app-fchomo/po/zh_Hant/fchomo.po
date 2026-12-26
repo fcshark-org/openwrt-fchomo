@@ -433,6 +433,9 @@ msgstr "常用連接埠（繞過 P2P 流量）"
 msgid "Complete"
 msgstr "完成"
 
+msgid "Concurrency"
+msgstr "並發數"
+
 msgid "Configuration Document"
 msgstr "配置文檔"
 
@@ -481,8 +484,14 @@ msgstr "自訂直連清單"
 msgid "Custom HTTP header."
 msgstr "自訂 HTTP header。"
 
+msgid "Custom HTTP headers"
+msgstr "自訂 HTTP headers"
+
 msgid "Custom Proxy List"
 msgstr "自訂代理清單"
+
+msgid "Custom Trust Root"
+msgstr "自訂信任根"
 
 msgid "Custom byte layout"
 msgstr "自訂位元組佈局"
@@ -849,6 +858,9 @@ msgstr "防火牆"
 msgid "Flow"
 msgstr "流控"
 
+msgid "Flow idle timeout. Checked once per minute."
+msgstr "資料流閒置逾時。每分鐘檢查一次。"
+
 msgid ""
 "For details, see <a target=\"_blank\" href=\"%s\" rel=\"noreferrer "
 "noopener\">%s</a>."
@@ -981,6 +993,9 @@ msgid ""
 "HTTP3 server behavior when authentication fails.<br/>A 404 page will be "
 "returned if empty."
 msgstr "身份驗證失敗時的 HTTP3 伺服器回應。預設回傳 404 頁面。"
+
+msgid "HTTPS"
+msgstr ""
 
 msgid "HTTPUpgrade"
 msgstr ""
@@ -1196,6 +1211,11 @@ msgstr "引入所有代理節點及供應商。"
 
 msgid "Includes all Proxy Node."
 msgstr "引入所有代理節點。"
+
+msgid ""
+"Increasing the number of concurrent tunnels reduces the effectiveness of "
+"traffic analysis protection."
+msgstr "增加並行通道的數量會降低流量分析防護的成效。"
 
 msgid "Info"
 msgstr "訊息"
@@ -1495,6 +1515,9 @@ msgstr "原生 UDP"
 
 msgid "Native appearance"
 msgstr "原生外觀"
+
+msgid "Naïve"
+msgstr ""
 
 msgid "Network"
 msgstr ""
@@ -2022,13 +2045,16 @@ msgid "Reuse HTTP connections to reduce RTT for each connection establishment."
 msgstr "重用 HTTP 連接以減少每次建立連接的 RTT。"
 
 msgid "Reusing a single tunnel to carry multiple target connections within it."
-msgstr "複用單條隧道使其內部承載多條目標連線。"
+msgstr "複用單條通道使其內部承載多條目標連線。"
 
 msgid "Room name"
 msgstr "房間名稱"
 
 msgid "Room secret"
 msgstr "房間密碼"
+
+msgid "Rotation cycle for HTTPS and QUIC tunnel partitions."
+msgstr "HTTPS 與 QUIC 通道分割區的輪替週期。"
 
 msgid "Routing Control"
 msgstr "路由控制"
@@ -2393,6 +2419,11 @@ msgid ""
 "The first padding must have a probability of 100% and at least 35 bytes."
 msgstr "首個填充必須為 100% 的機率並且至少 35 位元組。"
 
+msgid ""
+"The limit for tunnels that have expired or been rotated is reduced to "
+"<code>1/10</code> of the original value."
+msgstr "對於已過期或已輪替的通道，其限制會降至原始數值的 <code>1/10</code>。"
+
 msgid "The matching <code>%s</code> will be deemed as not-poisoned."
 msgstr "匹配 <code>%s</code> 的將被視為未被投毒汙染。"
 
@@ -2494,6 +2525,9 @@ msgstr "Tun 堆栈"
 msgid "Tunnel"
 msgstr ""
 
+msgid "Tunnel timeout"
+msgstr "通道逾時"
+
 msgid "Turns TCP relay off."
 msgstr "關閉 TCP 中繼。"
 
@@ -2580,6 +2614,11 @@ msgstr "上傳金鑰"
 
 msgid "Upload..."
 msgstr "上傳..."
+
+msgid ""
+"Upon expiration, the next dial attempt will trigger a rotation. existing "
+"streams may continue to be used."
+msgstr "逾期後，下一次撥號嘗試將觸發輪替。既有的資料流仍可繼續使用。"
 
 msgid "Use DHCP"
 msgstr "使用 DHCP"

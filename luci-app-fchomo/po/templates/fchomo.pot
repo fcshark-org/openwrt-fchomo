@@ -1,12 +1,12 @@
 msgid ""
 msgstr "Content-Type: text/plain; charset=UTF-8"
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1012
+#: htdocs/luci-static/resources/view/fchomo/node.js:1055
 msgid "%s Hostname"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1754
-#: htdocs/luci-static/resources/view/fchomo/node.js:1764
+#: htdocs/luci-static/resources/view/fchomo/node.js:1797
+#: htdocs/luci-static/resources/view/fchomo/node.js:1807
 msgid "%s UDP port. <code>0</code> selects an available port."
 msgstr ""
 
@@ -14,36 +14,36 @@ msgstr ""
 msgid "%s log"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:865
+#: htdocs/luci-static/resources/view/fchomo/node.js:908
 msgid "%s of the %s used to receiving remote debugging log."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:293
-#: htdocs/luci-static/resources/fchomo.js:294
 #: htdocs/luci-static/resources/fchomo.js:295
 #: htdocs/luci-static/resources/fchomo.js:296
 #: htdocs/luci-static/resources/fchomo.js:297
 #: htdocs/luci-static/resources/fchomo.js:298
+#: htdocs/luci-static/resources/fchomo.js:299
+#: htdocs/luci-static/resources/fchomo.js:300
 msgid "%s ports"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:823
-#: htdocs/luci-static/resources/fchomo.js:826
+#: htdocs/luci-static/resources/fchomo.js:825
+#: htdocs/luci-static/resources/fchomo.js:828
 #: htdocs/luci-static/resources/view/fchomo/client.js:317
 msgid "(Imported)"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1527
-#: htdocs/luci-static/resources/fchomo.js:1533
-#: htdocs/luci-static/resources/fchomo/listeners.js:1197
-#: htdocs/luci-static/resources/fchomo/listeners.js:1205
-#: htdocs/luci-static/resources/fchomo/listeners.js:1214
+#: htdocs/luci-static/resources/fchomo.js:1529
+#: htdocs/luci-static/resources/fchomo.js:1535
+#: htdocs/luci-static/resources/fchomo/listeners.js:1218
+#: htdocs/luci-static/resources/fchomo/listeners.js:1226
+#: htdocs/luci-static/resources/fchomo/listeners.js:1235
 #: htdocs/luci-static/resources/view/fchomo/global.js:575
 #: htdocs/luci-static/resources/view/fchomo/global.js:581
-#: htdocs/luci-static/resources/view/fchomo/node.js:1596
-#: htdocs/luci-static/resources/view/fchomo/node.js:1602
-#: htdocs/luci-static/resources/view/fchomo/node.js:1610
-#: htdocs/luci-static/resources/view/fchomo/node.js:1616
+#: htdocs/luci-static/resources/view/fchomo/node.js:1639
+#: htdocs/luci-static/resources/view/fchomo/node.js:1645
+#: htdocs/luci-static/resources/view/fchomo/node.js:1653
+#: htdocs/luci-static/resources/view/fchomo/node.js:1659
 msgid "(mTLS)"
 msgstr ""
 
@@ -66,19 +66,19 @@ msgstr ""
 #: htdocs/luci-static/resources/view/fchomo/client.js:1103
 #: htdocs/luci-static/resources/view/fchomo/client.js:1363
 #: htdocs/luci-static/resources/view/fchomo/node.js:305
-#: htdocs/luci-static/resources/view/fchomo/node.js:2802
-#: htdocs/luci-static/resources/view/fchomo/node.js:2813
-#: htdocs/luci-static/resources/view/fchomo/node.js:2832
-#: htdocs/luci-static/resources/view/fchomo/node.js:2843
+#: htdocs/luci-static/resources/view/fchomo/node.js:2845
+#: htdocs/luci-static/resources/view/fchomo/node.js:2856
+#: htdocs/luci-static/resources/view/fchomo/node.js:2875
+#: htdocs/luci-static/resources/view/fchomo/node.js:2886
 msgid "-- Please choose --"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:481
+#: htdocs/luci-static/resources/fchomo.js:483
 msgid "0-RTT reuse."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:478
-#: htdocs/luci-static/resources/fchomo.js:482
+#: htdocs/luci-static/resources/fchomo.js:480
+#: htdocs/luci-static/resources/fchomo.js:484
 msgid "1-RTT only."
 msgstr ""
 
@@ -86,19 +86,19 @@ msgstr ""
 msgid "163Music"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:428
+#: htdocs/luci-static/resources/fchomo.js:430
 msgid "2022-blake3-aes-128-gcm"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:429
+#: htdocs/luci-static/resources/fchomo.js:431
 msgid "2022-blake3-aes-256-gcm"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:430
+#: htdocs/luci-static/resources/fchomo.js:432
 msgid "2022-blake3-chacha20-poly1305"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1765
+#: htdocs/luci-static/resources/view/fchomo/node.js:1808
 msgid "<code>-1</code> disables it."
 msgstr ""
 
@@ -106,11 +106,11 @@ msgstr ""
 msgid "<code>0</code> or <code>1</code> only."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1175
-#: htdocs/luci-static/resources/fchomo/listeners.js:1190
-#: htdocs/luci-static/resources/fchomo/listeners.js:1215
-#: htdocs/luci-static/resources/view/fchomo/node.js:1603
-#: htdocs/luci-static/resources/view/fchomo/node.js:1617
+#: htdocs/luci-static/resources/fchomo/listeners.js:1196
+#: htdocs/luci-static/resources/fchomo/listeners.js:1211
+#: htdocs/luci-static/resources/fchomo/listeners.js:1236
+#: htdocs/luci-static/resources/view/fchomo/node.js:1646
+#: htdocs/luci-static/resources/view/fchomo/node.js:1660
 msgid "<strong>Save your configuration before uploading files!</strong>"
 msgstr ""
 
@@ -170,13 +170,13 @@ msgstr ""
 msgid "API secret"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:335
-#: htdocs/luci-static/resources/fchomo/listeners.js:337
+#: htdocs/luci-static/resources/fchomo/listeners.js:336
 #: htdocs/luci-static/resources/fchomo/listeners.js:338
-#: htdocs/luci-static/resources/view/fchomo/node.js:446
-#: htdocs/luci-static/resources/view/fchomo/node.js:448
+#: htdocs/luci-static/resources/fchomo/listeners.js:339
+#: htdocs/luci-static/resources/view/fchomo/node.js:447
 #: htdocs/luci-static/resources/view/fchomo/node.js:449
-#: htdocs/luci-static/resources/view/fchomo/node.js:455
+#: htdocs/luci-static/resources/view/fchomo/node.js:450
+#: htdocs/luci-static/resources/view/fchomo/node.js:456
 msgid "ASCII data stream"
 msgstr ""
 
@@ -184,7 +184,7 @@ msgstr ""
 msgid "ASN version"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1038
+#: htdocs/luci-static/resources/view/fchomo/node.js:1081
 msgid "Accept routes"
 msgstr ""
 
@@ -213,11 +213,11 @@ msgstr ""
 msgid "Add a inbound"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2269
+#: htdocs/luci-static/resources/view/fchomo/node.js:2312
 msgid "Add a provider"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2776
+#: htdocs/luci-static/resources/view/fchomo/node.js:2819
 msgid "Add a proxy chain"
 msgstr ""
 
@@ -241,15 +241,15 @@ msgstr ""
 msgid "Add a sub rule"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2566
+#: htdocs/luci-static/resources/view/fchomo/node.js:2609
 msgid "Add prefix"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2570
+#: htdocs/luci-static/resources/view/fchomo/node.js:2613
 msgid "Add suffix"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:920
+#: htdocs/luci-static/resources/view/fchomo/node.js:963
 msgid "Add the base64 text of the planet file here."
 msgstr ""
 
@@ -258,15 +258,15 @@ msgstr ""
 msgid "Address"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1028
+#: htdocs/luci-static/resources/view/fchomo/node.js:1071
 msgid "Advertise tags"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1221
+#: htdocs/luci-static/resources/view/fchomo/node.js:1264
 msgid "After disabling, communication will only be possible via relay."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:485
+#: htdocs/luci-static/resources/fchomo.js:487
 msgid ""
 "After the 1-RTT client/server hello, padding randomly 111-1111 bytes with "
 "100% probability."
@@ -286,11 +286,11 @@ msgstr ""
 msgid "All allowed"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:290
+#: htdocs/luci-static/resources/fchomo.js:292
 msgid "All ports"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1049
+#: htdocs/luci-static/resources/view/fchomo/node.js:1092
 msgid "Allow LAN access"
 msgstr ""
 
@@ -300,19 +300,19 @@ msgid ""
 "network from a public website, it must be enabled."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1050
+#: htdocs/luci-static/resources/view/fchomo/node.js:1093
 msgid "Allow access to the local LAN via the exit node."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1098
+#: htdocs/luci-static/resources/fchomo/listeners.js:1119
 msgid "Allow insecure connections"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1209
+#: htdocs/luci-static/resources/view/fchomo/node.js:1252
 msgid "Allow this node to be an exit node."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:993
+#: htdocs/luci-static/resources/view/fchomo/node.js:1036
 msgid "Allowed IPs"
 msgstr ""
 
@@ -324,13 +324,13 @@ msgstr ""
 msgid "Already in updating."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:467
-#: htdocs/luci-static/resources/view/fchomo/node.js:594
+#: htdocs/luci-static/resources/fchomo/listeners.js:468
+#: htdocs/luci-static/resources/view/fchomo/node.js:595
 msgid "Alter ID"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo.js:201
-#: htdocs/luci-static/resources/fchomo.js:238
+#: htdocs/luci-static/resources/fchomo.js:239
 msgid "AnyTLS"
 msgstr ""
 
@@ -338,11 +338,11 @@ msgstr ""
 msgid "Application version"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1033
+#: htdocs/luci-static/resources/view/fchomo/node.js:1076
 msgid "As ephemeral node"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1208
+#: htdocs/luci-static/resources/view/fchomo/node.js:1251
 msgid "As exit node"
 msgstr ""
 
@@ -355,35 +355,35 @@ msgstr ""
 msgid "As the TOP upstream of dnsmasq."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:515
+#: htdocs/luci-static/resources/fchomo/listeners.js:518
 msgid "Auth timeout"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:616
+#: htdocs/luci-static/resources/view/fchomo/node.js:617
 msgid "Authenticated length"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1023
+#: htdocs/luci-static/resources/view/fchomo/node.js:1066
 msgid "Authentication key"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:410
-#: htdocs/luci-static/resources/fchomo/listeners.js:1390
+#: htdocs/luci-static/resources/fchomo/listeners.js:411
+#: htdocs/luci-static/resources/fchomo/listeners.js:1411
 #: htdocs/luci-static/resources/view/fchomo/global.js:426
-#: htdocs/luci-static/resources/view/fchomo/node.js:505
-#: htdocs/luci-static/resources/view/fchomo/node.js:531
-#: htdocs/luci-static/resources/view/fchomo/node.js:900
-#: htdocs/luci-static/resources/view/fchomo/node.js:1263
-#: htdocs/luci-static/resources/view/fchomo/node.js:2075
+#: htdocs/luci-static/resources/view/fchomo/node.js:506
+#: htdocs/luci-static/resources/view/fchomo/node.js:532
+#: htdocs/luci-static/resources/view/fchomo/node.js:943
+#: htdocs/luci-static/resources/view/fchomo/node.js:1306
+#: htdocs/luci-static/resources/view/fchomo/node.js:2118
 msgid "Auto"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1882
+#: htdocs/luci-static/resources/view/fchomo/node.js:1925
 msgid "Auto Enable when %s is empty."
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo/listeners.js:139
-#: htdocs/luci-static/resources/view/fchomo/node.js:1687
+#: htdocs/luci-static/resources/view/fchomo/node.js:1730
 msgid "Auto configure firewall"
 msgstr ""
 
@@ -395,8 +395,8 @@ msgstr ""
 msgid "Auto update resources."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:696
-#: htdocs/luci-static/resources/view/fchomo/node.js:1288
+#: htdocs/luci-static/resources/fchomo/listeners.js:717
+#: htdocs/luci-static/resources/view/fchomo/node.js:1331
 msgid "BBR profile"
 msgstr ""
 
@@ -404,19 +404,19 @@ msgstr ""
 msgid "Baidu"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1057
+#: htdocs/luci-static/resources/view/fchomo/node.js:1100
 msgid "Base64 encoded ECDSA private key on the NIST P-256 curve."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1065
+#: htdocs/luci-static/resources/view/fchomo/node.js:1108
 msgid "Base64 encoded ECDSA public key on the NIST P-256 curve."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1155
+#: htdocs/luci-static/resources/view/fchomo/node.js:1198
 msgid "Base64 encoded X25519 private key."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1172
+#: htdocs/luci-static/resources/view/fchomo/node.js:1215
 msgid "Base64 encoded X25519 public key."
 msgstr ""
 
@@ -438,13 +438,13 @@ msgid "Binary mrs"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/global.js:769
-#: htdocs/luci-static/resources/view/fchomo/node.js:2236
-#: htdocs/luci-static/resources/view/fchomo/node.js:2655
+#: htdocs/luci-static/resources/view/fchomo/node.js:2279
+#: htdocs/luci-static/resources/view/fchomo/node.js:2698
 msgid "Bind interface"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2237
-#: htdocs/luci-static/resources/view/fchomo/node.js:2656
+#: htdocs/luci-static/resources/view/fchomo/node.js:2280
+#: htdocs/luci-static/resources/view/fchomo/node.js:2699
 msgid "Bind outbound interface.</br>"
 msgstr ""
 
@@ -486,14 +486,14 @@ msgstr ""
 msgid "Bypass DSCP"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:408
 #: htdocs/luci-static/resources/fchomo/listeners.js:409
 #: htdocs/luci-static/resources/fchomo/listeners.js:410
 #: htdocs/luci-static/resources/fchomo/listeners.js:411
-#: htdocs/luci-static/resources/view/fchomo/node.js:503
+#: htdocs/luci-static/resources/fchomo/listeners.js:412
 #: htdocs/luci-static/resources/view/fchomo/node.js:504
 #: htdocs/luci-static/resources/view/fchomo/node.js:505
 #: htdocs/luci-static/resources/view/fchomo/node.js:506
+#: htdocs/luci-static/resources/view/fchomo/node.js:507
 msgid "CDN support"
 msgstr ""
 
@@ -509,24 +509,24 @@ msgstr ""
 msgid "CORS allowed origins, <code>*</code> will be used if empty."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:939
+#: htdocs/luci-static/resources/fchomo.js:941
 msgid "Cancel"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1507
-#: htdocs/luci-static/resources/view/fchomo/node.js:1576
+#: htdocs/luci-static/resources/fchomo.js:1509
+#: htdocs/luci-static/resources/view/fchomo/node.js:1619
 msgid "Cert fingerprint"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1508
-#: htdocs/luci-static/resources/view/fchomo/node.js:1577
+#: htdocs/luci-static/resources/fchomo.js:1510
+#: htdocs/luci-static/resources/view/fchomo/node.js:1620
 msgid ""
 "Certificate fingerprint. Used to implement SSL Pinning and prevent MitM."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1527
-#: htdocs/luci-static/resources/fchomo/listeners.js:1152
-#: htdocs/luci-static/resources/view/fchomo/node.js:1596
+#: htdocs/luci-static/resources/fchomo.js:1529
+#: htdocs/luci-static/resources/fchomo/listeners.js:1173
+#: htdocs/luci-static/resources/view/fchomo/node.js:1639
 msgid "Certificate path"
 msgstr ""
 
@@ -562,15 +562,15 @@ msgid "China list version"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo/listeners.js:176
-#: htdocs/luci-static/resources/fchomo/listeners.js:318
+#: htdocs/luci-static/resources/fchomo/listeners.js:319
 #: htdocs/luci-static/resources/view/fchomo/node.js:340
-#: htdocs/luci-static/resources/view/fchomo/node.js:429
-#: htdocs/luci-static/resources/view/fchomo/node.js:600
+#: htdocs/luci-static/resources/view/fchomo/node.js:430
+#: htdocs/luci-static/resources/view/fchomo/node.js:601
 msgid "Chipher"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:327
-#: htdocs/luci-static/resources/view/fchomo/node.js:438
+#: htdocs/luci-static/resources/fchomo/listeners.js:328
+#: htdocs/luci-static/resources/view/fchomo/node.js:439
 msgid "Chipher must be enabled if obfuscate downlink is disabled."
 msgstr ""
 
@@ -584,45 +584,45 @@ msgid ""
 "to download the latest initial package."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1528
-#: htdocs/luci-static/resources/fchomo.js:1534
-#: htdocs/luci-static/resources/fchomo/listeners.js:921
-#: htdocs/luci-static/resources/fchomo/listeners.js:1206
+#: htdocs/luci-static/resources/fchomo.js:1530
+#: htdocs/luci-static/resources/fchomo.js:1536
+#: htdocs/luci-static/resources/fchomo/listeners.js:942
+#: htdocs/luci-static/resources/fchomo/listeners.js:1227
 #: htdocs/luci-static/resources/view/fchomo/global.js:582
-#: htdocs/luci-static/resources/view/fchomo/node.js:1465
-#: htdocs/luci-static/resources/view/fchomo/node.js:1597
-#: htdocs/luci-static/resources/view/fchomo/node.js:1611
+#: htdocs/luci-static/resources/view/fchomo/node.js:1508
+#: htdocs/luci-static/resources/view/fchomo/node.js:1640
+#: htdocs/luci-static/resources/view/fchomo/node.js:1654
 #: root/usr/share/luci/menu.d/luci-app-fchomo.json:22
 msgid "Client"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1205
+#: htdocs/luci-static/resources/fchomo/listeners.js:1226
 msgid "Client Auth Certificate path"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1197
+#: htdocs/luci-static/resources/fchomo/listeners.js:1218
 msgid "Client Auth type"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:419
+#: htdocs/luci-static/resources/view/fchomo/node.js:420
 msgid "Client credential"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1642
+#: htdocs/luci-static/resources/view/fchomo/node.js:1685
 msgid "Client fingerprint"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:653
+#: htdocs/luci-static/resources/view/fchomo/node.js:654
 msgid "Client metadata"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:277
-#: htdocs/luci-static/resources/view/fchomo/node.js:403
-#: htdocs/luci-static/resources/view/fchomo/node.js:1154
+#: htdocs/luci-static/resources/fchomo/listeners.js:278
+#: htdocs/luci-static/resources/view/fchomo/node.js:404
+#: htdocs/luci-static/resources/view/fchomo/node.js:1197
 msgid "Client private key"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1171
+#: htdocs/luci-static/resources/view/fchomo/node.js:1214
 msgid "Client public key"
 msgstr ""
 
@@ -630,8 +630,8 @@ msgstr ""
 msgid "Client status"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1838
-#: htdocs/luci-static/resources/view/fchomo/node.js:1870
+#: htdocs/luci-static/resources/view/fchomo/node.js:1881
+#: htdocs/luci-static/resources/view/fchomo/node.js:1913
 msgid "Cloudflare WARP"
 msgstr ""
 
@@ -639,23 +639,27 @@ msgstr ""
 msgid "Collecting data..."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:291
-#: htdocs/luci-static/resources/fchomo.js:292
+#: htdocs/luci-static/resources/fchomo.js:293
+#: htdocs/luci-static/resources/fchomo.js:294
 msgid "Common ports (bypass P2P traffic)"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1699
+#: htdocs/luci-static/resources/fchomo.js:1701
 msgid "Complete"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1095
+#: htdocs/luci-static/resources/view/fchomo/node.js:704
+msgid "Concurrency"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/fchomo/node.js:1138
 msgid "Configuration Document"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:688
+#: htdocs/luci-static/resources/fchomo/listeners.js:685
 #: htdocs/luci-static/resources/view/fchomo/global.js:552
-#: htdocs/luci-static/resources/view/fchomo/node.js:1271
-#: htdocs/luci-static/resources/view/fchomo/node.js:1279
+#: htdocs/luci-static/resources/view/fchomo/node.js:1314
+#: htdocs/luci-static/resources/view/fchomo/node.js:1322
 msgid "Congestion controller"
 msgstr ""
 
@@ -663,12 +667,12 @@ msgstr ""
 msgid "Connection check"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:565
+#: htdocs/luci-static/resources/view/fchomo/node.js:566
 msgid "Connection reuse"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:633
-#: htdocs/luci-static/resources/view/fchomo/node.js:834
+#: htdocs/luci-static/resources/fchomo/listeners.js:630
+#: htdocs/luci-static/resources/view/fchomo/node.js:877
 msgid "Connection-level receive window size"
 msgstr ""
 
@@ -676,19 +680,19 @@ msgstr ""
 msgid "Conservative"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:771
+#: htdocs/luci-static/resources/fchomo.js:773
 msgid "Content copied to clipboard!"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:708
-#: htdocs/luci-static/resources/view/fchomo/node.js:2426
-#: htdocs/luci-static/resources/view/fchomo/node.js:2452
+#: htdocs/luci-static/resources/view/fchomo/node.js:2469
+#: htdocs/luci-static/resources/view/fchomo/node.js:2495
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:359
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:385
 msgid "Content will not be verified, Please make sure you enter it correctly."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2425
+#: htdocs/luci-static/resources/view/fchomo/node.js:2468
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:358
 msgid "Contents"
 msgstr ""
@@ -697,7 +701,7 @@ msgstr ""
 msgid "Contents have been saved."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1017
+#: htdocs/luci-static/resources/view/fchomo/node.js:1060
 msgid "Control server"
 msgstr ""
 
@@ -709,7 +713,7 @@ msgstr ""
 msgid "Cron expression"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1018
+#: htdocs/luci-static/resources/view/fchomo/node.js:1061
 msgid "Custom %s control server."
 msgstr ""
 
@@ -717,17 +721,25 @@ msgstr ""
 msgid "Custom Direct List"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2557
+#: htdocs/luci-static/resources/view/fchomo/node.js:2600
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:431
 msgid "Custom HTTP header."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/fchomo/node.js:716
+msgid "Custom HTTP headers"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/global.js:942
 msgid "Custom Proxy List"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:342
-#: htdocs/luci-static/resources/view/fchomo/node.js:463
+#: htdocs/luci-static/resources/view/fchomo/node.js:711
+msgid "Custom Trust Root"
+msgstr ""
+
+#: htdocs/luci-static/resources/fchomo/listeners.js:343
+#: htdocs/luci-static/resources/view/fchomo/node.js:464
 msgid "Custom byte layout"
 msgstr ""
 
@@ -736,14 +748,14 @@ msgid ""
 "Custom internal hosts. Support <code>yaml</code> or <code>json</code> format."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:227
+#: htdocs/luci-static/resources/fchomo.js:228
 msgid "DIRECT"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1760
 #: htdocs/luci-static/resources/view/fchomo/client.js:1769
 #: htdocs/luci-static/resources/view/fchomo/client.js:1844
-#: htdocs/luci-static/resources/view/fchomo/node.js:1235
+#: htdocs/luci-static/resources/view/fchomo/node.js:1278
 msgid "DNS policy"
 msgstr ""
 
@@ -754,8 +766,8 @@ msgstr ""
 #: htdocs/luci-static/resources/view/fchomo/client.js:897
 #: htdocs/luci-static/resources/view/fchomo/client.js:1513
 #: htdocs/luci-static/resources/view/fchomo/client.js:1522
-#: htdocs/luci-static/resources/view/fchomo/node.js:1234
-#: htdocs/luci-static/resources/view/fchomo/node.js:1936
+#: htdocs/luci-static/resources/view/fchomo/node.js:1277
+#: htdocs/luci-static/resources/view/fchomo/node.js:1979
 msgid "DNS server"
 msgstr ""
 
@@ -772,12 +784,12 @@ msgid "Dashboard version"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo.js:131
-#: htdocs/luci-static/resources/view/fchomo/node.js:875
+#: htdocs/luci-static/resources/view/fchomo/node.js:918
 msgid "Debug"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:446
-#: htdocs/luci-static/resources/view/fchomo/node.js:573
+#: htdocs/luci-static/resources/fchomo/listeners.js:447
+#: htdocs/luci-static/resources/view/fchomo/node.js:574
 msgid "Default"
 msgstr ""
 
@@ -795,7 +807,7 @@ msgstr ""
 msgid "Default selected"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:605
+#: htdocs/luci-static/resources/fchomo/listeners.js:608
 msgid "Default version, Support %s."
 msgstr ""
 
@@ -803,15 +815,15 @@ msgstr ""
 msgid "Derive from priv-key"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:994
+#: htdocs/luci-static/resources/view/fchomo/node.js:1037
 msgid "Destination addresses allowed to be forwarded via Wireguard."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2799
+#: htdocs/luci-static/resources/view/fchomo/node.js:2842
 msgid "Destination provider"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2810
+#: htdocs/luci-static/resources/view/fchomo/node.js:2853
 msgid "Destination proxy node"
 msgstr ""
 
@@ -819,8 +831,8 @@ msgstr ""
 msgid "Dial fields"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2822
-#: htdocs/luci-static/resources/view/fchomo/node.js:2852
+#: htdocs/luci-static/resources/view/fchomo/node.js:2865
+#: htdocs/luci-static/resources/view/fchomo/node.js:2895
 msgid "Different chain head/tail"
 msgstr ""
 
@@ -840,10 +852,10 @@ msgstr ""
 msgid "Direct MAC-s"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:543
+#: htdocs/luci-static/resources/fchomo/listeners.js:546
 #: htdocs/luci-static/resources/view/fchomo/global.js:427
-#: htdocs/luci-static/resources/view/fchomo/node.js:768
-#: htdocs/luci-static/resources/view/fchomo/node.js:902
+#: htdocs/luci-static/resources/view/fchomo/node.js:811
+#: htdocs/luci-static/resources/view/fchomo/node.js:945
 msgid "Disable"
 msgstr ""
 
@@ -859,11 +871,11 @@ msgstr ""
 msgid "Disable ICMP Forwarding"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1220
+#: htdocs/luci-static/resources/view/fchomo/node.js:1263
 msgid "Disable P2P"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1517
+#: htdocs/luci-static/resources/view/fchomo/node.js:1560
 msgid "Disable SNI"
 msgstr ""
 
@@ -881,7 +893,7 @@ msgid ""
 "for pure domain inbound connections without DNS resolution. e.g., socks5h"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:303
+#: htdocs/luci-static/resources/fchomo.js:305
 #: htdocs/luci-static/resources/view/fchomo/client.js:862
 #: htdocs/luci-static/resources/view/fchomo/client.js:867
 #: htdocs/luci-static/resources/view/fchomo/client.js:1843
@@ -890,53 +902,53 @@ msgstr ""
 msgid "Domain"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1518
+#: htdocs/luci-static/resources/view/fchomo/node.js:1561
 msgid "Donot send server name in ClientHello."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1520
+#: htdocs/luci-static/resources/fchomo.js:1522
 #: htdocs/luci-static/resources/view/fchomo/client.js:1664
-#: htdocs/luci-static/resources/view/fchomo/node.js:1589
-#: htdocs/luci-static/resources/view/fchomo/node.js:2639
+#: htdocs/luci-static/resources/view/fchomo/node.js:1632
+#: htdocs/luci-static/resources/view/fchomo/node.js:2682
 msgid "Donot verifying server certificate."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1442
-#: htdocs/luci-static/resources/view/fchomo/node.js:2213
+#: htdocs/luci-static/resources/fchomo/listeners.js:1463
+#: htdocs/luci-static/resources/view/fchomo/node.js:2256
 msgid "Download bandwidth"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1443
-#: htdocs/luci-static/resources/view/fchomo/node.js:2214
+#: htdocs/luci-static/resources/fchomo/listeners.js:1464
+#: htdocs/luci-static/resources/view/fchomo/node.js:2257
 msgid "Download bandwidth in Mbps."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1557
+#: htdocs/luci-static/resources/fchomo.js:1559
 msgid "Download failed: %s"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1553
+#: htdocs/luci-static/resources/fchomo.js:1555
 msgid "Download successful."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:314
+#: htdocs/luci-static/resources/fchomo.js:316
 msgid "Dst-IP"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:212
+#: htdocs/luci-static/resources/fchomo.js:213
 msgid "Dual stack"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1636
+#: htdocs/luci-static/resources/view/fchomo/node.js:1679
 msgid "ECH HTTPS record query servername"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1263
-#: htdocs/luci-static/resources/view/fchomo/node.js:1630
+#: htdocs/luci-static/resources/fchomo/listeners.js:1284
+#: htdocs/luci-static/resources/view/fchomo/node.js:1673
 msgid "ECH config"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1222
+#: htdocs/luci-static/resources/fchomo/listeners.js:1243
 msgid "ECH key"
 msgstr ""
 
@@ -952,15 +964,15 @@ msgstr ""
 msgid "ETag support"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2047
+#: htdocs/luci-static/resources/view/fchomo/node.js:2090
 msgid "Early Data first packet length limit."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2053
+#: htdocs/luci-static/resources/view/fchomo/node.js:2096
 msgid "Early Data header name"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:248
+#: htdocs/luci-static/resources/fchomo.js:250
 msgid "EasyTier"
 msgstr ""
 
@@ -976,12 +988,12 @@ msgstr ""
 msgid "Edit ruleset"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2423
+#: htdocs/luci-static/resources/view/fchomo/node.js:2466
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:356
 msgid "Editer"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:472
+#: htdocs/luci-static/resources/fchomo.js:474
 msgid "Eliminate encryption header characteristics"
 msgstr ""
 
@@ -1000,22 +1012,22 @@ msgstr ""
 #: htdocs/luci-static/resources/view/fchomo/global.js:425
 #: htdocs/luci-static/resources/view/fchomo/global.js:715
 #: htdocs/luci-static/resources/view/fchomo/node.js:267
-#: htdocs/luci-static/resources/view/fchomo/node.js:2396
-#: htdocs/luci-static/resources/view/fchomo/node.js:2678
-#: htdocs/luci-static/resources/view/fchomo/node.js:2786
+#: htdocs/luci-static/resources/view/fchomo/node.js:2439
+#: htdocs/luci-static/resources/view/fchomo/node.js:2721
+#: htdocs/luci-static/resources/view/fchomo/node.js:2829
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:283
 #: htdocs/luci-static/resources/view/fchomo/server.js:49
 msgid "Enable"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:722
+#: htdocs/luci-static/resources/view/fchomo/node.js:765
 msgid ""
 "Enable 0-RTT QUIC connection handshake on the client side. This is not "
 "impacting much on the performance, as the protocol is fully multiplexed.<br/"
 ">Disabling this is highly recommended, as it is vulnerable to replay attacks."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:721
+#: htdocs/luci-static/resources/view/fchomo/node.js:764
 msgid "Enable 0-RTT handshake"
 msgstr ""
 
@@ -1025,72 +1037,72 @@ msgid ""
 "conversion for outbound connections"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1624
+#: htdocs/luci-static/resources/view/fchomo/node.js:1667
 msgid "Enable ECH"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1226
+#: htdocs/luci-static/resources/view/fchomo/node.js:1269
 msgid "Enable MagicDNS"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1430
-#: htdocs/luci-static/resources/view/fchomo/node.js:2201
+#: htdocs/luci-static/resources/fchomo/listeners.js:1451
+#: htdocs/luci-static/resources/view/fchomo/node.js:2244
 msgid "Enable TCP Brutal"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1431
-#: htdocs/luci-static/resources/view/fchomo/node.js:2202
+#: htdocs/luci-static/resources/fchomo/listeners.js:1452
+#: htdocs/luci-static/resources/view/fchomo/node.js:2245
 msgid "Enable TCP Brutal congestion control algorithm"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1191
+#: htdocs/luci-static/resources/view/fchomo/node.js:1234
 msgid "Enable encryption"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:716
+#: htdocs/luci-static/resources/view/fchomo/node.js:759
 msgid "Enable fast open"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2190
+#: htdocs/luci-static/resources/view/fchomo/node.js:2233
 msgid "Enable multiplexing only for TCP."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:372
-#: htdocs/luci-static/resources/view/fchomo/node.js:481
+#: htdocs/luci-static/resources/fchomo/listeners.js:373
+#: htdocs/luci-static/resources/view/fchomo/node.js:482
 msgid "Enable obfuscate for downlink"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1425
-#: htdocs/luci-static/resources/view/fchomo/node.js:2184
+#: htdocs/luci-static/resources/fchomo/listeners.js:1446
+#: htdocs/luci-static/resources/view/fchomo/node.js:2227
 msgid "Enable padding"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2195
+#: htdocs/luci-static/resources/view/fchomo/node.js:2238
 msgid "Enable statistic"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1318
-#: htdocs/luci-static/resources/view/fchomo/node.js:2615
+#: htdocs/luci-static/resources/view/fchomo/node.js:1361
+#: htdocs/luci-static/resources/view/fchomo/node.js:2658
 msgid ""
 "Enable the SUoT protocol, requires server support. Conflict with Multiplex."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:550
-#: htdocs/luci-static/resources/view/fchomo/node.js:775
+#: htdocs/luci-static/resources/fchomo/listeners.js:553
+#: htdocs/luci-static/resources/view/fchomo/node.js:818
 msgid ""
 "Enabling obfuscation will make the server incompatible with standard QUIC "
 "connections, losing the ability to masquerade with HTTP/3."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:893
+#: htdocs/luci-static/resources/view/fchomo/node.js:936
 msgid "Encrypted Hello"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1196
+#: htdocs/luci-static/resources/view/fchomo/node.js:1239
 msgid "Encryption algorithm"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:890
+#: htdocs/luci-static/resources/fchomo/listeners.js:911
 msgid "Encryption method"
 msgstr ""
 
@@ -1113,7 +1125,7 @@ msgid ""
 "if empty."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2730
+#: htdocs/luci-static/resources/view/fchomo/node.js:2773
 msgid "Exclude matched node types."
 msgstr ""
 
@@ -1124,15 +1136,15 @@ msgid ""
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1241
-#: htdocs/luci-static/resources/view/fchomo/node.js:2723
+#: htdocs/luci-static/resources/view/fchomo/node.js:2766
 msgid "Exclude nodes that meet keywords or regexps."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1044
+#: htdocs/luci-static/resources/view/fchomo/node.js:1087
 msgid "Exit node"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1176
+#: htdocs/luci-static/resources/view/fchomo/node.js:1219
 msgid "Exit nodes"
 msgstr ""
 
@@ -1141,72 +1153,72 @@ msgid "Expand/Collapse result"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1184
-#: htdocs/luci-static/resources/view/fchomo/node.js:2709
+#: htdocs/luci-static/resources/view/fchomo/node.js:2752
 msgid "Expected HTTP code. <code>204</code> will be used if empty."
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1186
-#: htdocs/luci-static/resources/view/fchomo/node.js:2711
+#: htdocs/luci-static/resources/view/fchomo/node.js:2754
 msgid "Expected status"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:529
-#: htdocs/luci-static/resources/fchomo.js:532
-#: htdocs/luci-static/resources/fchomo.js:535
-#: htdocs/luci-static/resources/fchomo.js:1716
-#: htdocs/luci-static/resources/fchomo.js:1724
-#: htdocs/luci-static/resources/fchomo.js:1732
-#: htdocs/luci-static/resources/fchomo.js:1755
-#: htdocs/luci-static/resources/fchomo.js:1758
-#: htdocs/luci-static/resources/fchomo.js:1765
-#: htdocs/luci-static/resources/fchomo.js:1781
-#: htdocs/luci-static/resources/fchomo.js:1790
-#: htdocs/luci-static/resources/fchomo.js:1802
-#: htdocs/luci-static/resources/fchomo.js:1805
-#: htdocs/luci-static/resources/fchomo.js:1815
-#: htdocs/luci-static/resources/fchomo.js:1827
-#: htdocs/luci-static/resources/fchomo.js:1830
-#: htdocs/luci-static/resources/fchomo.js:1843
-#: htdocs/luci-static/resources/fchomo.js:1852
+#: htdocs/luci-static/resources/fchomo.js:531
+#: htdocs/luci-static/resources/fchomo.js:534
+#: htdocs/luci-static/resources/fchomo.js:537
+#: htdocs/luci-static/resources/fchomo.js:1718
+#: htdocs/luci-static/resources/fchomo.js:1726
+#: htdocs/luci-static/resources/fchomo.js:1734
+#: htdocs/luci-static/resources/fchomo.js:1757
+#: htdocs/luci-static/resources/fchomo.js:1760
+#: htdocs/luci-static/resources/fchomo.js:1767
+#: htdocs/luci-static/resources/fchomo.js:1783
+#: htdocs/luci-static/resources/fchomo.js:1792
+#: htdocs/luci-static/resources/fchomo.js:1804
+#: htdocs/luci-static/resources/fchomo.js:1807
+#: htdocs/luci-static/resources/fchomo.js:1817
+#: htdocs/luci-static/resources/fchomo.js:1829
+#: htdocs/luci-static/resources/fchomo.js:1832
+#: htdocs/luci-static/resources/fchomo.js:1845
 #: htdocs/luci-static/resources/fchomo.js:1854
-#: htdocs/luci-static/resources/fchomo.js:1863
-#: htdocs/luci-static/resources/fchomo.js:1872
-#: htdocs/luci-static/resources/fchomo.js:1907
+#: htdocs/luci-static/resources/fchomo.js:1856
+#: htdocs/luci-static/resources/fchomo.js:1865
+#: htdocs/luci-static/resources/fchomo.js:1874
 #: htdocs/luci-static/resources/fchomo.js:1909
-#: htdocs/luci-static/resources/fchomo.js:1922
-#: htdocs/luci-static/resources/fchomo.js:1928
-#: htdocs/luci-static/resources/fchomo.js:1935
-#: htdocs/luci-static/resources/fchomo.js:1944
-#: htdocs/luci-static/resources/fchomo/listeners.js:327
-#: htdocs/luci-static/resources/fchomo/listeners.js:915
-#: htdocs/luci-static/resources/fchomo/listeners.js:942
-#: htdocs/luci-static/resources/fchomo/listeners.js:1032
+#: htdocs/luci-static/resources/fchomo.js:1911
+#: htdocs/luci-static/resources/fchomo.js:1924
+#: htdocs/luci-static/resources/fchomo.js:1930
+#: htdocs/luci-static/resources/fchomo.js:1937
+#: htdocs/luci-static/resources/fchomo.js:1946
+#: htdocs/luci-static/resources/fchomo/listeners.js:328
+#: htdocs/luci-static/resources/fchomo/listeners.js:936
+#: htdocs/luci-static/resources/fchomo/listeners.js:963
+#: htdocs/luci-static/resources/fchomo/listeners.js:1053
 #: htdocs/luci-static/resources/view/fchomo/client.js:71
 #: htdocs/luci-static/resources/view/fchomo/client.js:1049
 #: htdocs/luci-static/resources/view/fchomo/client.js:1625
 #: htdocs/luci-static/resources/view/fchomo/global.js:915
-#: htdocs/luci-static/resources/view/fchomo/node.js:438
-#: htdocs/luci-static/resources/view/fchomo/node.js:537
-#: htdocs/luci-static/resources/view/fchomo/node.js:539
-#: htdocs/luci-static/resources/view/fchomo/node.js:950
-#: htdocs/luci-static/resources/view/fchomo/node.js:1486
-#: htdocs/luci-static/resources/view/fchomo/node.js:2822
-#: htdocs/luci-static/resources/view/fchomo/node.js:2852
+#: htdocs/luci-static/resources/view/fchomo/node.js:439
+#: htdocs/luci-static/resources/view/fchomo/node.js:538
+#: htdocs/luci-static/resources/view/fchomo/node.js:540
+#: htdocs/luci-static/resources/view/fchomo/node.js:993
+#: htdocs/luci-static/resources/view/fchomo/node.js:1529
+#: htdocs/luci-static/resources/view/fchomo/node.js:2865
+#: htdocs/luci-static/resources/view/fchomo/node.js:2895
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:311
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:325
 msgid "Expecting: %s"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1166
+#: htdocs/luci-static/resources/fchomo/listeners.js:1187
 msgid "Expecting: Cannot be empty."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1277
-#: htdocs/luci-static/resources/view/fchomo/node.js:1658
+#: htdocs/luci-static/resources/fchomo/listeners.js:1298
+#: htdocs/luci-static/resources/view/fchomo/node.js:1701
 msgid "Expecting: Cannot be enabled when %s is enabled."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1161
+#: htdocs/luci-static/resources/fchomo/listeners.js:1182
 msgid "Expecting: Keep empty when %s is enabled."
 msgstr ""
 
@@ -1215,16 +1227,16 @@ msgstr ""
 msgid "Expecting: Least one of %s or %s."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:750
-#: htdocs/luci-static/resources/fchomo/listeners.js:757
-#: htdocs/luci-static/resources/fchomo/listeners.js:1351
-#: htdocs/luci-static/resources/fchomo/listeners.js:1358
-#: htdocs/luci-static/resources/view/fchomo/node.js:454
-#: htdocs/luci-static/resources/view/fchomo/node.js:1358
-#: htdocs/luci-static/resources/view/fchomo/node.js:1365
-#: htdocs/luci-static/resources/view/fchomo/node.js:1962
-#: htdocs/luci-static/resources/view/fchomo/node.js:1969
-#: htdocs/luci-static/resources/view/fchomo/node.js:1977
+#: htdocs/luci-static/resources/fchomo/listeners.js:771
+#: htdocs/luci-static/resources/fchomo/listeners.js:778
+#: htdocs/luci-static/resources/fchomo/listeners.js:1372
+#: htdocs/luci-static/resources/fchomo/listeners.js:1379
+#: htdocs/luci-static/resources/view/fchomo/node.js:455
+#: htdocs/luci-static/resources/view/fchomo/node.js:1401
+#: htdocs/luci-static/resources/view/fchomo/node.js:1408
+#: htdocs/luci-static/resources/view/fchomo/node.js:2005
+#: htdocs/luci-static/resources/view/fchomo/node.js:2012
+#: htdocs/luci-static/resources/view/fchomo/node.js:2020
 msgid "Expecting: Only support %s."
 msgstr ""
 
@@ -1246,24 +1258,24 @@ msgstr ""
 msgid "Factor"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1657
+#: htdocs/luci-static/resources/fchomo.js:1659
 msgid "Failed to execute \"/etc/init.d/fchomo %s %s\" reason: %s"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1610
+#: htdocs/luci-static/resources/fchomo.js:1612
 msgid "Failed to generate %s, error: %s."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:2044
+#: htdocs/luci-static/resources/fchomo.js:2046
 msgid "Failed to upload %s, error: %s."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:2063
+#: htdocs/luci-static/resources/fchomo.js:2065
 msgid "Failed to upload, error: %s."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:284
-#: htdocs/luci-static/resources/fchomo/listeners.js:419
+#: htdocs/luci-static/resources/fchomo.js:286
+#: htdocs/luci-static/resources/fchomo/listeners.js:420
 msgid "Fallback"
 msgstr ""
 
@@ -1278,16 +1290,16 @@ msgstr ""
 msgid "Fallback filter"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:899
+#: htdocs/luci-static/resources/view/fchomo/node.js:942
 msgid "Fallback mode"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:906
+#: htdocs/luci-static/resources/view/fchomo/node.js:949
 msgid "Fallback relay"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1236
-#: htdocs/luci-static/resources/view/fchomo/node.js:2717
+#: htdocs/luci-static/resources/view/fchomo/node.js:2760
 msgid "Filter nodes that meet keywords or regexps."
 msgstr ""
 
@@ -1313,13 +1325,17 @@ msgid "Final DNS server (For poisoned domains)"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo/listeners.js:138
-#: htdocs/luci-static/resources/view/fchomo/node.js:1686
+#: htdocs/luci-static/resources/view/fchomo/node.js:1729
 msgid "Firewall"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:459
-#: htdocs/luci-static/resources/view/fchomo/node.js:586
+#: htdocs/luci-static/resources/fchomo/listeners.js:460
+#: htdocs/luci-static/resources/view/fchomo/node.js:587
 msgid "Flow"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/fchomo/node.js:689
+msgid "Flow idle timeout. Checked once per minute."
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1225
@@ -1329,23 +1345,23 @@ msgid ""
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1185
-#: htdocs/luci-static/resources/view/fchomo/node.js:2576
-#: htdocs/luci-static/resources/view/fchomo/node.js:2584
-#: htdocs/luci-static/resources/view/fchomo/node.js:2710
+#: htdocs/luci-static/resources/view/fchomo/node.js:2619
+#: htdocs/luci-static/resources/view/fchomo/node.js:2627
+#: htdocs/luci-static/resources/view/fchomo/node.js:2753
 msgid ""
 "For format see <a target=\"_blank\" href=\"%s\" rel=\"noreferrer "
 "noopener\">%s</a>."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:901
+#: htdocs/luci-static/resources/view/fchomo/node.js:944
 msgid "Force"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1931
+#: htdocs/luci-static/resources/view/fchomo/node.js:1974
 msgid "Force DNS remote resolution."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1311
+#: htdocs/luci-static/resources/view/fchomo/node.js:1354
 msgid "Force UDP"
 msgstr ""
 
@@ -1357,7 +1373,7 @@ msgstr ""
 msgid "Format"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:837
+#: htdocs/luci-static/resources/fchomo/listeners.js:858
 msgid "Forwarding rate limit"
 msgstr ""
 
@@ -1368,7 +1384,7 @@ msgstr ""
 msgid "FullCombo Shark!"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2002
+#: htdocs/luci-static/resources/view/fchomo/node.js:2045
 msgid "GET"
 msgstr ""
 
@@ -1376,8 +1392,8 @@ msgstr ""
 msgid "GFW list version"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:545
-#: htdocs/luci-static/resources/view/fchomo/node.js:770
+#: htdocs/luci-static/resources/fchomo/listeners.js:548
+#: htdocs/luci-static/resources/view/fchomo/node.js:813
 msgid "Gecko"
 msgstr ""
 
@@ -1388,7 +1404,7 @@ msgstr ""
 #: htdocs/luci-static/resources/fchomo/listeners.js:119
 #: htdocs/luci-static/resources/view/fchomo/client.js:1040
 #: htdocs/luci-static/resources/view/fchomo/node.js:252
-#: htdocs/luci-static/resources/view/fchomo/node.js:2386
+#: htdocs/luci-static/resources/view/fchomo/node.js:2429
 msgid "General fields"
 msgstr ""
 
@@ -1396,19 +1412,19 @@ msgstr ""
 msgid "General settings"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:733
 #: htdocs/luci-static/resources/fchomo.js:735
-#: htdocs/luci-static/resources/fchomo.js:750
+#: htdocs/luci-static/resources/fchomo.js:737
 #: htdocs/luci-static/resources/fchomo.js:752
-#: htdocs/luci-static/resources/fchomo/listeners.js:268
-#: htdocs/luci-static/resources/fchomo/listeners.js:298
-#: htdocs/luci-static/resources/fchomo/listeners.js:300
-#: htdocs/luci-static/resources/fchomo/listeners.js:349
-#: htdocs/luci-static/resources/fchomo/listeners.js:351
-#: htdocs/luci-static/resources/fchomo/listeners.js:1013
-#: htdocs/luci-static/resources/fchomo/listeners.js:1255
+#: htdocs/luci-static/resources/fchomo.js:754
+#: htdocs/luci-static/resources/fchomo/listeners.js:269
+#: htdocs/luci-static/resources/fchomo/listeners.js:299
+#: htdocs/luci-static/resources/fchomo/listeners.js:301
+#: htdocs/luci-static/resources/fchomo/listeners.js:350
+#: htdocs/luci-static/resources/fchomo/listeners.js:352
+#: htdocs/luci-static/resources/fchomo/listeners.js:1034
+#: htdocs/luci-static/resources/fchomo/listeners.js:1276
 #: htdocs/luci-static/resources/view/fchomo/global.js:619
-#: htdocs/luci-static/resources/view/fchomo/node.js:2544
+#: htdocs/luci-static/resources/view/fchomo/node.js:2587
 msgid "Generate"
 msgstr ""
 
@@ -1455,7 +1471,7 @@ msgstr ""
 msgid "Global Authentication"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:610
+#: htdocs/luci-static/resources/view/fchomo/node.js:611
 msgid "Global padding"
 msgstr ""
 
@@ -1463,7 +1479,7 @@ msgstr ""
 msgid "Google"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:296
+#: htdocs/luci-static/resources/fchomo.js:298
 msgid "Google FCM"
 msgstr ""
 
@@ -1476,49 +1492,50 @@ msgid "Group"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo.js:191
-#: htdocs/luci-static/resources/fchomo.js:228
-#: htdocs/luci-static/resources/fchomo/listeners.js:769
-#: htdocs/luci-static/resources/view/fchomo/node.js:1377
-#: htdocs/luci-static/resources/view/fchomo/node.js:1949
-#: htdocs/luci-static/resources/view/fchomo/node.js:1962
-#: htdocs/luci-static/resources/view/fchomo/node.js:1969
+#: htdocs/luci-static/resources/fchomo.js:229
+#: htdocs/luci-static/resources/fchomo/listeners.js:790
+#: htdocs/luci-static/resources/view/fchomo/node.js:682
+#: htdocs/luci-static/resources/view/fchomo/node.js:1420
+#: htdocs/luci-static/resources/view/fchomo/node.js:1992
+#: htdocs/luci-static/resources/view/fchomo/node.js:2005
+#: htdocs/luci-static/resources/view/fchomo/node.js:2012
 msgid "HTTP"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/node.js:333
-#: htdocs/luci-static/resources/view/fchomo/node.js:2024
-#: htdocs/luci-static/resources/view/fchomo/node.js:2556
+#: htdocs/luci-static/resources/view/fchomo/node.js:2067
+#: htdocs/luci-static/resources/view/fchomo/node.js:2599
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:430
 msgid "HTTP header"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:386
-#: htdocs/luci-static/resources/view/fchomo/node.js:495
+#: htdocs/luci-static/resources/fchomo/listeners.js:387
+#: htdocs/luci-static/resources/view/fchomo/node.js:496
 msgid "HTTP mask"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:405
-#: htdocs/luci-static/resources/view/fchomo/node.js:500
-#: htdocs/luci-static/resources/view/fchomo/node.js:537
-#: htdocs/luci-static/resources/view/fchomo/node.js:539
+#: htdocs/luci-static/resources/fchomo/listeners.js:406
+#: htdocs/luci-static/resources/view/fchomo/node.js:501
+#: htdocs/luci-static/resources/view/fchomo/node.js:538
+#: htdocs/luci-static/resources/view/fchomo/node.js:540
 msgid "HTTP mask mode"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:527
+#: htdocs/luci-static/resources/view/fchomo/node.js:528
 msgid "HTTP mask multiplex"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:510
-#: htdocs/luci-static/resources/view/fchomo/node.js:516
+#: htdocs/luci-static/resources/view/fchomo/node.js:511
+#: htdocs/luci-static/resources/view/fchomo/node.js:517
 msgid "HTTP mask: %s"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2001
+#: htdocs/luci-static/resources/view/fchomo/node.js:2044
 msgid "HTTP request method"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:415
-#: htdocs/luci-static/resources/view/fchomo/node.js:523
+#: htdocs/luci-static/resources/fchomo/listeners.js:416
+#: htdocs/luci-static/resources/view/fchomo/node.js:524
 msgid "HTTP root path"
 msgstr ""
 
@@ -1526,15 +1543,19 @@ msgstr ""
 msgid "HTTP/3"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:568
+#: htdocs/luci-static/resources/fchomo/listeners.js:571
 msgid ""
 "HTTP3 server behavior when authentication fails.<br/>A 404 page will be "
 "returned if empty."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1950
-#: htdocs/luci-static/resources/view/fchomo/node.js:1963
-#: htdocs/luci-static/resources/view/fchomo/node.js:1970
+#: htdocs/luci-static/resources/view/fchomo/node.js:683
+msgid "HTTPS"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/fchomo/node.js:1993
+#: htdocs/luci-static/resources/view/fchomo/node.js:2006
+#: htdocs/luci-static/resources/view/fchomo/node.js:2013
 msgid "HTTPUpgrade"
 msgstr ""
 
@@ -1546,58 +1567,58 @@ msgstr ""
 msgid "Handshake mode"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:819
+#: htdocs/luci-static/resources/fchomo/listeners.js:840
 msgid "Handshake target proxy"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:774
+#: htdocs/luci-static/resources/fchomo/listeners.js:795
 msgid "Handshake target that supports TLS 1.3"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:365
-#: htdocs/luci-static/resources/view/fchomo/node.js:1303
+#: htdocs/luci-static/resources/fchomo/listeners.js:366
+#: htdocs/luci-static/resources/view/fchomo/node.js:1346
 msgid "Handshake timeout"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:593
+#: htdocs/luci-static/resources/fchomo/listeners.js:596
 msgid "Header to read real client IP from (e.g. X-Forwarded-For)"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1018
+#: htdocs/luci-static/resources/view/fchomo/node.js:1061
 msgid "Headscale/Tailscale"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:846
+#: htdocs/luci-static/resources/view/fchomo/node.js:889
 msgid "Health check"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1154
-#: htdocs/luci-static/resources/view/fchomo/node.js:2682
+#: htdocs/luci-static/resources/view/fchomo/node.js:2725
 msgid "Health check URL"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1183
-#: htdocs/luci-static/resources/view/fchomo/node.js:2708
+#: htdocs/luci-static/resources/view/fchomo/node.js:2751
 msgid "Health check expected status"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1163
-#: htdocs/luci-static/resources/view/fchomo/node.js:2691
+#: htdocs/luci-static/resources/view/fchomo/node.js:2734
 msgid "Health check interval"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1170
-#: htdocs/luci-static/resources/view/fchomo/node.js:2697
+#: htdocs/luci-static/resources/view/fchomo/node.js:2740
 msgid "Health check timeout"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1042
-#: htdocs/luci-static/resources/view/fchomo/node.js:2388
+#: htdocs/luci-static/resources/view/fchomo/node.js:2431
 msgid "Health fields"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:728
-#: htdocs/luci-static/resources/view/fchomo/node.js:809
+#: htdocs/luci-static/resources/view/fchomo/node.js:771
+#: htdocs/luci-static/resources/view/fchomo/node.js:852
 msgid "Heartbeat interval"
 msgstr ""
 
@@ -1605,29 +1626,29 @@ msgstr ""
 msgid "Hidden"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:782
-#: htdocs/luci-static/resources/view/fchomo/node.js:1382
+#: htdocs/luci-static/resources/fchomo/listeners.js:803
+#: htdocs/luci-static/resources/view/fchomo/node.js:1425
 msgid "Host that supports TLS 1.3"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1255
+#: htdocs/luci-static/resources/view/fchomo/node.js:1298
 msgid "Host-key"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1250
+#: htdocs/luci-static/resources/view/fchomo/node.js:1293
 msgid "Host-key algorithms"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:516
+#: htdocs/luci-static/resources/view/fchomo/node.js:517
 msgid "Host/SNI override"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1120
+#: htdocs/luci-static/resources/view/fchomo/node.js:1163
 msgid "Hostname"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1497
-#: htdocs/luci-static/resources/view/fchomo/node.js:1524
+#: htdocs/luci-static/resources/fchomo.js:1499
+#: htdocs/luci-static/resources/view/fchomo/node.js:1567
 msgid ""
 "Hostname that the client attempts to connect to at the start of the TLS "
 "handshake process."
@@ -1638,12 +1659,12 @@ msgstr ""
 msgid "Hosts"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:203
-#: htdocs/luci-static/resources/fchomo.js:241
+#: htdocs/luci-static/resources/fchomo.js:204
+#: htdocs/luci-static/resources/fchomo.js:243
 msgid "Hysteria2"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:204
+#: htdocs/luci-static/resources/fchomo.js:205
 msgid "Hysteria2 Realm Server"
 msgstr ""
 
@@ -1669,38 +1690,38 @@ msgstr ""
 msgid "IP CIDR"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:685
+#: htdocs/luci-static/resources/view/fchomo/node.js:728
 msgid "IP override"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1261
-#: htdocs/luci-static/resources/view/fchomo/node.js:1271
+#: htdocs/luci-static/resources/view/fchomo/node.js:1304
+#: htdocs/luci-static/resources/view/fchomo/node.js:1314
 msgid "IP stack"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2250
-#: htdocs/luci-static/resources/view/fchomo/node.js:2669
+#: htdocs/luci-static/resources/view/fchomo/node.js:2293
+#: htdocs/luci-static/resources/view/fchomo/node.js:2712
 msgid "IP version"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1824
-#: htdocs/luci-static/resources/view/fchomo/node.js:1834
-#: htdocs/luci-static/resources/view/fchomo/node.js:1838
-#: htdocs/luci-static/resources/view/fchomo/node.js:1850
+#: htdocs/luci-static/resources/view/fchomo/node.js:1867
+#: htdocs/luci-static/resources/view/fchomo/node.js:1877
+#: htdocs/luci-static/resources/view/fchomo/node.js:1881
+#: htdocs/luci-static/resources/view/fchomo/node.js:1893
 msgid "IPv4"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:213
+#: htdocs/luci-static/resources/fchomo.js:214
 msgid "IPv4 only"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1857
-#: htdocs/luci-static/resources/view/fchomo/node.js:1866
-#: htdocs/luci-static/resources/view/fchomo/node.js:1870
+#: htdocs/luci-static/resources/view/fchomo/node.js:1900
+#: htdocs/luci-static/resources/view/fchomo/node.js:1909
+#: htdocs/luci-static/resources/view/fchomo/node.js:1913
 msgid "IPv6"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:214
+#: htdocs/luci-static/resources/fchomo.js:215
 msgid "IPv6 only"
 msgstr ""
 
@@ -1713,19 +1734,20 @@ msgstr ""
 msgid "Icon"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:658
+#: htdocs/luci-static/resources/view/fchomo/node.js:659
 msgid "Idle session check interval"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:665
+#: htdocs/luci-static/resources/view/fchomo/node.js:666
 msgid "Idle session timeout"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:705
+#: htdocs/luci-static/resources/fchomo/listeners.js:726
+#: htdocs/luci-static/resources/view/fchomo/node.js:688
 msgid "Idle timeout"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1758
+#: htdocs/luci-static/resources/fchomo.js:1760
 msgid "If All ports is selected, uncheck others"
 msgstr ""
 
@@ -1733,17 +1755,17 @@ msgstr ""
 msgid "If Block is selected, uncheck others"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:535
+#: htdocs/luci-static/resources/fchomo/listeners.js:538
 msgid "Ignore client bandwidth"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1215
+#: htdocs/luci-static/resources/view/fchomo/node.js:1258
 msgid ""
 "Ignore the number of intermediate hops and select the path with the lowest "
 "total latency."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:944
+#: htdocs/luci-static/resources/fchomo.js:946
 msgid "Import"
 msgstr ""
 
@@ -1759,8 +1781,8 @@ msgstr ""
 #: htdocs/luci-static/resources/view/fchomo/client.js:1741
 #: htdocs/luci-static/resources/view/fchomo/client.js:1776
 #: htdocs/luci-static/resources/view/fchomo/client.js:1797
-#: htdocs/luci-static/resources/view/fchomo/node.js:2276
-#: htdocs/luci-static/resources/view/fchomo/node.js:2374
+#: htdocs/luci-static/resources/view/fchomo/node.js:2319
+#: htdocs/luci-static/resources/view/fchomo/node.js:2417
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:164
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:258
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:260
@@ -1773,54 +1795,56 @@ msgstr ""
 msgid "Import rule-set links"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:524
-#: htdocs/luci-static/resources/fchomo/listeners.js:530
-#: htdocs/luci-static/resources/view/fchomo/node.js:744
-#: htdocs/luci-static/resources/view/fchomo/node.js:750
-#: htdocs/luci-static/resources/view/fchomo/node.js:2621
-#: htdocs/luci-static/resources/view/fchomo/node.js:2627
+#: htdocs/luci-static/resources/fchomo/listeners.js:527
+#: htdocs/luci-static/resources/fchomo/listeners.js:533
+#: htdocs/luci-static/resources/view/fchomo/node.js:787
+#: htdocs/luci-static/resources/view/fchomo/node.js:793
+#: htdocs/luci-static/resources/view/fchomo/node.js:2664
+#: htdocs/luci-static/resources/view/fchomo/node.js:2670
 msgid "In Mbps."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:838
+#: htdocs/luci-static/resources/fchomo/listeners.js:859
 msgid "In bps. 0 means no speed limit."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2464
+#: htdocs/luci-static/resources/view/fchomo/node.js:2507
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:403
 msgid "In bytes. <code>%s</code> will be used if empty."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2069
+#: htdocs/luci-static/resources/view/fchomo/node.js:2112
 msgid ""
 "In bytes. Larger windows may improve high-bandwidth/high-latency downloads "
 "but increase memory use and loaded latency."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1326
-#: htdocs/luci-static/resources/view/fchomo/node.js:729
-#: htdocs/luci-static/resources/view/fchomo/node.js:736
-#: htdocs/luci-static/resources/view/fchomo/node.js:810
+#: htdocs/luci-static/resources/fchomo/listeners.js:1347
+#: htdocs/luci-static/resources/view/fchomo/node.js:772
+#: htdocs/luci-static/resources/view/fchomo/node.js:779
+#: htdocs/luci-static/resources/view/fchomo/node.js:853
 msgid "In millisecond."
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1171
 #: htdocs/luci-static/resources/view/fchomo/client.js:1217
-#: htdocs/luci-static/resources/view/fchomo/node.js:2698
+#: htdocs/luci-static/resources/view/fchomo/node.js:2741
 msgid "In millisecond. <code>%s</code> will be used if empty."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2099
+#: htdocs/luci-static/resources/view/fchomo/node.js:2142
 msgid "In milliseconds."
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo/listeners.js:202
-#: htdocs/luci-static/resources/fchomo/listeners.js:366
-#: htdocs/luci-static/resources/fchomo/listeners.js:516
-#: htdocs/luci-static/resources/fchomo/listeners.js:706
-#: htdocs/luci-static/resources/view/fchomo/node.js:659
-#: htdocs/luci-static/resources/view/fchomo/node.js:666
-#: htdocs/luci-static/resources/view/fchomo/node.js:2040
+#: htdocs/luci-static/resources/fchomo/listeners.js:367
+#: htdocs/luci-static/resources/fchomo/listeners.js:519
+#: htdocs/luci-static/resources/fchomo/listeners.js:727
+#: htdocs/luci-static/resources/view/fchomo/node.js:660
+#: htdocs/luci-static/resources/view/fchomo/node.js:667
+#: htdocs/luci-static/resources/view/fchomo/node.js:689
+#: htdocs/luci-static/resources/view/fchomo/node.js:697
+#: htdocs/luci-static/resources/view/fchomo/node.js:2083
 msgid "In seconds."
 msgstr ""
 
@@ -1828,27 +1852,27 @@ msgstr ""
 #: htdocs/luci-static/resources/view/fchomo/global.js:449
 #: htdocs/luci-static/resources/view/fchomo/global.js:454
 #: htdocs/luci-static/resources/view/fchomo/global.js:540
-#: htdocs/luci-static/resources/view/fchomo/node.js:762
-#: htdocs/luci-static/resources/view/fchomo/node.js:2470
-#: htdocs/luci-static/resources/view/fchomo/node.js:2692
+#: htdocs/luci-static/resources/view/fchomo/node.js:805
+#: htdocs/luci-static/resources/view/fchomo/node.js:2513
+#: htdocs/luci-static/resources/view/fchomo/node.js:2735
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:409
 msgid "In seconds. <code>%s</code> will be used if empty."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1304
+#: htdocs/luci-static/resources/view/fchomo/node.js:1347
 msgid ""
 "In seconds. After configuration, the handshake is not affected by the outer "
 "connection timeout."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:931
-#: htdocs/luci-static/resources/view/fchomo/node.js:1475
+#: htdocs/luci-static/resources/fchomo/listeners.js:952
+#: htdocs/luci-static/resources/view/fchomo/node.js:1518
 msgid ""
 "In the order of one <code>Padding-Length</code> and one <code>Padding-"
 "Interval</code>, infinite concatenation."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:340
+#: htdocs/luci-static/resources/fchomo.js:342
 #: htdocs/luci-static/resources/view/fchomo/global.js:473
 #: htdocs/luci-static/resources/view/fchomo/inbound.js:28
 #: root/usr/share/luci/menu.d/luci-app-fchomo.json:38
@@ -1879,21 +1903,27 @@ msgstr ""
 msgid "Includes all Proxy Node."
 msgstr ""
 
+#: htdocs/luci-static/resources/view/fchomo/node.js:705
+msgid ""
+"Increasing the number of concurrent tunnels reduces the effectiveness of "
+"traffic analysis protection."
+msgstr ""
+
 #: htdocs/luci-static/resources/fchomo.js:130
 msgid "Info"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:615
-#: htdocs/luci-static/resources/view/fchomo/node.js:816
+#: htdocs/luci-static/resources/fchomo/listeners.js:693
+#: htdocs/luci-static/resources/view/fchomo/node.js:859
 msgid "Initial congestion window size"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2403
+#: htdocs/luci-static/resources/view/fchomo/node.js:2446
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:299
 msgid "Inline"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:876
+#: htdocs/luci-static/resources/view/fchomo/node.js:919
 msgid "Insane"
 msgstr ""
 
@@ -1901,61 +1931,61 @@ msgstr ""
 msgid "Interface Control"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:735
-#: htdocs/luci-static/resources/fchomo/listeners.js:754
-#: htdocs/luci-static/resources/fchomo/listeners.js:759
-#: htdocs/luci-static/resources/fchomo/listeners.js:1163
-#: htdocs/luci-static/resources/fchomo/listeners.js:1279
-#: htdocs/luci-static/resources/view/fchomo/node.js:1343
-#: htdocs/luci-static/resources/view/fchomo/node.js:1362
-#: htdocs/luci-static/resources/view/fchomo/node.js:1367
-#: htdocs/luci-static/resources/view/fchomo/node.js:1660
+#: htdocs/luci-static/resources/fchomo/listeners.js:756
+#: htdocs/luci-static/resources/fchomo/listeners.js:775
+#: htdocs/luci-static/resources/fchomo/listeners.js:780
+#: htdocs/luci-static/resources/fchomo/listeners.js:1184
+#: htdocs/luci-static/resources/fchomo/listeners.js:1300
+#: htdocs/luci-static/resources/view/fchomo/node.js:1386
+#: htdocs/luci-static/resources/view/fchomo/node.js:1405
+#: htdocs/luci-static/resources/view/fchomo/node.js:1410
+#: htdocs/luci-static/resources/view/fchomo/node.js:1703
 msgid "JLS"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:943
+#: htdocs/luci-static/resources/view/fchomo/node.js:986
 msgid "Join %s. Format: <code>%s</code>"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo.js:82
 #: htdocs/luci-static/resources/fchomo.js:89
 #: htdocs/luci-static/resources/fchomo.js:97
-#: htdocs/luci-static/resources/fchomo.js:211
-#: htdocs/luci-static/resources/fchomo.js:454
-#: htdocs/luci-static/resources/fchomo/listeners.js:445
-#: htdocs/luci-static/resources/view/fchomo/node.js:572
-#: htdocs/luci-static/resources/view/fchomo/node.js:1197
-#: htdocs/luci-static/resources/view/fchomo/node.js:1262
-#: htdocs/luci-static/resources/view/fchomo/node.js:2643
+#: htdocs/luci-static/resources/fchomo.js:212
+#: htdocs/luci-static/resources/fchomo.js:456
+#: htdocs/luci-static/resources/fchomo/listeners.js:446
+#: htdocs/luci-static/resources/view/fchomo/node.js:573
+#: htdocs/luci-static/resources/view/fchomo/node.js:1240
+#: htdocs/luci-static/resources/view/fchomo/node.js:1305
+#: htdocs/luci-static/resources/view/fchomo/node.js:2686
 msgid "Keep default"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2135
+#: htdocs/luci-static/resources/view/fchomo/node.js:2178
 msgid "Keep-alive period"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:397
+#: htdocs/luci-static/resources/view/fchomo/node.js:398
 msgid "Key"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1533
-#: htdocs/luci-static/resources/fchomo/listeners.js:1182
-#: htdocs/luci-static/resources/view/fchomo/node.js:1610
+#: htdocs/luci-static/resources/fchomo.js:1535
+#: htdocs/luci-static/resources/fchomo/listeners.js:1203
+#: htdocs/luci-static/resources/view/fchomo/node.js:1653
 msgid "Key path"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:948
+#: htdocs/luci-static/resources/fchomo/listeners.js:969
 msgid "Keypairs"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:244
+#: htdocs/luci-static/resources/fchomo.js:246
 msgid "L2"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:245
-#: htdocs/luci-static/resources/fchomo.js:246
 #: htdocs/luci-static/resources/fchomo.js:247
 #: htdocs/luci-static/resources/fchomo.js:248
+#: htdocs/luci-static/resources/fchomo.js:249
+#: htdocs/luci-static/resources/fchomo.js:250
 msgid "L3"
 msgstr ""
 
@@ -1967,18 +1997,18 @@ msgstr ""
 #: htdocs/luci-static/resources/view/fchomo/client.js:1747
 #: htdocs/luci-static/resources/view/fchomo/client.js:1803
 #: htdocs/luci-static/resources/view/fchomo/node.js:262
-#: htdocs/luci-static/resources/view/fchomo/node.js:2391
-#: htdocs/luci-static/resources/view/fchomo/node.js:2781
+#: htdocs/luci-static/resources/view/fchomo/node.js:2434
+#: htdocs/luci-static/resources/view/fchomo/node.js:2824
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:278
 msgid "Label"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1214
+#: htdocs/luci-static/resources/view/fchomo/node.js:1257
 msgid "Latency first"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1177
-#: htdocs/luci-static/resources/view/fchomo/node.js:2703
+#: htdocs/luci-static/resources/view/fchomo/node.js:2746
 msgid "Lazy"
 msgstr ""
 
@@ -1990,12 +2020,12 @@ msgstr ""
 msgid "Lazy query."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:407
-#: htdocs/luci-static/resources/view/fchomo/node.js:502
+#: htdocs/luci-static/resources/fchomo/listeners.js:408
+#: htdocs/luci-static/resources/view/fchomo/node.js:503
 msgid "Legacy"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:468
+#: htdocs/luci-static/resources/fchomo/listeners.js:469
 msgid ""
 "Legacy protocol support (VMess MD5 Authentication) is provided for "
 "compatibility purposes only, use of alterId > 1 is not recommended."
@@ -2005,19 +2035,19 @@ msgstr ""
 msgid "Less compatibility and sometimes better performance."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1177
+#: htdocs/luci-static/resources/view/fchomo/node.js:1220
 msgid "List of exit nodes to use (%s of peer nodes)."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1185
+#: htdocs/luci-static/resources/view/fchomo/node.js:1228
 msgid ""
 "List of local subnets (CIDR) to be open to other peers in the EasyTier "
 "network."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1502
-#: htdocs/luci-static/resources/fchomo/listeners.js:1105
-#: htdocs/luci-static/resources/view/fchomo/node.js:1530
+#: htdocs/luci-static/resources/fchomo.js:1504
+#: htdocs/luci-static/resources/fchomo/listeners.js:1126
+#: htdocs/luci-static/resources/view/fchomo/node.js:1573
 msgid "List of supported application level protocols, in order of preference."
 msgstr ""
 
@@ -2035,8 +2065,8 @@ msgstr ""
 
 #: htdocs/luci-static/resources/fchomo/listeners.js:154
 #: htdocs/luci-static/resources/view/fchomo/client.js:1456
-#: htdocs/luci-static/resources/view/fchomo/node.js:1753
-#: htdocs/luci-static/resources/view/fchomo/node.js:1763
+#: htdocs/luci-static/resources/view/fchomo/node.js:1796
+#: htdocs/luci-static/resources/view/fchomo/node.js:1806
 msgid "Listen port"
 msgstr ""
 
@@ -2048,15 +2078,15 @@ msgstr ""
 msgid "Listen routing mark (Fwmark)"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1800
+#: htdocs/luci-static/resources/view/fchomo/node.js:1843
 msgid "Listeners"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:286
+#: htdocs/luci-static/resources/fchomo.js:288
 msgid "Load balance"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2401
+#: htdocs/luci-static/resources/view/fchomo/node.js:2444
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:297
 msgid "Local"
 msgstr ""
@@ -2077,40 +2107,40 @@ msgstr ""
 msgid "Log level"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:389
+#: htdocs/luci-static/resources/fchomo.js:391
 msgid "Logical"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:887
+#: htdocs/luci-static/resources/view/fchomo/node.js:930
 msgid "Low Bandwidth Mode"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:336
 #: htdocs/luci-static/resources/fchomo/listeners.js:337
 #: htdocs/luci-static/resources/fchomo/listeners.js:338
-#: htdocs/luci-static/resources/fchomo/listeners.js:343
-#: htdocs/luci-static/resources/view/fchomo/node.js:447
+#: htdocs/luci-static/resources/fchomo/listeners.js:339
+#: htdocs/luci-static/resources/fchomo/listeners.js:344
 #: htdocs/luci-static/resources/view/fchomo/node.js:448
 #: htdocs/luci-static/resources/view/fchomo/node.js:449
-#: htdocs/luci-static/resources/view/fchomo/node.js:456
-#: htdocs/luci-static/resources/view/fchomo/node.js:464
+#: htdocs/luci-static/resources/view/fchomo/node.js:450
+#: htdocs/luci-static/resources/view/fchomo/node.js:457
+#: htdocs/luci-static/resources/view/fchomo/node.js:465
 msgid "Low-entropy data stream"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:529
+#: htdocs/luci-static/resources/fchomo.js:531
 msgid "Lowercase only"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/global.js:527
-#: htdocs/luci-static/resources/view/fchomo/node.js:1900
+#: htdocs/luci-static/resources/view/fchomo/node.js:1943
 msgid "MTU"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:247
+#: htdocs/luci-static/resources/fchomo.js:249
 msgid "Masque"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:567
+#: htdocs/luci-static/resources/fchomo/listeners.js:570
 msgid "Masquerade"
 msgstr ""
 
@@ -2142,25 +2172,25 @@ msgstr ""
 msgid "Match rule set."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2046
+#: htdocs/luci-static/resources/view/fchomo/node.js:2089
 msgid "Max Early Data"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:509
-#: htdocs/luci-static/resources/view/fchomo/node.js:710
+#: htdocs/luci-static/resources/fchomo/listeners.js:512
+#: htdocs/luci-static/resources/view/fchomo/node.js:753
 msgid "Max UDP relay packet size"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1402
+#: htdocs/luci-static/resources/fchomo/listeners.js:1423
 msgid "Max buffered posts"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2110
+#: htdocs/luci-static/resources/view/fchomo/node.js:2153
 msgid "Max concurrency"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:475
-#: htdocs/luci-static/resources/view/fchomo/node.js:2115
+#: htdocs/luci-static/resources/view/fchomo/node.js:476
+#: htdocs/luci-static/resources/view/fchomo/node.js:2158
 msgid "Max connections"
 msgstr ""
 
@@ -2168,71 +2198,71 @@ msgstr ""
 msgid "Max count of failures"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:621
-#: htdocs/luci-static/resources/view/fchomo/node.js:822
+#: htdocs/luci-static/resources/fchomo/listeners.js:618
+#: htdocs/luci-static/resources/view/fchomo/node.js:865
 msgid "Max datagram frame size"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:529
-#: htdocs/luci-static/resources/view/fchomo/node.js:749
+#: htdocs/luci-static/resources/fchomo/listeners.js:532
+#: htdocs/luci-static/resources/view/fchomo/node.js:792
 msgid "Max download speed"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1413
-#: htdocs/luci-static/resources/view/fchomo/node.js:2092
+#: htdocs/luci-static/resources/fchomo/listeners.js:1434
+#: htdocs/luci-static/resources/view/fchomo/node.js:2135
 msgid "Max each POST bytes"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1297
+#: htdocs/luci-static/resources/view/fchomo/node.js:1340
 msgid "Max open streams"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:580
+#: htdocs/luci-static/resources/fchomo/listeners.js:583
 msgid "Max realms"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:586
+#: htdocs/luci-static/resources/fchomo/listeners.js:589
 msgid "Max realms per client IP"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2068
+#: htdocs/luci-static/resources/view/fchomo/node.js:2111
 msgid "Max receive buffer per stream"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2125
+#: htdocs/luci-static/resources/view/fchomo/node.js:2168
 msgid "Max request times"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2130
+#: htdocs/luci-static/resources/view/fchomo/node.js:2173
 msgid "Max reusable seconds"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2120
+#: htdocs/luci-static/resources/view/fchomo/node.js:2163
 msgid "Max reuse times"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:523
-#: htdocs/luci-static/resources/view/fchomo/node.js:743
+#: htdocs/luci-static/resources/fchomo/listeners.js:526
+#: htdocs/luci-static/resources/view/fchomo/node.js:786
 msgid "Max upload speed"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2156
-#: htdocs/luci-static/resources/view/fchomo/node.js:2176
+#: htdocs/luci-static/resources/view/fchomo/node.js:2199
+#: htdocs/luci-static/resources/view/fchomo/node.js:2219
 msgid "Maximum connections"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2174
+#: htdocs/luci-static/resources/view/fchomo/node.js:2217
 msgid ""
 "Maximum multiplexed streams in a connection before opening a new connection."
 "<br/>Conflict with <code>%s</code> and <code>%s</code>."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2173
+#: htdocs/luci-static/resources/view/fchomo/node.js:2216
 msgid "Maximum streams"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo.js:195
-#: htdocs/luci-static/resources/fchomo.js:232
+#: htdocs/luci-static/resources/fchomo.js:233
 msgid "Mieru"
 msgstr ""
 
@@ -2248,21 +2278,21 @@ msgstr ""
 msgid "Mihomo server"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:672
+#: htdocs/luci-static/resources/view/fchomo/node.js:673
 msgid "Min of idle sessions to keep"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2098
+#: htdocs/luci-static/resources/view/fchomo/node.js:2141
 msgid "Min posts interval"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2165
+#: htdocs/luci-static/resources/view/fchomo/node.js:2208
 msgid ""
 "Minimum multiplexed streams in a connection before opening a new connection."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2164
-#: htdocs/luci-static/resources/view/fchomo/node.js:2176
+#: htdocs/luci-static/resources/view/fchomo/node.js:2207
+#: htdocs/luci-static/resources/view/fchomo/node.js:2219
 msgid "Minimum streams"
 msgstr ""
 
@@ -2283,8 +2313,8 @@ msgstr ""
 msgid "Mixed port"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1420
-#: htdocs/luci-static/resources/view/fchomo/node.js:2142
+#: htdocs/luci-static/resources/fchomo/listeners.js:1441
+#: htdocs/luci-static/resources/view/fchomo/node.js:2185
 msgid "Multiplex"
 msgstr ""
 
@@ -2297,7 +2327,7 @@ msgstr ""
 msgid "Multiplexing"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:571
+#: htdocs/luci-static/resources/view/fchomo/node.js:572
 msgid "Must be consistent with the server."
 msgstr ""
 
@@ -2306,7 +2336,7 @@ msgstr ""
 msgid "NETWORK"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1818
+#: htdocs/luci-static/resources/view/fchomo/node.js:1861
 msgid "NO Listener"
 msgstr ""
 
@@ -2315,11 +2345,11 @@ msgstr ""
 msgid "NOT"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:673
+#: htdocs/luci-static/resources/fchomo/listeners.js:670
 msgid "Name of the Proxy group as outbound."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2476
+#: htdocs/luci-static/resources/view/fchomo/node.js:2519
 msgid "Name of the Proxy group to download provider."
 msgstr ""
 
@@ -2327,28 +2357,33 @@ msgstr ""
 msgid "Name of the Proxy group to download rule set."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:661
+#: htdocs/luci-static/resources/fchomo/listeners.js:658
 msgid "Name of the Sub rule used for inbound matching."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:694
+#: htdocs/luci-static/resources/view/fchomo/node.js:737
 msgid "Native UDP"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:471
+#: htdocs/luci-static/resources/fchomo.js:473
 msgid "Native appearance"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:362
-#: htdocs/luci-static/resources/view/fchomo/node.js:1071
+#: htdocs/luci-static/resources/fchomo.js:202
+#: htdocs/luci-static/resources/fchomo.js:240
+msgid "Naïve"
+msgstr ""
+
+#: htdocs/luci-static/resources/fchomo.js:364
+#: htdocs/luci-static/resources/view/fchomo/node.js:1114
 msgid "Network"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:712
+#: htdocs/luci-static/resources/fchomo/listeners.js:733
 msgid "Network type"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2645
+#: htdocs/luci-static/resources/view/fchomo/node.js:2688
 msgid "No"
 msgstr ""
 
@@ -2356,7 +2391,7 @@ msgstr ""
 msgid "No Authentication IP ranges"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1397
+#: htdocs/luci-static/resources/fchomo/listeners.js:1418
 msgid "No SSE header"
 msgstr ""
 
@@ -2364,26 +2399,26 @@ msgstr ""
 msgid "No add'l params"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:448
-#: htdocs/luci-static/resources/view/fchomo/node.js:575
+#: htdocs/luci-static/resources/fchomo/listeners.js:449
+#: htdocs/luci-static/resources/view/fchomo/node.js:576
 msgid "No encryption No obfuscation"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2082
+#: htdocs/luci-static/resources/view/fchomo/node.js:2125
 msgid "No gRPC header"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:447
-#: htdocs/luci-static/resources/view/fchomo/node.js:574
+#: htdocs/luci-static/resources/fchomo/listeners.js:448
+#: htdocs/luci-static/resources/view/fchomo/node.js:575
 msgid "No obfuscation"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1178
-#: htdocs/luci-static/resources/view/fchomo/node.js:2704
+#: htdocs/luci-static/resources/view/fchomo/node.js:2747
 msgid "No testing is performed when this provider node is not in use."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:905
+#: htdocs/luci-static/resources/fchomo.js:907
 msgid "No valid %s found."
 msgstr ""
 
@@ -2397,17 +2432,17 @@ msgid "Node"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1240
-#: htdocs/luci-static/resources/view/fchomo/node.js:2722
+#: htdocs/luci-static/resources/view/fchomo/node.js:2765
 msgid "Node exclude filter"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1245
-#: htdocs/luci-static/resources/view/fchomo/node.js:2729
+#: htdocs/luci-static/resources/view/fchomo/node.js:2772
 msgid "Node exclude type"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1235
-#: htdocs/luci-static/resources/view/fchomo/node.js:2716
+#: htdocs/luci-static/resources/view/fchomo/node.js:2759
 msgid "Node filter"
 msgstr ""
 
@@ -2415,15 +2450,15 @@ msgstr ""
 msgid "Node switch tolerance"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1113
+#: htdocs/luci-static/resources/view/fchomo/node.js:1156
 msgid "Node use the same %s and %s as this network."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:498
+#: htdocs/luci-static/resources/fchomo.js:500
 msgid "None"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:872
+#: htdocs/luci-static/resources/view/fchomo/node.js:915
 msgid "Normal"
 msgstr ""
 
@@ -2431,55 +2466,55 @@ msgstr ""
 msgid "Not Installed"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1435
+#: htdocs/luci-static/resources/fchomo.js:1437
 msgid "Not Running"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2747
+#: htdocs/luci-static/resources/view/fchomo/node.js:2790
 msgid "Note: The subscription of provider %s is includes %s."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:530
+#: htdocs/luci-static/resources/view/fchomo/node.js:531
 msgid "OFF"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:532
+#: htdocs/luci-static/resources/view/fchomo/node.js:533
 msgid "ON"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:768
-#: htdocs/luci-static/resources/view/fchomo/node.js:1376
+#: htdocs/luci-static/resources/fchomo/listeners.js:789
+#: htdocs/luci-static/resources/view/fchomo/node.js:1419
 msgid "Obfs Mode"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:562
-#: htdocs/luci-static/resources/view/fchomo/node.js:787
+#: htdocs/luci-static/resources/fchomo/listeners.js:565
+#: htdocs/luci-static/resources/view/fchomo/node.js:830
 msgid "Obfuscate maximum packet size"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:557
-#: htdocs/luci-static/resources/view/fchomo/node.js:782
+#: htdocs/luci-static/resources/fchomo/listeners.js:560
+#: htdocs/luci-static/resources/view/fchomo/node.js:825
 msgid "Obfuscate minimum packet size"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:549
-#: htdocs/luci-static/resources/view/fchomo/node.js:774
+#: htdocs/luci-static/resources/fchomo/listeners.js:552
+#: htdocs/luci-static/resources/view/fchomo/node.js:817
 msgid "Obfuscate password"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:334
-#: htdocs/luci-static/resources/fchomo/listeners.js:542
-#: htdocs/luci-static/resources/view/fchomo/node.js:445
-#: htdocs/luci-static/resources/view/fchomo/node.js:767
+#: htdocs/luci-static/resources/fchomo/listeners.js:335
+#: htdocs/luci-static/resources/fchomo/listeners.js:545
+#: htdocs/luci-static/resources/view/fchomo/node.js:446
+#: htdocs/luci-static/resources/view/fchomo/node.js:810
 msgid "Obfuscate type"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:335
 #: htdocs/luci-static/resources/fchomo/listeners.js:336
-#: htdocs/luci-static/resources/view/fchomo/node.js:446
+#: htdocs/luci-static/resources/fchomo/listeners.js:337
 #: htdocs/luci-static/resources/view/fchomo/node.js:447
-#: htdocs/luci-static/resources/view/fchomo/node.js:455
+#: htdocs/luci-static/resources/view/fchomo/node.js:448
 #: htdocs/luci-static/resources/view/fchomo/node.js:456
+#: htdocs/luci-static/resources/view/fchomo/node.js:457
 msgid "Obfuscated as %s"
 msgstr ""
 
@@ -2487,12 +2522,12 @@ msgstr ""
 msgid "One or more numbers in the range 0-63 separated by commas"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1099
+#: htdocs/luci-static/resources/fchomo/listeners.js:1120
 msgid "Only applicable when %s are used as a frontend."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:343
-#: htdocs/luci-static/resources/view/fchomo/node.js:464
+#: htdocs/luci-static/resources/fchomo/listeners.js:344
+#: htdocs/luci-static/resources/view/fchomo/node.js:465
 msgid "Only applies to the %s."
 msgstr ""
 
@@ -2500,11 +2535,11 @@ msgstr ""
 msgid "Only process traffic from specific interfaces. Leave empty for all."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1801
+#: htdocs/luci-static/resources/view/fchomo/node.js:1844
 msgid "Only the address %s is valid."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1429
+#: htdocs/luci-static/resources/fchomo.js:1431
 msgid "Open Dashboard"
 msgstr ""
 
@@ -2516,17 +2551,17 @@ msgstr ""
 msgid "Option is deprecated. Please use <code>%s</code> instead."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1115
+#: htdocs/luci-static/resources/view/fchomo/node.js:1158
 msgid ""
 "Or temporary-credential node is already trusted via admin-issued credential "
 "propagation."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:369
+#: htdocs/luci-static/resources/fchomo.js:371
 msgid "Other"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2593
+#: htdocs/luci-static/resources/view/fchomo/node.js:2636
 msgid "Other configuration items"
 msgstr ""
 
@@ -2534,9 +2569,9 @@ msgstr ""
 msgid "Outbound"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1513
-#: htdocs/luci-static/resources/view/fchomo/node.js:1582
-#: htdocs/luci-static/resources/view/fchomo/node.js:2632
+#: htdocs/luci-static/resources/fchomo.js:1515
+#: htdocs/luci-static/resources/view/fchomo/node.js:1625
+#: htdocs/luci-static/resources/view/fchomo/node.js:2675
 msgid "Override cert DNSName"
 msgstr ""
 
@@ -2546,11 +2581,11 @@ msgid "Override destination"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1041
-#: htdocs/luci-static/resources/view/fchomo/node.js:2387
+#: htdocs/luci-static/resources/view/fchomo/node.js:2430
 msgid "Override fields"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:686
+#: htdocs/luci-static/resources/view/fchomo/node.js:729
 msgid "Override the IP address of the server that DNS response."
 msgstr ""
 
@@ -2566,7 +2601,7 @@ msgstr ""
 msgid "Override the existing ECS in original request."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1637
+#: htdocs/luci-static/resources/view/fchomo/node.js:1680
 msgid "Overrides the server domain name used for HTTPS record queries."
 msgstr ""
 
@@ -2574,47 +2609,47 @@ msgstr ""
 msgid "Overview"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2003
+#: htdocs/luci-static/resources/view/fchomo/node.js:2046
 msgid "POST"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2004
+#: htdocs/luci-static/resources/view/fchomo/node.js:2047
 msgid "PUT"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:622
+#: htdocs/luci-static/resources/view/fchomo/node.js:623
 msgid "Packet encoding"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2087
+#: htdocs/luci-static/resources/view/fchomo/node.js:2130
 msgid "Padding bytes"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:359
-#: htdocs/luci-static/resources/view/fchomo/node.js:469
+#: htdocs/luci-static/resources/fchomo/listeners.js:360
+#: htdocs/luci-static/resources/view/fchomo/node.js:470
 msgid "Padding rate"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:498
+#: htdocs/luci-static/resources/fchomo/listeners.js:499
 msgid "Padding scheme"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:929
-#: htdocs/luci-static/resources/view/fchomo/node.js:1473
+#: htdocs/luci-static/resources/fchomo/listeners.js:950
+#: htdocs/luci-static/resources/view/fchomo/node.js:1516
 msgid "Paddings"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo/listeners.js:167
 #: htdocs/luci-static/resources/fchomo/listeners.js:184
-#: htdocs/luci-static/resources/fchomo/listeners.js:797
+#: htdocs/luci-static/resources/fchomo/listeners.js:818
 #: htdocs/luci-static/resources/view/fchomo/node.js:327
 #: htdocs/luci-static/resources/view/fchomo/node.js:348
-#: htdocs/luci-static/resources/view/fchomo/node.js:1397
+#: htdocs/luci-static/resources/view/fchomo/node.js:1440
 msgid "Password"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:639
-#: htdocs/luci-static/resources/view/fchomo/node.js:840
+#: htdocs/luci-static/resources/fchomo/listeners.js:636
+#: htdocs/luci-static/resources/view/fchomo/node.js:883
 msgid "Path MTU Discovery"
 msgstr ""
 
@@ -2626,17 +2661,17 @@ msgstr ""
 msgid "Path in bundle: <code>%s</code>"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:850
-#: htdocs/luci-static/resources/view/fchomo/node.js:2451
+#: htdocs/luci-static/resources/fchomo/listeners.js:871
+#: htdocs/luci-static/resources/view/fchomo/node.js:2494
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:384
 msgid "Payload"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:979
+#: htdocs/luci-static/resources/view/fchomo/node.js:1022
 msgid "Peer public key"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1125
+#: htdocs/luci-static/resources/view/fchomo/node.js:1168
 msgid "Peers"
 msgstr ""
 
@@ -2646,15 +2681,15 @@ msgid ""
 "it is not needed."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1006
+#: htdocs/luci-static/resources/view/fchomo/node.js:1049
 msgid "Periodically sends data packets to maintain connection persistence."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1005
+#: htdocs/luci-static/resources/view/fchomo/node.js:1048
 msgid "Persistent keepalive"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:880
+#: htdocs/luci-static/resources/view/fchomo/node.js:923
 msgid "Physical MTU"
 msgstr ""
 
@@ -2675,8 +2710,8 @@ msgid ""
 "standards."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2424
-#: htdocs/luci-static/resources/view/fchomo/node.js:2450
+#: htdocs/luci-static/resources/view/fchomo/node.js:2467
+#: htdocs/luci-static/resources/view/fchomo/node.js:2493
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:357
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:383
 msgid ""
@@ -2690,13 +2725,13 @@ msgstr ""
 #: htdocs/luci-static/resources/view/fchomo/client.js:1530
 #: htdocs/luci-static/resources/view/fchomo/client.js:1725
 #: htdocs/luci-static/resources/view/fchomo/client.js:1777
-#: htdocs/luci-static/resources/view/fchomo/node.js:2277
+#: htdocs/luci-static/resources/view/fchomo/node.js:2320
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:165
 msgid "Please type <code>%s</code> fields of mihomo config.</br>"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:725
-#: htdocs/luci-static/resources/view/fchomo/node.js:1331
+#: htdocs/luci-static/resources/fchomo/listeners.js:746
+#: htdocs/luci-static/resources/view/fchomo/node.js:1374
 msgid "Plugin"
 msgstr ""
 
@@ -2705,21 +2740,21 @@ msgstr ""
 msgid "Plugin fields"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:731
-#: htdocs/luci-static/resources/view/fchomo/node.js:1337
+#: htdocs/luci-static/resources/fchomo/listeners.js:752
+#: htdocs/luci-static/resources/view/fchomo/node.js:1380
 msgid "Plugin type"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:333
+#: htdocs/luci-static/resources/fchomo.js:335
 #: htdocs/luci-static/resources/view/fchomo/node.js:282
 msgid "Port"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1767
+#: htdocs/luci-static/resources/fchomo.js:1769
 msgid "Port %s already exists!"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:761
+#: htdocs/luci-static/resources/view/fchomo/node.js:804
 msgid "Port hop interval"
 msgstr ""
 
@@ -2732,26 +2767,26 @@ msgid "Ports"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo/listeners.js:154
-#: htdocs/luci-static/resources/view/fchomo/node.js:756
+#: htdocs/luci-static/resources/view/fchomo/node.js:799
 msgid "Ports pool"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:426
-#: htdocs/luci-static/resources/fchomo/listeners.js:574
-#: htdocs/luci-static/resources/view/fchomo/node.js:547
-#: htdocs/luci-static/resources/view/fchomo/node.js:986
+#: htdocs/luci-static/resources/fchomo/listeners.js:427
+#: htdocs/luci-static/resources/fchomo/listeners.js:577
+#: htdocs/luci-static/resources/view/fchomo/node.js:548
+#: htdocs/luci-static/resources/view/fchomo/node.js:1029
 msgid "Pre-shared key"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1476
+#: htdocs/luci-static/resources/fchomo.js:1478
 msgid "Pre-shared key of rendezvous server"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:215
+#: htdocs/luci-static/resources/fchomo.js:216
 msgid "Prefer IPv4"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:216
+#: htdocs/luci-static/resources/fchomo.js:217
 msgid "Prefer IPv6"
 msgstr ""
 
@@ -2760,34 +2795,34 @@ msgid ""
 "Prevent ICMP loopback issues in some cases. Ping will not show real delay."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1753
-#: htdocs/luci-static/resources/view/fchomo/node.js:1754
+#: htdocs/luci-static/resources/view/fchomo/node.js:1796
+#: htdocs/luci-static/resources/view/fchomo/node.js:1797
 msgid "Primary"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/global.js:771
 #: htdocs/luci-static/resources/view/fchomo/global.js:788
-#: htdocs/luci-static/resources/view/fchomo/node.js:2238
-#: htdocs/luci-static/resources/view/fchomo/node.js:2245
-#: htdocs/luci-static/resources/view/fchomo/node.js:2657
-#: htdocs/luci-static/resources/view/fchomo/node.js:2664
+#: htdocs/luci-static/resources/view/fchomo/node.js:2281
+#: htdocs/luci-static/resources/view/fchomo/node.js:2288
+#: htdocs/luci-static/resources/view/fchomo/node.js:2700
+#: htdocs/luci-static/resources/view/fchomo/node.js:2707
 msgid "Priority: Proxy Node > Global."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1241
+#: htdocs/luci-static/resources/view/fchomo/node.js:1284
 msgid "Priv-key"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1245
+#: htdocs/luci-static/resources/view/fchomo/node.js:1288
 msgid "Priv-key passphrase"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:958
-#: htdocs/luci-static/resources/view/fchomo/node.js:1056
+#: htdocs/luci-static/resources/view/fchomo/node.js:1001
+#: htdocs/luci-static/resources/view/fchomo/node.js:1099
 msgid "Private key"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:350
+#: htdocs/luci-static/resources/fchomo.js:352
 msgid "Process"
 msgstr ""
 
@@ -2795,33 +2830,34 @@ msgstr ""
 msgid "Process matching mode"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2583
+#: htdocs/luci-static/resources/view/fchomo/node.js:2626
 msgid "Programmable replacement"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/global.js:719
-#: htdocs/luci-static/resources/view/fchomo/node.js:2148
+#: htdocs/luci-static/resources/view/fchomo/node.js:680
+#: htdocs/luci-static/resources/view/fchomo/node.js:2191
 msgid "Protocol"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:617
+#: htdocs/luci-static/resources/view/fchomo/node.js:618
 msgid "Protocol parameter. Enable length block encryption."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:611
+#: htdocs/luci-static/resources/view/fchomo/node.js:612
 msgid ""
 "Protocol parameter. Will waste traffic randomly if enabled (enabled by "
 "default in v2ray and cannot be disabled)."
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1098
-#: htdocs/luci-static/resources/view/fchomo/node.js:2260
-#: htdocs/luci-static/resources/view/fchomo/node.js:2269
-#: htdocs/luci-static/resources/view/fchomo/node.js:2792
+#: htdocs/luci-static/resources/view/fchomo/node.js:2303
+#: htdocs/luci-static/resources/view/fchomo/node.js:2312
+#: htdocs/luci-static/resources/view/fchomo/node.js:2835
 msgid "Provider"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2457
+#: htdocs/luci-static/resources/view/fchomo/node.js:2500
 msgid "Provider URL"
 msgstr ""
 
@@ -2844,20 +2880,20 @@ msgid "Proxy MAC-s"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/node.js:225
-#: htdocs/luci-static/resources/view/fchomo/node.js:2791
+#: htdocs/luci-static/resources/view/fchomo/node.js:2834
 msgid "Proxy Node"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2767
-#: htdocs/luci-static/resources/view/fchomo/node.js:2776
+#: htdocs/luci-static/resources/view/fchomo/node.js:2810
+#: htdocs/luci-static/resources/view/fchomo/node.js:2819
 msgid "Proxy chain"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:672
-#: htdocs/luci-static/resources/fchomo/listeners.js:1046
+#: htdocs/luci-static/resources/fchomo/listeners.js:669
+#: htdocs/luci-static/resources/fchomo/listeners.js:1067
 #: htdocs/luci-static/resources/view/fchomo/client.js:822
 #: htdocs/luci-static/resources/view/fchomo/client.js:1642
-#: htdocs/luci-static/resources/view/fchomo/node.js:2475
+#: htdocs/luci-static/resources/view/fchomo/node.js:2518
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:414
 msgid "Proxy group"
 msgstr ""
@@ -2874,23 +2910,24 @@ msgstr ""
 msgid "Proxy routerself"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:223
-#: htdocs/luci-static/resources/view/fchomo/node.js:975
+#: htdocs/luci-static/resources/fchomo/listeners.js:224
+#: htdocs/luci-static/resources/view/fchomo/node.js:1018
 msgid "Public key"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:695
-#: htdocs/luci-static/resources/view/fchomo/node.js:851
+#: htdocs/luci-static/resources/view/fchomo/node.js:684
+#: htdocs/luci-static/resources/view/fchomo/node.js:738
+#: htdocs/luci-static/resources/view/fchomo/node.js:894
 msgid "QUIC"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:610
-#: htdocs/luci-static/resources/view/fchomo/node.js:804
+#: htdocs/luci-static/resources/fchomo/listeners.js:613
+#: htdocs/luci-static/resources/view/fchomo/node.js:847
 msgid "QUIC based 0-RTT"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:604
-#: htdocs/luci-static/resources/view/fchomo/node.js:793
+#: htdocs/luci-static/resources/fchomo/listeners.js:607
+#: htdocs/luci-static/resources/view/fchomo/node.js:836
 msgid "QUIC versions"
 msgstr ""
 
@@ -2899,39 +2936,39 @@ msgstr ""
 msgid "Quick Reload"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1164
-#: htdocs/luci-static/resources/fchomo/listeners.js:1270
-#: htdocs/luci-static/resources/view/fchomo/node.js:1651
+#: htdocs/luci-static/resources/fchomo/listeners.js:1185
+#: htdocs/luci-static/resources/fchomo/listeners.js:1291
+#: htdocs/luci-static/resources/view/fchomo/node.js:1694
 msgid "REALITY"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1677
+#: htdocs/luci-static/resources/view/fchomo/node.js:1720
 msgid "REALITY X25519MLKEM768 PQC support"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1318
+#: htdocs/luci-static/resources/fchomo/listeners.js:1339
 msgid "REALITY certificate issued to"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1286
+#: htdocs/luci-static/resources/fchomo/listeners.js:1307
 msgid "REALITY handshake server"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1325
+#: htdocs/luci-static/resources/fchomo/listeners.js:1346
 msgid "REALITY max time difference"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1293
+#: htdocs/luci-static/resources/fchomo/listeners.js:1314
 msgid "REALITY private key"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1308
-#: htdocs/luci-static/resources/view/fchomo/node.js:1667
+#: htdocs/luci-static/resources/fchomo/listeners.js:1329
+#: htdocs/luci-static/resources/view/fchomo/node.js:1710
 msgid "REALITY public key"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1312
-#: htdocs/luci-static/resources/view/fchomo/node.js:1672
+#: htdocs/luci-static/resources/fchomo/listeners.js:1333
+#: htdocs/luci-static/resources/view/fchomo/node.js:1715
 msgid "REALITY short ID"
 msgstr ""
 
@@ -2945,9 +2982,9 @@ msgstr ""
 msgid "REMATCH-NAME marking"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:904
-#: htdocs/luci-static/resources/fchomo/listeners.js:921
-#: htdocs/luci-static/resources/view/fchomo/node.js:1465
+#: htdocs/luci-static/resources/fchomo/listeners.js:925
+#: htdocs/luci-static/resources/fchomo/listeners.js:942
+#: htdocs/luci-static/resources/view/fchomo/node.js:1508
 msgid "RTT"
 msgstr ""
 
@@ -2955,7 +2992,7 @@ msgstr ""
 msgid "RULE-SET"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:463
+#: htdocs/luci-static/resources/fchomo.js:465
 msgid "Random"
 msgstr ""
 
@@ -2963,23 +3000,23 @@ msgstr ""
 msgid "Random will be used if empty."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:473
+#: htdocs/luci-static/resources/fchomo.js:475
 msgid "Randomized traffic characteristics"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1465
+#: htdocs/luci-static/resources/fchomo.js:1467
 msgid "Realm"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1481
+#: htdocs/luci-static/resources/fchomo.js:1483
 msgid "Realm ID"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:597
+#: htdocs/luci-static/resources/fchomo/listeners.js:600
 msgid "Realm name pattern"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2748
+#: htdocs/luci-static/resources/view/fchomo/node.js:2791
 msgid ""
 "Recommended to adjust Client DNS configuration based on actual conditions."
 msgstr ""
@@ -3000,7 +3037,7 @@ msgstr ""
 msgid "Redirect TCP + Tun UDP"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:888
+#: htdocs/luci-static/resources/view/fchomo/node.js:931
 msgid "Reduces background traffic and network configuration refresh frequency."
 msgstr ""
 
@@ -3008,7 +3045,7 @@ msgstr ""
 msgid "Refresh every %s seconds."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1422
+#: htdocs/luci-static/resources/fchomo.js:1424
 #: htdocs/luci-static/resources/view/fchomo/client.js:956
 #: htdocs/luci-static/resources/view/fchomo/global.js:193
 #: htdocs/luci-static/resources/view/fchomo/server.js:45
@@ -3019,85 +3056,85 @@ msgstr ""
 msgid "Reload All"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:226
+#: htdocs/luci-static/resources/fchomo.js:227
 msgid "Rematch"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:226
+#: htdocs/luci-static/resources/fchomo.js:227
 msgid "Rematching routing rules"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2402
+#: htdocs/luci-static/resources/view/fchomo/node.js:2445
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:298
 msgid "Remote"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1930
+#: htdocs/luci-static/resources/view/fchomo/node.js:1973
 msgid "Remote DNS resolve"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:871
+#: htdocs/luci-static/resources/view/fchomo/node.js:914
 msgid "Remote trace level"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:864
+#: htdocs/luci-static/resources/view/fchomo/node.js:907
 msgid "Remote trace target"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1688
+#: htdocs/luci-static/resources/fchomo.js:1690
 msgid "Remove"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1693
+#: htdocs/luci-static/resources/fchomo.js:1695
 #: htdocs/luci-static/resources/view/fchomo/node.js:244
 #: htdocs/luci-static/resources/view/fchomo/node.js:246
-#: htdocs/luci-static/resources/view/fchomo/node.js:2378
-#: htdocs/luci-static/resources/view/fchomo/node.js:2380
+#: htdocs/luci-static/resources/view/fchomo/node.js:2421
+#: htdocs/luci-static/resources/view/fchomo/node.js:2423
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:270
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:272
 msgid "Remove idles"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1470
+#: htdocs/luci-static/resources/fchomo.js:1472
 msgid "Rendezvous server"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2574
+#: htdocs/luci-static/resources/view/fchomo/node.js:2617
 msgid "Replace name"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2575
+#: htdocs/luci-static/resources/view/fchomo/node.js:2618
 msgid "Replace node name."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:447
+#: htdocs/luci-static/resources/fchomo.js:449
 msgid "Request"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1376
-#: htdocs/luci-static/resources/view/fchomo/node.js:2010
-#: htdocs/luci-static/resources/view/fchomo/node.js:2017
+#: htdocs/luci-static/resources/fchomo/listeners.js:1397
+#: htdocs/luci-static/resources/view/fchomo/node.js:2053
+#: htdocs/luci-static/resources/view/fchomo/node.js:2060
 msgid "Request path"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:735
+#: htdocs/luci-static/resources/view/fchomo/node.js:778
 msgid "Request timeout"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:450
+#: htdocs/luci-static/resources/fchomo.js:452
 msgid "Require and verify"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:448
+#: htdocs/luci-static/resources/fchomo.js:450
 msgid "Require any"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:481
-#: htdocs/luci-static/resources/view/fchomo/node.js:1678
+#: htdocs/luci-static/resources/fchomo.js:483
+#: htdocs/luci-static/resources/view/fchomo/node.js:1721
 msgid "Requires server support."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1000
+#: htdocs/luci-static/resources/view/fchomo/node.js:1043
 msgid "Reserved field bytes"
 msgstr ""
 
@@ -3105,20 +3142,20 @@ msgstr ""
 msgid "Resources management"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:734
-#: htdocs/luci-static/resources/fchomo/listeners.js:753
-#: htdocs/luci-static/resources/fchomo/listeners.js:758
-#: htdocs/luci-static/resources/fchomo/listeners.js:1162
-#: htdocs/luci-static/resources/fchomo/listeners.js:1278
-#: htdocs/luci-static/resources/view/fchomo/node.js:1342
-#: htdocs/luci-static/resources/view/fchomo/node.js:1361
-#: htdocs/luci-static/resources/view/fchomo/node.js:1366
-#: htdocs/luci-static/resources/view/fchomo/node.js:1659
+#: htdocs/luci-static/resources/fchomo/listeners.js:755
+#: htdocs/luci-static/resources/fchomo/listeners.js:774
+#: htdocs/luci-static/resources/fchomo/listeners.js:779
+#: htdocs/luci-static/resources/fchomo/listeners.js:1183
+#: htdocs/luci-static/resources/fchomo/listeners.js:1299
+#: htdocs/luci-static/resources/view/fchomo/node.js:1385
+#: htdocs/luci-static/resources/view/fchomo/node.js:1404
+#: htdocs/luci-static/resources/view/fchomo/node.js:1409
+#: htdocs/luci-static/resources/view/fchomo/node.js:1702
 msgid "Restls"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:812
-#: htdocs/luci-static/resources/view/fchomo/node.js:1420
+#: htdocs/luci-static/resources/fchomo/listeners.js:833
+#: htdocs/luci-static/resources/view/fchomo/node.js:1463
 msgid "Restls script"
 msgstr ""
 
@@ -3132,23 +3169,27 @@ msgid ""
 "Returns the string input for icon in the API to display in this proxy group."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:531
+#: htdocs/luci-static/resources/view/fchomo/node.js:532
 msgid "Reuse HTTP connections to reduce RTT for each connection establishment."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:528
-#: htdocs/luci-static/resources/view/fchomo/node.js:532
+#: htdocs/luci-static/resources/view/fchomo/node.js:529
+#: htdocs/luci-static/resources/view/fchomo/node.js:533
 msgid "Reusing a single tunnel to carry multiple target connections within it."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1101
-#: htdocs/luci-static/resources/view/fchomo/node.js:1114
+#: htdocs/luci-static/resources/view/fchomo/node.js:1144
+#: htdocs/luci-static/resources/view/fchomo/node.js:1157
 msgid "Room name"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1106
-#: htdocs/luci-static/resources/view/fchomo/node.js:1114
+#: htdocs/luci-static/resources/view/fchomo/node.js:1149
+#: htdocs/luci-static/resources/view/fchomo/node.js:1157
 msgid "Room secret"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/fchomo/node.js:697
+msgid "Rotation cycle for HTTPS and QUIC tunnel partitions."
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/global.js:849
@@ -3164,10 +3205,10 @@ msgstr ""
 msgid "Routing GFW"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:655
+#: htdocs/luci-static/resources/fchomo/listeners.js:652
 #: htdocs/luci-static/resources/view/fchomo/global.js:787
-#: htdocs/luci-static/resources/view/fchomo/node.js:2244
-#: htdocs/luci-static/resources/view/fchomo/node.js:2663
+#: htdocs/luci-static/resources/view/fchomo/node.js:2287
+#: htdocs/luci-static/resources/view/fchomo/node.js:2706
 msgid "Routing mark (Fwmark)"
 msgstr ""
 
@@ -3215,7 +3256,7 @@ msgstr ""
 msgid "Rule set URL"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:874
+#: htdocs/luci-static/resources/view/fchomo/node.js:917
 msgid "Rules"
 msgstr ""
 
@@ -3227,11 +3268,11 @@ msgstr ""
 msgid "Ruleset-URI-Scheme"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1435
+#: htdocs/luci-static/resources/fchomo.js:1437
 msgid "Running"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:293
+#: htdocs/luci-static/resources/fchomo.js:295
 msgid "SMTP"
 msgstr ""
 
@@ -3239,19 +3280,19 @@ msgstr ""
 msgid "SOCKS"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:229
+#: htdocs/luci-static/resources/fchomo.js:230
 msgid "SOCKS5"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:249
+#: htdocs/luci-static/resources/fchomo.js:251
 msgid "SSH"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:294
+#: htdocs/luci-static/resources/fchomo.js:296
 msgid "STUN"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1487
+#: htdocs/luci-static/resources/fchomo.js:1489
 msgid "STUN servers"
 msgstr ""
 
@@ -3259,20 +3300,20 @@ msgstr ""
 msgid "SUB-RULE"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1323
+#: htdocs/luci-static/resources/view/fchomo/node.js:1366
 msgid "SUoT version"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:544
-#: htdocs/luci-static/resources/view/fchomo/node.js:769
+#: htdocs/luci-static/resources/fchomo/listeners.js:547
+#: htdocs/luci-static/resources/view/fchomo/node.js:812
 msgid "Salamander"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:221
+#: htdocs/luci-static/resources/fchomo.js:222
 msgid "Same dstaddr requests. Same node"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:222
+#: htdocs/luci-static/resources/fchomo.js:223
 msgid "Same srcaddr and dstaddr requests. Same node"
 msgstr ""
 
@@ -3281,12 +3322,12 @@ msgstr ""
 msgid "Save"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1763
-#: htdocs/luci-static/resources/view/fchomo/node.js:1764
+#: htdocs/luci-static/resources/view/fchomo/node.js:1806
+#: htdocs/luci-static/resources/view/fchomo/node.js:1807
 msgid "Secondary"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1131
+#: htdocs/luci-static/resources/view/fchomo/node.js:1174
 msgid "Secure mode"
 msgstr ""
 
@@ -3294,7 +3335,7 @@ msgstr ""
 msgid "Segment maximum size"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:283
+#: htdocs/luci-static/resources/fchomo.js:285
 msgid "Select"
 msgstr ""
 
@@ -3302,7 +3343,7 @@ msgstr ""
 msgid "Select Dashboard"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:487
+#: htdocs/luci-static/resources/fchomo.js:489
 msgid "Send padding randomly 0-3333 bytes with 50% probability."
 msgstr ""
 
@@ -3310,18 +3351,18 @@ msgstr ""
 msgid "Send queries to both the <code>%s</code> and the <code>%s</code>."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:476
-#: htdocs/luci-static/resources/fchomo.js:477
+#: htdocs/luci-static/resources/fchomo.js:478
+#: htdocs/luci-static/resources/fchomo.js:479
 msgid "Send random ticket of 300s-600s duration for client 0-RTT reuse."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1111
+#: htdocs/luci-static/resources/view/fchomo/node.js:1154
 msgid "Serve members only"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:904
-#: htdocs/luci-static/resources/fchomo/listeners.js:1153
-#: htdocs/luci-static/resources/fchomo/listeners.js:1183
+#: htdocs/luci-static/resources/fchomo/listeners.js:925
+#: htdocs/luci-static/resources/fchomo/listeners.js:1174
+#: htdocs/luci-static/resources/fchomo/listeners.js:1204
 #: htdocs/luci-static/resources/view/fchomo/server.js:58
 #: root/usr/share/luci/menu.d/luci-app-fchomo.json:62
 msgid "Server"
@@ -3331,19 +3372,19 @@ msgstr ""
 msgid "Server address"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1370
-#: htdocs/luci-static/resources/view/fchomo/node.js:1989
-#: htdocs/luci-static/resources/view/fchomo/node.js:1995
+#: htdocs/luci-static/resources/fchomo/listeners.js:1391
+#: htdocs/luci-static/resources/view/fchomo/node.js:2032
+#: htdocs/luci-static/resources/view/fchomo/node.js:2038
 msgid "Server hostname"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:281
+#: htdocs/luci-static/resources/fchomo/listeners.js:282
 msgid "Server private key"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:308
-#: htdocs/luci-static/resources/view/fchomo/node.js:423
-#: htdocs/luci-static/resources/view/fchomo/node.js:1064
+#: htdocs/luci-static/resources/fchomo/listeners.js:309
+#: htdocs/luci-static/resources/view/fchomo/node.js:424
+#: htdocs/luci-static/resources/view/fchomo/node.js:1107
 msgid "Server public key"
 msgstr ""
 
@@ -3355,44 +3396,44 @@ msgstr ""
 msgid "Service status"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:205
-#: htdocs/luci-static/resources/fchomo.js:242
+#: htdocs/luci-static/resources/fchomo.js:206
+#: htdocs/luci-static/resources/fchomo.js:244
 msgid "ShadowQUIC"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:733
-#: htdocs/luci-static/resources/fchomo/listeners.js:752
-#: htdocs/luci-static/resources/fchomo/listeners.js:757
-#: htdocs/luci-static/resources/fchomo/listeners.js:1161
-#: htdocs/luci-static/resources/fchomo/listeners.js:1277
-#: htdocs/luci-static/resources/view/fchomo/node.js:1341
-#: htdocs/luci-static/resources/view/fchomo/node.js:1360
-#: htdocs/luci-static/resources/view/fchomo/node.js:1365
-#: htdocs/luci-static/resources/view/fchomo/node.js:1658
+#: htdocs/luci-static/resources/fchomo/listeners.js:754
+#: htdocs/luci-static/resources/fchomo/listeners.js:773
+#: htdocs/luci-static/resources/fchomo/listeners.js:778
+#: htdocs/luci-static/resources/fchomo/listeners.js:1182
+#: htdocs/luci-static/resources/fchomo/listeners.js:1298
+#: htdocs/luci-static/resources/view/fchomo/node.js:1384
+#: htdocs/luci-static/resources/view/fchomo/node.js:1403
+#: htdocs/luci-static/resources/view/fchomo/node.js:1408
+#: htdocs/luci-static/resources/view/fchomo/node.js:1701
 msgid "ShadowTLS"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo.js:194
-#: htdocs/luci-static/resources/fchomo.js:230
+#: htdocs/luci-static/resources/fchomo.js:231
 msgid "Shadowsocks"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:480
-#: htdocs/luci-static/resources/view/fchomo/node.js:635
+#: htdocs/luci-static/resources/fchomo/listeners.js:481
+#: htdocs/luci-static/resources/view/fchomo/node.js:636
 msgid "Shadowsocks chipher"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:475
-#: htdocs/luci-static/resources/view/fchomo/node.js:630
+#: htdocs/luci-static/resources/fchomo/listeners.js:476
+#: htdocs/luci-static/resources/view/fchomo/node.js:631
 msgid "Shadowsocks encrypt"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:488
-#: htdocs/luci-static/resources/view/fchomo/node.js:643
+#: htdocs/luci-static/resources/fchomo/listeners.js:489
+#: htdocs/luci-static/resources/view/fchomo/node.js:644
 msgid "Shadowsocks password"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2196
+#: htdocs/luci-static/resources/view/fchomo/node.js:2239
 msgid "Show connections in the dashboard for breaking connections easier."
 msgstr ""
 
@@ -3400,19 +3441,19 @@ msgstr ""
 msgid "Silent"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:220
+#: htdocs/luci-static/resources/fchomo.js:221
 msgid "Simple round-robin all nodes"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2463
+#: htdocs/luci-static/resources/view/fchomo/node.js:2506
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:402
 msgid "Size limit"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1519
+#: htdocs/luci-static/resources/fchomo.js:1521
 #: htdocs/luci-static/resources/view/fchomo/client.js:1663
-#: htdocs/luci-static/resources/view/fchomo/node.js:1588
-#: htdocs/luci-static/resources/view/fchomo/node.js:2638
+#: htdocs/luci-static/resources/view/fchomo/node.js:1631
+#: htdocs/luci-static/resources/view/fchomo/node.js:2681
 msgid "Skip cert verify"
 msgstr ""
 
@@ -3429,7 +3470,7 @@ msgid "Skiped sniffing src address"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo.js:197
-#: htdocs/luci-static/resources/fchomo.js:234
+#: htdocs/luci-static/resources/fchomo.js:235
 msgid "Snell"
 msgstr ""
 
@@ -3445,7 +3486,7 @@ msgstr ""
 msgid "Sniffer settings"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:519
+#: htdocs/luci-static/resources/fchomo.js:521
 msgid "Specify a ID"
 msgstr ""
 
@@ -3456,7 +3497,7 @@ msgid ""
 "commas."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:324
+#: htdocs/luci-static/resources/fchomo.js:326
 msgid "Src-IP"
 msgstr ""
 
@@ -3468,11 +3509,11 @@ msgstr ""
 msgid "Standard"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:297
+#: htdocs/luci-static/resources/fchomo.js:299
 msgid "Steam Client"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:298
+#: htdocs/luci-static/resources/fchomo.js:300
 msgid "Steam P2P"
 msgstr ""
 
@@ -3481,12 +3522,12 @@ msgstr ""
 msgid "Strategy"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:627
-#: htdocs/luci-static/resources/view/fchomo/node.js:828
+#: htdocs/luci-static/resources/fchomo/listeners.js:624
+#: htdocs/luci-static/resources/view/fchomo/node.js:871
 msgid "Stream-level receive window size"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:660
+#: htdocs/luci-static/resources/fchomo/listeners.js:657
 #: htdocs/luci-static/resources/view/fchomo/client.js:1385
 #: htdocs/luci-static/resources/view/fchomo/client.js:1394
 msgid "Sub rule"
@@ -3496,11 +3537,11 @@ msgstr ""
 msgid "Sub rule group"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1184
+#: htdocs/luci-static/resources/view/fchomo/node.js:1227
 msgid "Subnet proxy"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:908
+#: htdocs/luci-static/resources/fchomo.js:910
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:242
 msgid "Successfully imported %s %s of total %s."
 msgstr ""
@@ -3509,28 +3550,28 @@ msgstr ""
 msgid "Successfully updated."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:2060
+#: htdocs/luci-static/resources/fchomo.js:2062
 msgid "Successfully uploaded."
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo.js:196
-#: htdocs/luci-static/resources/fchomo.js:233
+#: htdocs/luci-static/resources/fchomo.js:234
 msgid "Sudoku"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:282
+#: htdocs/luci-static/resources/fchomo/listeners.js:283
 msgid "Sudoku v2 server private key."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:424
+#: htdocs/luci-static/resources/view/fchomo/node.js:425
 msgid "Sudoku v2 server public key."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:404
+#: htdocs/luci-static/resources/view/fchomo/node.js:405
 msgid "Sudoku v2 user private key."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:794
+#: htdocs/luci-static/resources/view/fchomo/node.js:837
 msgid "Support %s, default %s."
 msgstr ""
 
@@ -3554,14 +3595,14 @@ msgstr ""
 #: htdocs/luci-static/resources/fchomo.js:199
 #: htdocs/luci-static/resources/fchomo.js:200
 #: htdocs/luci-static/resources/fchomo.js:201
-#: htdocs/luci-static/resources/fchomo.js:228
-#: htdocs/luci-static/resources/fchomo.js:234
+#: htdocs/luci-static/resources/fchomo.js:229
 #: htdocs/luci-static/resources/fchomo.js:235
 #: htdocs/luci-static/resources/fchomo.js:236
 #: htdocs/luci-static/resources/fchomo.js:237
 #: htdocs/luci-static/resources/fchomo.js:238
-#: htdocs/luci-static/resources/fchomo.js:249
-#: htdocs/luci-static/resources/fchomo/listeners.js:713
+#: htdocs/luci-static/resources/fchomo.js:239
+#: htdocs/luci-static/resources/fchomo.js:251
+#: htdocs/luci-static/resources/fchomo/listeners.js:734
 #: htdocs/luci-static/resources/view/fchomo/client.js:644
 #: htdocs/luci-static/resources/view/fchomo/client.js:720
 msgid "TCP"
@@ -3575,7 +3616,7 @@ msgstr ""
 msgid "TCP idle timeout"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2189
+#: htdocs/luci-static/resources/view/fchomo/node.js:2232
 msgid "TCP only"
 msgstr ""
 
@@ -3592,54 +3633,56 @@ msgstr ""
 #: htdocs/luci-static/resources/fchomo.js:194
 #: htdocs/luci-static/resources/fchomo.js:195
 #: htdocs/luci-static/resources/fchomo.js:196
-#: htdocs/luci-static/resources/fchomo.js:204
-#: htdocs/luci-static/resources/fchomo.js:206
+#: htdocs/luci-static/resources/fchomo.js:202
+#: htdocs/luci-static/resources/fchomo.js:205
 #: htdocs/luci-static/resources/fchomo.js:207
-#: htdocs/luci-static/resources/fchomo.js:227
-#: htdocs/luci-static/resources/fchomo.js:229
+#: htdocs/luci-static/resources/fchomo.js:208
+#: htdocs/luci-static/resources/fchomo.js:228
 #: htdocs/luci-static/resources/fchomo.js:230
-#: htdocs/luci-static/resources/fchomo.js:232
+#: htdocs/luci-static/resources/fchomo.js:231
 #: htdocs/luci-static/resources/fchomo.js:233
-#: htdocs/luci-static/resources/fchomo.js:243
-#: htdocs/luci-static/resources/fchomo.js:248
+#: htdocs/luci-static/resources/fchomo.js:234
+#: htdocs/luci-static/resources/fchomo.js:240
+#: htdocs/luci-static/resources/fchomo.js:245
+#: htdocs/luci-static/resources/fchomo.js:250
 msgid "TCP/UDP"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:382
-#: htdocs/luci-static/resources/view/fchomo/node.js:491
+#: htdocs/luci-static/resources/fchomo/listeners.js:383
+#: htdocs/luci-static/resources/view/fchomo/node.js:492
 msgid "TCP/UDP over native UDP/QUIC"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2220
-#: htdocs/luci-static/resources/view/fchomo/node.js:2599
+#: htdocs/luci-static/resources/view/fchomo/node.js:2263
+#: htdocs/luci-static/resources/view/fchomo/node.js:2642
 msgid "TFO"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1232
+#: htdocs/luci-static/resources/view/fchomo/node.js:1275
 msgid "TLD DNS zone"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1233
+#: htdocs/luci-static/resources/view/fchomo/node.js:1276
 msgid "TLD DNS zone used by MagicDNS, default is %s."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:770
-#: htdocs/luci-static/resources/fchomo/listeners.js:1063
+#: htdocs/luci-static/resources/fchomo/listeners.js:791
+#: htdocs/luci-static/resources/fchomo/listeners.js:1084
 #: htdocs/luci-static/resources/view/fchomo/global.js:561
-#: htdocs/luci-static/resources/view/fchomo/node.js:510
-#: htdocs/luci-static/resources/view/fchomo/node.js:1378
-#: htdocs/luci-static/resources/view/fchomo/node.js:1498
+#: htdocs/luci-static/resources/view/fchomo/node.js:511
+#: htdocs/luci-static/resources/view/fchomo/node.js:1421
+#: htdocs/luci-static/resources/view/fchomo/node.js:1541
 msgid "TLS"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1501
-#: htdocs/luci-static/resources/fchomo/listeners.js:1104
-#: htdocs/luci-static/resources/view/fchomo/node.js:1529
+#: htdocs/luci-static/resources/fchomo.js:1503
+#: htdocs/luci-static/resources/fchomo/listeners.js:1125
+#: htdocs/luci-static/resources/view/fchomo/node.js:1572
 msgid "TLS ALPN"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1496
-#: htdocs/luci-static/resources/view/fchomo/node.js:1523
+#: htdocs/luci-static/resources/fchomo.js:1498
+#: htdocs/luci-static/resources/view/fchomo/node.js:1566
 msgid "TLS SNI"
 msgstr ""
 
@@ -3648,68 +3691,68 @@ msgstr ""
 msgid "TLS fields"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:202
-#: htdocs/luci-static/resources/fchomo.js:239
+#: htdocs/luci-static/resources/fchomo.js:203
+#: htdocs/luci-static/resources/fchomo.js:241
 msgid "TUIC"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:295
+#: htdocs/luci-static/resources/fchomo.js:297
 msgid "TURN"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:246
-#: htdocs/luci-static/resources/view/fchomo/node.js:1012
+#: htdocs/luci-static/resources/fchomo.js:248
+#: htdocs/luci-static/resources/view/fchomo/node.js:1055
 msgid "Tailscale"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:647
+#: htdocs/luci-static/resources/fchomo/listeners.js:644
 msgid "Target address"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:536
+#: htdocs/luci-static/resources/fchomo/listeners.js:539
 msgid ""
 "Tell the client to use the BBR flow control algorithm instead of Hysteria CC."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1824
-#: htdocs/luci-static/resources/view/fchomo/node.js:1833
-#: htdocs/luci-static/resources/view/fchomo/node.js:1837
-#: htdocs/luci-static/resources/view/fchomo/node.js:1850
-#: htdocs/luci-static/resources/view/fchomo/node.js:1857
-#: htdocs/luci-static/resources/view/fchomo/node.js:1865
-#: htdocs/luci-static/resources/view/fchomo/node.js:1869
+#: htdocs/luci-static/resources/view/fchomo/node.js:1867
+#: htdocs/luci-static/resources/view/fchomo/node.js:1876
+#: htdocs/luci-static/resources/view/fchomo/node.js:1880
+#: htdocs/luci-static/resources/view/fchomo/node.js:1893
+#: htdocs/luci-static/resources/view/fchomo/node.js:1900
+#: htdocs/luci-static/resources/view/fchomo/node.js:1908
+#: htdocs/luci-static/resources/view/fchomo/node.js:1912
 msgid "The %s address used by local machine in the %s network."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1534
-#: htdocs/luci-static/resources/fchomo/listeners.js:1183
-#: htdocs/luci-static/resources/view/fchomo/node.js:1611
+#: htdocs/luci-static/resources/fchomo.js:1536
+#: htdocs/luci-static/resources/fchomo/listeners.js:1204
+#: htdocs/luci-static/resources/view/fchomo/node.js:1654
 msgid "The %s private key, in PEM format."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1528
-#: htdocs/luci-static/resources/fchomo/listeners.js:1153
-#: htdocs/luci-static/resources/fchomo/listeners.js:1206
+#: htdocs/luci-static/resources/fchomo.js:1530
+#: htdocs/luci-static/resources/fchomo/listeners.js:1174
+#: htdocs/luci-static/resources/fchomo/listeners.js:1227
 #: htdocs/luci-static/resources/view/fchomo/global.js:582
-#: htdocs/luci-static/resources/view/fchomo/node.js:1597
+#: htdocs/luci-static/resources/view/fchomo/node.js:1640
 msgid "The %s public key, in PEM format."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1631
+#: htdocs/luci-static/resources/view/fchomo/node.js:1674
 msgid ""
 "The ECH parameter of the HTTPS record for the domain. Leave empty to resolve "
 "via DNS."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:398
+#: htdocs/luci-static/resources/view/fchomo/node.js:399
 msgid "The ED25519 available private key or UUID provided by Sudoku server."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:224
+#: htdocs/luci-static/resources/fchomo/listeners.js:225
 msgid "The ED25519 master public key or UUID generated by Sudoku."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:654
+#: htdocs/luci-static/resources/view/fchomo/node.js:655
 msgid "The client metadata sent to the server."
 msgstr ""
 
@@ -3717,16 +3760,22 @@ msgstr ""
 msgid "The default value is 2:00 every day."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1305
+#: htdocs/luci-static/resources/view/fchomo/node.js:1348
 msgid ""
 "The default value is <code>%s</code>, indicating that only the outer "
 "connection timeout is used."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:932
-#: htdocs/luci-static/resources/view/fchomo/node.js:1476
+#: htdocs/luci-static/resources/fchomo/listeners.js:953
+#: htdocs/luci-static/resources/view/fchomo/node.js:1519
 msgid ""
 "The first padding must have a probability of 100% and at least 35 bytes."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/fchomo/node.js:690
+msgid ""
+"The limit for tunnels that have expired or been rotated is reduced to "
+"<code>1/10</code> of the original value."
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/client.js:1834
@@ -3739,40 +3788,40 @@ msgstr ""
 msgid "The matching <code>%s</code> will be deemed as poisoned."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:820
+#: htdocs/luci-static/resources/fchomo/listeners.js:841
 msgid "The proxy used to connect to the handshake target."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1047
+#: htdocs/luci-static/resources/fchomo/listeners.js:1068
 msgid "The proxy used to connect to the rendezvous server."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:930
-#: htdocs/luci-static/resources/view/fchomo/node.js:1474
+#: htdocs/luci-static/resources/fchomo/listeners.js:951
+#: htdocs/luci-static/resources/view/fchomo/node.js:1517
 msgid "The server and client can set different padding parameters."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1264
+#: htdocs/luci-static/resources/fchomo/listeners.js:1285
 #: htdocs/luci-static/resources/view/fchomo/global.js:626
 msgid "This ECH parameter needs to be added to the HTTPS record of the domain."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1522
+#: htdocs/luci-static/resources/fchomo.js:1524
 #: htdocs/luci-static/resources/view/fchomo/client.js:1666
-#: htdocs/luci-static/resources/view/fchomo/node.js:1591
-#: htdocs/luci-static/resources/view/fchomo/node.js:2641
+#: htdocs/luci-static/resources/view/fchomo/node.js:1634
+#: htdocs/luci-static/resources/view/fchomo/node.js:2684
 msgid ""
 "This is <strong>DANGEROUS</strong>, your traffic is almost like "
 "<strong>PLAIN TEXT</strong>! Use at your own risk!"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:700
+#: htdocs/luci-static/resources/view/fchomo/node.js:743
 msgid ""
 "This is the TUIC port of the SUoT protocol, designed to provide a QUIC "
 "stream based UDP relay mode that TUIC does not provide."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1112
+#: htdocs/luci-static/resources/view/fchomo/node.js:1155
 msgid "This node perform handshake or relay traffic only with nodes that:"
 msgstr ""
 
@@ -3799,8 +3848,8 @@ msgstr ""
 msgid "Tproxy port"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:444
-#: htdocs/luci-static/resources/view/fchomo/node.js:570
+#: htdocs/luci-static/resources/fchomo/listeners.js:445
+#: htdocs/luci-static/resources/view/fchomo/node.js:571
 msgid "Traffic mode"
 msgstr ""
 
@@ -3809,18 +3858,18 @@ msgstr ""
 msgid "Traffic pattern"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2829
+#: htdocs/luci-static/resources/view/fchomo/node.js:2872
 msgid "Transit proxy group"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2840
+#: htdocs/luci-static/resources/view/fchomo/node.js:2883
 msgid "Transit proxy node"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo/listeners.js:194
-#: htdocs/luci-static/resources/fchomo/listeners.js:1334
+#: htdocs/luci-static/resources/fchomo/listeners.js:1355
 #: htdocs/luci-static/resources/view/fchomo/node.js:363
-#: htdocs/luci-static/resources/view/fchomo/node.js:1942
+#: htdocs/luci-static/resources/view/fchomo/node.js:1985
 msgid "Transport"
 msgstr ""
 
@@ -3829,8 +3878,8 @@ msgstr ""
 msgid "Transport fields"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1339
-#: htdocs/luci-static/resources/view/fchomo/node.js:1947
+#: htdocs/luci-static/resources/fchomo/listeners.js:1360
+#: htdocs/luci-static/resources/view/fchomo/node.js:1990
 msgid "Transport type"
 msgstr ""
 
@@ -3839,16 +3888,16 @@ msgid "Treat the <code>destination IP</code> as the <code>source IP</code>."
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo.js:200
-#: htdocs/luci-static/resources/fchomo.js:237
+#: htdocs/luci-static/resources/fchomo.js:238
 msgid "Trojan"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:206
-#: htdocs/luci-static/resources/fchomo.js:243
+#: htdocs/luci-static/resources/fchomo.js:207
+#: htdocs/luci-static/resources/fchomo.js:245
 msgid "TrustTunnel"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:592
+#: htdocs/luci-static/resources/fchomo/listeners.js:595
 msgid "Trusted proxy header"
 msgstr ""
 
@@ -3868,11 +3917,15 @@ msgstr ""
 msgid "Tun stack."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:207
+#: htdocs/luci-static/resources/fchomo.js:208
 msgid "Tunnel"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:902
+#: htdocs/luci-static/resources/view/fchomo/node.js:696
+msgid "Tunnel timeout"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/fchomo/node.js:945
 msgid "Turns TCP relay off."
 msgstr ""
 
@@ -3883,27 +3936,27 @@ msgstr ""
 #: htdocs/luci-static/resources/view/fchomo/client.js:861
 #: htdocs/luci-static/resources/view/fchomo/client.js:1059
 #: htdocs/luci-static/resources/view/fchomo/node.js:271
-#: htdocs/luci-static/resources/view/fchomo/node.js:2400
-#: htdocs/luci-static/resources/view/fchomo/node.js:2790
+#: htdocs/luci-static/resources/view/fchomo/node.js:2443
+#: htdocs/luci-static/resources/view/fchomo/node.js:2833
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:296
 msgid "Type"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:202
 #: htdocs/luci-static/resources/fchomo.js:203
-#: htdocs/luci-static/resources/fchomo.js:205
-#: htdocs/luci-static/resources/fchomo.js:239
+#: htdocs/luci-static/resources/fchomo.js:204
+#: htdocs/luci-static/resources/fchomo.js:206
 #: htdocs/luci-static/resources/fchomo.js:241
-#: htdocs/luci-static/resources/fchomo.js:242
+#: htdocs/luci-static/resources/fchomo.js:243
 #: htdocs/luci-static/resources/fchomo.js:244
-#: htdocs/luci-static/resources/fchomo.js:245
 #: htdocs/luci-static/resources/fchomo.js:246
 #: htdocs/luci-static/resources/fchomo.js:247
-#: htdocs/luci-static/resources/fchomo/listeners.js:714
-#: htdocs/luci-static/resources/fchomo/listeners.js:719
+#: htdocs/luci-static/resources/fchomo.js:248
+#: htdocs/luci-static/resources/fchomo.js:249
+#: htdocs/luci-static/resources/fchomo/listeners.js:735
+#: htdocs/luci-static/resources/fchomo/listeners.js:740
 #: htdocs/luci-static/resources/view/fchomo/client.js:643
 #: htdocs/luci-static/resources/view/fchomo/client.js:719
-#: htdocs/luci-static/resources/view/fchomo/node.js:2609
+#: htdocs/luci-static/resources/view/fchomo/node.js:2652
 msgid "UDP"
 msgstr ""
 
@@ -3911,58 +3964,58 @@ msgstr ""
 msgid "UDP NAT expiration time"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:378
-#: htdocs/luci-static/resources/view/fchomo/node.js:487
+#: htdocs/luci-static/resources/fchomo/listeners.js:379
+#: htdocs/luci-static/resources/view/fchomo/node.js:488
 msgid "UDP mode"
+msgstr ""
+
+#: htdocs/luci-static/resources/fchomo/listeners.js:382
+#: htdocs/luci-static/resources/view/fchomo/node.js:491
+msgid "UDP over TCP"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo/listeners.js:381
 #: htdocs/luci-static/resources/view/fchomo/node.js:490
-msgid "UDP over TCP"
-msgstr ""
-
-#: htdocs/luci-static/resources/fchomo/listeners.js:380
-#: htdocs/luci-static/resources/view/fchomo/node.js:489
 msgid "UDP over native UDP/QUIC"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:699
-#: htdocs/luci-static/resources/view/fchomo/node.js:799
+#: htdocs/luci-static/resources/view/fchomo/node.js:742
+#: htdocs/luci-static/resources/view/fchomo/node.js:842
 msgid "UDP over stream"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:705
+#: htdocs/luci-static/resources/view/fchomo/node.js:748
 msgid "UDP over stream version"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:692
+#: htdocs/luci-static/resources/view/fchomo/node.js:735
 msgid "UDP packet relay mode."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:691
+#: htdocs/luci-static/resources/view/fchomo/node.js:734
 msgid "UDP relay mode"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:337
 #: htdocs/luci-static/resources/fchomo/listeners.js:338
-#: htdocs/luci-static/resources/view/fchomo/node.js:448
+#: htdocs/luci-static/resources/fchomo/listeners.js:339
 #: htdocs/luci-static/resources/view/fchomo/node.js:449
+#: htdocs/luci-static/resources/view/fchomo/node.js:450
 msgid "UP: %s; DOWN: %s"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:285
+#: htdocs/luci-static/resources/fchomo.js:287
 msgid "URL test"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:221
-#: htdocs/luci-static/resources/fchomo/listeners.js:453
-#: htdocs/luci-static/resources/fchomo/listeners.js:503
-#: htdocs/luci-static/resources/view/fchomo/node.js:580
-#: htdocs/luci-static/resources/view/fchomo/node.js:679
+#: htdocs/luci-static/resources/fchomo/listeners.js:222
+#: htdocs/luci-static/resources/fchomo/listeners.js:454
+#: htdocs/luci-static/resources/fchomo/listeners.js:506
+#: htdocs/luci-static/resources/view/fchomo/node.js:581
+#: htdocs/luci-static/resources/view/fchomo/node.js:722
 msgid "UUID"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1560
+#: htdocs/luci-static/resources/fchomo.js:1562
 msgid "Unable to download unsupported type: %s"
 msgstr ""
 
@@ -3987,8 +4040,8 @@ msgstr ""
 msgid "Unknown error: %s"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1317
-#: htdocs/luci-static/resources/view/fchomo/node.js:2614
+#: htdocs/luci-static/resources/view/fchomo/node.js:1360
+#: htdocs/luci-static/resources/view/fchomo/node.js:2657
 msgid "UoT"
 msgstr ""
 
@@ -3996,24 +4049,24 @@ msgstr ""
 msgid "Update failed."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2469
+#: htdocs/luci-static/resources/view/fchomo/node.js:2512
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:408
 msgid "Update interval"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1436
-#: htdocs/luci-static/resources/view/fchomo/node.js:2207
+#: htdocs/luci-static/resources/fchomo/listeners.js:1457
+#: htdocs/luci-static/resources/view/fchomo/node.js:2250
 msgid "Upload bandwidth"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1437
-#: htdocs/luci-static/resources/view/fchomo/node.js:2208
+#: htdocs/luci-static/resources/fchomo/listeners.js:1458
+#: htdocs/luci-static/resources/view/fchomo/node.js:2251
 msgid "Upload bandwidth in Mbps."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1174
-#: htdocs/luci-static/resources/fchomo/listeners.js:1214
-#: htdocs/luci-static/resources/view/fchomo/node.js:1602
+#: htdocs/luci-static/resources/fchomo/listeners.js:1195
+#: htdocs/luci-static/resources/fchomo/listeners.js:1235
+#: htdocs/luci-static/resources/view/fchomo/node.js:1645
 msgid "Upload certificate"
 msgstr ""
 
@@ -4021,29 +4074,35 @@ msgstr ""
 msgid "Upload initial package"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1189
-#: htdocs/luci-static/resources/view/fchomo/node.js:1616
+#: htdocs/luci-static/resources/fchomo/listeners.js:1210
+#: htdocs/luci-static/resources/view/fchomo/node.js:1659
 msgid "Upload key"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1177
-#: htdocs/luci-static/resources/fchomo/listeners.js:1192
-#: htdocs/luci-static/resources/fchomo/listeners.js:1217
+#: htdocs/luci-static/resources/fchomo/listeners.js:1198
+#: htdocs/luci-static/resources/fchomo/listeners.js:1213
+#: htdocs/luci-static/resources/fchomo/listeners.js:1238
 #: htdocs/luci-static/resources/view/fchomo/global.js:309
-#: htdocs/luci-static/resources/view/fchomo/node.js:1605
-#: htdocs/luci-static/resources/view/fchomo/node.js:1619
+#: htdocs/luci-static/resources/view/fchomo/node.js:1648
+#: htdocs/luci-static/resources/view/fchomo/node.js:1662
 msgid "Upload..."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1880
+#: htdocs/luci-static/resources/view/fchomo/node.js:698
+msgid ""
+"Upon expiration, the next dial attempt will trigger a rotation. existing "
+"streams may continue to be used."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/fchomo/node.js:1923
 msgid "Use DHCP"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1881
+#: htdocs/luci-static/resources/view/fchomo/node.js:1924
 msgid "Use DHCP to obtain IP address."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:894
+#: htdocs/luci-static/resources/view/fchomo/node.js:937
 msgid "Use protocol-13 extended encryption for outgoing HELLO packets."
 msgstr ""
 
@@ -4053,15 +4112,15 @@ msgstr ""
 msgid "Use sub rule"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1178
+#: htdocs/luci-static/resources/view/fchomo/node.js:1221
 msgid "Used to forward traffic to the specified nodes for external access."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:919
+#: htdocs/luci-static/resources/view/fchomo/node.js:962
 msgid "Used to replace the built-in official %s."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:913
+#: htdocs/luci-static/resources/view/fchomo/node.js:956
 msgid "Used to replace the contents of default %s."
 msgstr ""
 
@@ -4085,9 +4144,9 @@ msgstr ""
 msgid "Used to resolve the domain of the Proxy node."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1514
-#: htdocs/luci-static/resources/view/fchomo/node.js:1583
-#: htdocs/luci-static/resources/view/fchomo/node.js:2633
+#: htdocs/luci-static/resources/fchomo.js:1516
+#: htdocs/luci-static/resources/view/fchomo/node.js:1626
+#: htdocs/luci-static/resources/view/fchomo/node.js:2676
 msgid "Used to verify the hostname on the returned certificates."
 msgstr ""
 
@@ -4096,13 +4155,13 @@ msgid "User Authentication"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo/listeners.js:162
-#: htdocs/luci-static/resources/fchomo/listeners.js:790
+#: htdocs/luci-static/resources/fchomo/listeners.js:811
 #: htdocs/luci-static/resources/view/fchomo/node.js:322
-#: htdocs/luci-static/resources/view/fchomo/node.js:1390
+#: htdocs/luci-static/resources/view/fchomo/node.js:1433
 msgid "Username"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:312
+#: htdocs/luci-static/resources/fchomo/listeners.js:313
 msgid "Users"
 msgstr ""
 
@@ -4110,39 +4169,39 @@ msgstr ""
 msgid "Users filter mode"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:901
+#: htdocs/luci-static/resources/view/fchomo/node.js:944
 msgid "Uses TCP relay only."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:900
+#: htdocs/luci-static/resources/view/fchomo/node.js:943
 msgid "Uses relay after UDP direct failure."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1235
+#: htdocs/luci-static/resources/view/fchomo/node.js:1278
 msgid "Using this in conjunction with %s is recommended."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2058
+#: htdocs/luci-static/resources/view/fchomo/node.js:2101
 msgid "V2ray HTTPUpgrade"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2063
+#: htdocs/luci-static/resources/view/fchomo/node.js:2106
 msgid "V2ray HTTPUpgrade fast open"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo.js:199
-#: htdocs/luci-static/resources/fchomo.js:236
+#: htdocs/luci-static/resources/fchomo.js:237
 msgid "VLESS"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo.js:198
-#: htdocs/luci-static/resources/fchomo.js:235
+#: htdocs/luci-static/resources/fchomo.js:236
 msgid "VMess"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1824
-#: htdocs/luci-static/resources/view/fchomo/node.js:1850
-#: htdocs/luci-static/resources/view/fchomo/node.js:1857
+#: htdocs/luci-static/resources/view/fchomo/node.js:1867
+#: htdocs/luci-static/resources/view/fchomo/node.js:1893
+#: htdocs/luci-static/resources/view/fchomo/node.js:1900
 msgid "VPN"
 msgstr ""
 
@@ -4150,48 +4209,48 @@ msgstr ""
 msgid "VPN fields"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:950
+#: htdocs/luci-static/resources/view/fchomo/node.js:993
 msgid "Valid 16-digit Moon World ID and 10-digit Node ID of Moon Root server."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2406
-#: htdocs/luci-static/resources/view/fchomo/node.js:2796
+#: htdocs/luci-static/resources/view/fchomo/node.js:2449
+#: htdocs/luci-static/resources/view/fchomo/node.js:2839
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:339
 msgid "Value"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:873
+#: htdocs/luci-static/resources/view/fchomo/node.js:916
 msgid "Verbose"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:449
+#: htdocs/luci-static/resources/fchomo.js:451
 msgid "Verify if given"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo/listeners.js:215
-#: htdocs/luci-static/resources/fchomo/listeners.js:433
-#: htdocs/luci-static/resources/fchomo/listeners.js:804
+#: htdocs/luci-static/resources/fchomo/listeners.js:434
+#: htdocs/luci-static/resources/fchomo/listeners.js:825
 #: htdocs/luci-static/resources/view/fchomo/node.js:393
-#: htdocs/luci-static/resources/view/fchomo/node.js:554
-#: htdocs/luci-static/resources/view/fchomo/node.js:1404
+#: htdocs/luci-static/resources/view/fchomo/node.js:555
+#: htdocs/luci-static/resources/view/fchomo/node.js:1447
 msgid "Version"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1412
+#: htdocs/luci-static/resources/view/fchomo/node.js:1455
 msgid "Version hint"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1177
-#: htdocs/luci-static/resources/view/fchomo/node.js:1849
-#: htdocs/luci-static/resources/view/fchomo/node.js:1882
+#: htdocs/luci-static/resources/view/fchomo/node.js:1220
+#: htdocs/luci-static/resources/view/fchomo/node.js:1892
+#: htdocs/luci-static/resources/view/fchomo/node.js:1925
 msgid "Virtual IPv4 address"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1856
+#: htdocs/luci-static/resources/view/fchomo/node.js:1899
 msgid "Virtual IPv6 address"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1823
+#: htdocs/luci-static/resources/view/fchomo/node.js:1866
 msgid "Virtual address"
 msgstr ""
 
@@ -4200,7 +4259,7 @@ msgstr ""
 msgid "Vless Encryption fields"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:486
+#: htdocs/luci-static/resources/fchomo.js:488
 msgid "Wait a random 0-111 milliseconds with 75% probability."
 msgstr ""
 
@@ -4208,16 +4267,16 @@ msgstr ""
 msgid "Warning"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:411
-#: htdocs/luci-static/resources/fchomo/listeners.js:1341
-#: htdocs/luci-static/resources/fchomo/listeners.js:1352
-#: htdocs/luci-static/resources/fchomo/listeners.js:1359
-#: htdocs/luci-static/resources/view/fchomo/node.js:506
-#: htdocs/luci-static/resources/view/fchomo/node.js:537
-#: htdocs/luci-static/resources/view/fchomo/node.js:1952
-#: htdocs/luci-static/resources/view/fchomo/node.js:1965
-#: htdocs/luci-static/resources/view/fchomo/node.js:1972
-#: htdocs/luci-static/resources/view/fchomo/node.js:1978
+#: htdocs/luci-static/resources/fchomo/listeners.js:412
+#: htdocs/luci-static/resources/fchomo/listeners.js:1362
+#: htdocs/luci-static/resources/fchomo/listeners.js:1373
+#: htdocs/luci-static/resources/fchomo/listeners.js:1380
+#: htdocs/luci-static/resources/view/fchomo/node.js:507
+#: htdocs/luci-static/resources/view/fchomo/node.js:538
+#: htdocs/luci-static/resources/view/fchomo/node.js:1995
+#: htdocs/luci-static/resources/view/fchomo/node.js:2008
+#: htdocs/luci-static/resources/view/fchomo/node.js:2015
+#: htdocs/luci-static/resources/view/fchomo/node.js:2021
 msgid "WebSocket"
 msgstr ""
 
@@ -4225,11 +4284,11 @@ msgstr ""
 msgid "When used as a server, HomeProxy is a better choice."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1227
+#: htdocs/luci-static/resources/view/fchomo/node.js:1270
 msgid "Whether to accept DNS configurations distributed by the network."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1039
+#: htdocs/luci-static/resources/view/fchomo/node.js:1082
 msgid "Whether to accept routes advertised by other nodes."
 msgstr ""
 
@@ -4237,57 +4296,57 @@ msgstr ""
 msgid "White list"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:245
+#: htdocs/luci-static/resources/fchomo.js:247
 msgid "WireGuard"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:980
+#: htdocs/luci-static/resources/view/fchomo/node.js:1023
 msgid "WireGuard peer public key."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:987
+#: htdocs/luci-static/resources/view/fchomo/node.js:1030
 msgid "WireGuard pre-shared key."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:959
+#: htdocs/luci-static/resources/view/fchomo/node.js:1002
 msgid "WireGuard requires base64-encoded private keys."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1834
-#: htdocs/luci-static/resources/view/fchomo/node.js:1866
+#: htdocs/luci-static/resources/view/fchomo/node.js:1877
+#: htdocs/luci-static/resources/view/fchomo/node.js:1909
 msgid "Wireguard"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1342
-#: htdocs/luci-static/resources/fchomo/listeners.js:1353
-#: htdocs/luci-static/resources/view/fchomo/node.js:1953
-#: htdocs/luci-static/resources/view/fchomo/node.js:1973
+#: htdocs/luci-static/resources/fchomo/listeners.js:1363
+#: htdocs/luci-static/resources/fchomo/listeners.js:1374
+#: htdocs/luci-static/resources/view/fchomo/node.js:1996
+#: htdocs/luci-static/resources/view/fchomo/node.js:2016
 msgid "XHTTP"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1389
-#: htdocs/luci-static/resources/view/fchomo/node.js:2074
+#: htdocs/luci-static/resources/fchomo/listeners.js:1410
+#: htdocs/luci-static/resources/view/fchomo/node.js:2117
 msgid "XHTTP mode"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2105
+#: htdocs/luci-static/resources/view/fchomo/node.js:2148
 msgid "XMUX"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2110
-#: htdocs/luci-static/resources/view/fchomo/node.js:2115
-#: htdocs/luci-static/resources/view/fchomo/node.js:2120
-#: htdocs/luci-static/resources/view/fchomo/node.js:2125
-#: htdocs/luci-static/resources/view/fchomo/node.js:2130
-#: htdocs/luci-static/resources/view/fchomo/node.js:2135
+#: htdocs/luci-static/resources/view/fchomo/node.js:2153
+#: htdocs/luci-static/resources/view/fchomo/node.js:2158
+#: htdocs/luci-static/resources/view/fchomo/node.js:2163
+#: htdocs/luci-static/resources/view/fchomo/node.js:2168
+#: htdocs/luci-static/resources/view/fchomo/node.js:2173
+#: htdocs/luci-static/resources/view/fchomo/node.js:2178
 msgid "XMUX:"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:897
+#: htdocs/luci-static/resources/fchomo/listeners.js:918
 msgid "XOR mode"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:625
+#: htdocs/luci-static/resources/view/fchomo/node.js:626
 msgid "Xudp (Xray-core)"
 msgstr ""
 
@@ -4295,11 +4354,11 @@ msgstr ""
 msgid "Yaml text"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2644
+#: htdocs/luci-static/resources/view/fchomo/node.js:2687
 msgid "Yes"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1234
+#: htdocs/luci-static/resources/view/fchomo/node.js:1277
 msgid ""
 "You can add %s in the %s to resolve A/PTR records within the virtual network."
 msgstr ""
@@ -4308,47 +4367,47 @@ msgstr ""
 msgid "YouTube"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:2042
+#: htdocs/luci-static/resources/fchomo.js:2044
 msgid "Your %s was successfully uploaded. Size: %sB."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:244
+#: htdocs/luci-static/resources/fchomo.js:246
 msgid "ZeroTier"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:881
+#: htdocs/luci-static/resources/view/fchomo/node.js:924
 msgid "ZeroTier UDP payload MTU."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:422
-#: htdocs/luci-static/resources/fchomo.js:435
-#: htdocs/luci-static/resources/fchomo.js:440
-#: htdocs/luci-static/resources/view/fchomo/node.js:605
+#: htdocs/luci-static/resources/fchomo.js:424
+#: htdocs/luci-static/resources/fchomo.js:437
+#: htdocs/luci-static/resources/fchomo.js:442
+#: htdocs/luci-static/resources/view/fchomo/node.js:606
 msgid "aes-128-gcm"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:423
+#: htdocs/luci-static/resources/fchomo.js:425
 msgid "aes-192-gcm"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:424
-#: htdocs/luci-static/resources/fchomo.js:441
+#: htdocs/luci-static/resources/fchomo.js:426
+#: htdocs/luci-static/resources/fchomo.js:443
 msgid "aes-256-gcm"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1200
+#: htdocs/luci-static/resources/view/fchomo/node.js:1243
 msgid "aes-gcm"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1201
+#: htdocs/luci-static/resources/view/fchomo/node.js:1244
 msgid "aes-gcm-256"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2491
+#: htdocs/luci-static/resources/view/fchomo/node.js:2534
 msgid "age private key"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2552
+#: htdocs/luci-static/resources/view/fchomo/node.js:2595
 msgid "age public key"
 msgstr ""
 
@@ -4360,7 +4419,7 @@ msgstr ""
 msgid "age-x25519"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:602
+#: htdocs/luci-static/resources/view/fchomo/node.js:603
 msgid "auto"
 msgstr ""
 
@@ -4373,23 +4432,23 @@ msgstr ""
 msgid "bbr3"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1179
-#: htdocs/luci-static/resources/fchomo/listeners.js:1219
-#: htdocs/luci-static/resources/view/fchomo/node.js:1607
+#: htdocs/luci-static/resources/fchomo/listeners.js:1200
+#: htdocs/luci-static/resources/fchomo/listeners.js:1240
+#: htdocs/luci-static/resources/view/fchomo/node.js:1650
 msgid "certificate"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1199
+#: htdocs/luci-static/resources/view/fchomo/node.js:1242
 msgid "chacha20"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:425
-#: htdocs/luci-static/resources/fchomo.js:436
-#: htdocs/luci-static/resources/fchomo.js:442
+#: htdocs/luci-static/resources/fchomo.js:427
+#: htdocs/luci-static/resources/fchomo.js:438
+#: htdocs/luci-static/resources/fchomo.js:444
 msgid "chacha20-ietf-poly1305"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:606
+#: htdocs/luci-static/resources/view/fchomo/node.js:607
 msgid "chacha20-poly1305"
 msgstr ""
 
@@ -4398,8 +4457,8 @@ msgstr ""
 msgid "cubic"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:845
-#: htdocs/luci-static/resources/fchomo/listeners.js:855
+#: htdocs/luci-static/resources/fchomo/listeners.js:866
+#: htdocs/luci-static/resources/fchomo/listeners.js:876
 msgid "decryption"
 msgstr ""
 
@@ -4407,70 +4466,70 @@ msgstr ""
 msgid "dnsmasq selects upstream on its own. (may affect CDN accuracy)"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2626
+#: htdocs/luci-static/resources/view/fchomo/node.js:2669
 msgid "down"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:859
-#: htdocs/luci-static/resources/view/fchomo/node.js:1427
-#: htdocs/luci-static/resources/view/fchomo/node.js:1432
+#: htdocs/luci-static/resources/fchomo/listeners.js:880
+#: htdocs/luci-static/resources/view/fchomo/node.js:1470
+#: htdocs/luci-static/resources/view/fchomo/node.js:1475
 msgid "encryption"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:373
-#: htdocs/luci-static/resources/view/fchomo/node.js:482
+#: htdocs/luci-static/resources/fchomo/listeners.js:374
+#: htdocs/luci-static/resources/view/fchomo/node.js:483
 msgid "false = bandwidth optimized downlink; true = pure Sudoku downlink."
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1340
-#: htdocs/luci-static/resources/fchomo/listeners.js:1351
-#: htdocs/luci-static/resources/fchomo/listeners.js:1358
-#: htdocs/luci-static/resources/view/fchomo/node.js:1951
-#: htdocs/luci-static/resources/view/fchomo/node.js:1964
-#: htdocs/luci-static/resources/view/fchomo/node.js:1971
-#: htdocs/luci-static/resources/view/fchomo/node.js:1977
+#: htdocs/luci-static/resources/fchomo/listeners.js:1361
+#: htdocs/luci-static/resources/fchomo/listeners.js:1372
+#: htdocs/luci-static/resources/fchomo/listeners.js:1379
+#: htdocs/luci-static/resources/view/fchomo/node.js:1994
+#: htdocs/luci-static/resources/view/fchomo/node.js:2007
+#: htdocs/luci-static/resources/view/fchomo/node.js:2014
+#: htdocs/luci-static/resources/view/fchomo/node.js:2020
 msgid "gRPC"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2034
+#: htdocs/luci-static/resources/view/fchomo/node.js:2077
 msgid "gRPC User-Agent"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2039
+#: htdocs/luci-static/resources/view/fchomo/node.js:2082
 msgid "gRPC ping interval"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1383
-#: htdocs/luci-static/resources/view/fchomo/node.js:2030
+#: htdocs/luci-static/resources/fchomo/listeners.js:1404
+#: htdocs/luci-static/resources/view/fchomo/node.js:2073
 msgid "gRPC service name"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/global.js:520
-#: htdocs/luci-static/resources/view/fchomo/node.js:1266
+#: htdocs/luci-static/resources/view/fchomo/node.js:1309
 msgid "gVisor"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1075
+#: htdocs/luci-static/resources/view/fchomo/node.js:1118
 msgid "h2"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2152
+#: htdocs/luci-static/resources/view/fchomo/node.js:2195
 msgid "h2mux"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1073
+#: htdocs/luci-static/resources/view/fchomo/node.js:1116
 msgid "h3"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1074
+#: htdocs/luci-static/resources/view/fchomo/node.js:1117
 msgid "h3-l4proxy"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1032
+#: htdocs/luci-static/resources/fchomo/listeners.js:1053
 msgid "least one keypair required"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2761
+#: htdocs/luci-static/resources/view/fchomo/node.js:2804
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:444
 msgid "luci-app-tinyfilemanager is not installed, please install it first."
 msgstr ""
@@ -4480,7 +4539,7 @@ msgid "metacubexd"
 msgstr ""
 
 #: htdocs/luci-static/resources/view/fchomo/global.js:518
-#: htdocs/luci-static/resources/view/fchomo/node.js:1264
+#: htdocs/luci-static/resources/view/fchomo/node.js:1307
 msgid "mihomo IP stack (MIPS)"
 msgstr ""
 
@@ -4490,16 +4549,16 @@ msgstr ""
 #: htdocs/luci-static/resources/view/fchomo/client.js:1565
 #: htdocs/luci-static/resources/view/fchomo/client.js:1739
 #: htdocs/luci-static/resources/view/fchomo/client.js:1795
-#: htdocs/luci-static/resources/view/fchomo/node.js:2372
+#: htdocs/luci-static/resources/view/fchomo/node.js:2415
 msgid "mihomo config"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:468
+#: htdocs/luci-static/resources/fchomo.js:470
 msgid "mlkem768x25519plus"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2225
-#: htdocs/luci-static/resources/view/fchomo/node.js:2604
+#: htdocs/luci-static/resources/view/fchomo/node.js:2268
+#: htdocs/luci-static/resources/view/fchomo/node.js:2647
 msgid "mpTCP"
 msgstr ""
 
@@ -4511,22 +4570,22 @@ msgstr ""
 msgid "no-resolve"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1755
-#: htdocs/luci-static/resources/fchomo.js:1854
-#: htdocs/luci-static/resources/fchomo.js:1872
-#: htdocs/luci-static/resources/fchomo.js:1907
-#: htdocs/luci-static/resources/fchomo.js:1935
+#: htdocs/luci-static/resources/fchomo.js:1757
+#: htdocs/luci-static/resources/fchomo.js:1856
+#: htdocs/luci-static/resources/fchomo.js:1874
+#: htdocs/luci-static/resources/fchomo.js:1909
+#: htdocs/luci-static/resources/fchomo.js:1937
 msgid "non-empty value"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:271
-#: htdocs/luci-static/resources/fchomo.js:420
-#: htdocs/luci-static/resources/fchomo.js:434
-#: htdocs/luci-static/resources/fchomo.js:446
+#: htdocs/luci-static/resources/fchomo.js:273
+#: htdocs/luci-static/resources/fchomo.js:422
+#: htdocs/luci-static/resources/fchomo.js:436
+#: htdocs/luci-static/resources/fchomo.js:448
+#: htdocs/luci-static/resources/fchomo/listeners.js:659
 #: htdocs/luci-static/resources/fchomo/listeners.js:662
-#: htdocs/luci-static/resources/fchomo/listeners.js:665
-#: htdocs/luci-static/resources/view/fchomo/node.js:603
-#: htdocs/luci-static/resources/view/fchomo/node.js:623
+#: htdocs/luci-static/resources/view/fchomo/node.js:604
+#: htdocs/luci-static/resources/view/fchomo/node.js:624
 #: htdocs/luci-static/resources/view/fchomo/ruleset.js:335
 msgid "none"
 msgstr ""
@@ -4539,57 +4598,57 @@ msgstr ""
 msgid "not included \",\""
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:732
-#: htdocs/luci-static/resources/fchomo/listeners.js:751
-#: htdocs/luci-static/resources/view/fchomo/node.js:1338
-#: htdocs/luci-static/resources/view/fchomo/node.js:1359
+#: htdocs/luci-static/resources/fchomo/listeners.js:753
+#: htdocs/luci-static/resources/fchomo/listeners.js:772
+#: htdocs/luci-static/resources/view/fchomo/node.js:1381
+#: htdocs/luci-static/resources/view/fchomo/node.js:1402
 msgid "obfs-simple"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:539
+#: htdocs/luci-static/resources/view/fchomo/node.js:540
 msgid "only applies when %s is %s."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:537
+#: htdocs/luci-static/resources/view/fchomo/node.js:538
 msgid "only applies when %s is not %s."
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1202
+#: htdocs/luci-static/resources/view/fchomo/node.js:1245
 msgid "openssl-aes128-gcm"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1203
+#: htdocs/luci-static/resources/view/fchomo/node.js:1246
 msgid "openssl-aes256-gcm"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1204
+#: htdocs/luci-static/resources/view/fchomo/node.js:1247
 msgid "openssl-chacha20"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2585
+#: htdocs/luci-static/resources/view/fchomo/node.js:2628
 msgid "override.override-expr"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2577
+#: htdocs/luci-static/resources/view/fchomo/node.js:2620
 msgid "override.proxy-name"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:624
+#: htdocs/luci-static/resources/view/fchomo/node.js:625
 msgid "packet addr (v2ray-core v5+)"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1393
-#: htdocs/luci-static/resources/view/fchomo/node.js:2078
+#: htdocs/luci-static/resources/fchomo/listeners.js:1414
+#: htdocs/luci-static/resources/view/fchomo/node.js:2121
 msgid "packet-up"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:409
-#: htdocs/luci-static/resources/view/fchomo/node.js:504
+#: htdocs/luci-static/resources/fchomo/listeners.js:410
+#: htdocs/luci-static/resources/view/fchomo/node.js:505
 msgid "poll"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1194
-#: htdocs/luci-static/resources/view/fchomo/node.js:1621
+#: htdocs/luci-static/resources/fchomo/listeners.js:1215
+#: htdocs/luci-static/resources/view/fchomo/node.js:1664
 msgid "private key"
 msgstr ""
 
@@ -4610,12 +4669,12 @@ msgstr ""
 msgid "rule-set"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2150
+#: htdocs/luci-static/resources/view/fchomo/node.js:2193
 msgid "smux"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:408
-#: htdocs/luci-static/resources/view/fchomo/node.js:503
+#: htdocs/luci-static/resources/fchomo/listeners.js:409
+#: htdocs/luci-static/resources/view/fchomo/node.js:504
 msgid "split-stream"
 msgstr ""
 
@@ -4623,33 +4682,33 @@ msgstr ""
 msgid "src"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1391
-#: htdocs/luci-static/resources/view/fchomo/node.js:2076
+#: htdocs/luci-static/resources/fchomo/listeners.js:1412
+#: htdocs/luci-static/resources/view/fchomo/node.js:2119
 msgid "stream-one"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1392
-#: htdocs/luci-static/resources/view/fchomo/node.js:2077
+#: htdocs/luci-static/resources/fchomo/listeners.js:1413
+#: htdocs/luci-static/resources/view/fchomo/node.js:2120
 msgid "stream-up"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:1408
+#: htdocs/luci-static/resources/fchomo/listeners.js:1429
 msgid "stream-up server seconds"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:539
+#: htdocs/luci-static/resources/view/fchomo/node.js:540
 msgid "stream/poll/auto"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:220
+#: htdocs/luci-static/resources/fchomo/listeners.js:221
 msgid "sudoku-keypair"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1414
+#: htdocs/luci-static/resources/view/fchomo/node.js:1457
 msgid "tls12"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1415
+#: htdocs/luci-static/resources/view/fchomo/node.js:1458
 msgid "tls13"
 msgstr ""
 
@@ -4657,117 +4716,117 @@ msgstr ""
 msgid "unchecked"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:532
+#: htdocs/luci-static/resources/fchomo.js:534
 msgid "unique UCI identifier"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:535
+#: htdocs/luci-static/resources/fchomo.js:537
 msgid "unique identifier"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1944
+#: htdocs/luci-static/resources/fchomo.js:1946
 msgid "unique value"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2620
+#: htdocs/luci-static/resources/view/fchomo/node.js:2663
 msgid "up"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo/listeners.js:216
-#: htdocs/luci-static/resources/fchomo/listeners.js:434
-#: htdocs/luci-static/resources/fchomo/listeners.js:805
+#: htdocs/luci-static/resources/fchomo/listeners.js:435
+#: htdocs/luci-static/resources/fchomo/listeners.js:826
 #: htdocs/luci-static/resources/view/fchomo/node.js:394
-#: htdocs/luci-static/resources/view/fchomo/node.js:555
-#: htdocs/luci-static/resources/view/fchomo/node.js:706
-#: htdocs/luci-static/resources/view/fchomo/node.js:1324
-#: htdocs/luci-static/resources/view/fchomo/node.js:1405
+#: htdocs/luci-static/resources/view/fchomo/node.js:556
+#: htdocs/luci-static/resources/view/fchomo/node.js:749
+#: htdocs/luci-static/resources/view/fchomo/node.js:1367
+#: htdocs/luci-static/resources/view/fchomo/node.js:1448
 msgid "v1"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo/listeners.js:217
-#: htdocs/luci-static/resources/fchomo/listeners.js:435
-#: htdocs/luci-static/resources/fchomo/listeners.js:806
+#: htdocs/luci-static/resources/fchomo/listeners.js:436
+#: htdocs/luci-static/resources/fchomo/listeners.js:827
 #: htdocs/luci-static/resources/view/fchomo/node.js:395
-#: htdocs/luci-static/resources/view/fchomo/node.js:556
-#: htdocs/luci-static/resources/view/fchomo/node.js:1325
-#: htdocs/luci-static/resources/view/fchomo/node.js:1406
+#: htdocs/luci-static/resources/view/fchomo/node.js:557
+#: htdocs/luci-static/resources/view/fchomo/node.js:1368
+#: htdocs/luci-static/resources/view/fchomo/node.js:1449
 msgid "v2"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo/listeners.js:436
-#: htdocs/luci-static/resources/fchomo/listeners.js:807
-#: htdocs/luci-static/resources/view/fchomo/node.js:557
-#: htdocs/luci-static/resources/view/fchomo/node.js:1407
-msgid "v3"
-msgstr ""
-
 #: htdocs/luci-static/resources/fchomo/listeners.js:437
+#: htdocs/luci-static/resources/fchomo/listeners.js:828
 #: htdocs/luci-static/resources/view/fchomo/node.js:558
-msgid "v4"
+#: htdocs/luci-static/resources/view/fchomo/node.js:1450
+msgid "v3"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo/listeners.js:438
 #: htdocs/luci-static/resources/view/fchomo/node.js:559
-msgid "v5"
+msgid "v4"
 msgstr ""
 
 #: htdocs/luci-static/resources/fchomo/listeners.js:439
 #: htdocs/luci-static/resources/view/fchomo/node.js:560
+msgid "v5"
+msgstr ""
+
+#: htdocs/luci-static/resources/fchomo/listeners.js:440
+#: htdocs/luci-static/resources/view/fchomo/node.js:561
 msgid "v6"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1802
-#: htdocs/luci-static/resources/fchomo.js:1805
+#: htdocs/luci-static/resources/fchomo.js:1804
+#: htdocs/luci-static/resources/fchomo.js:1807
 msgid "valid JSON format"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1863
+#: htdocs/luci-static/resources/fchomo.js:1865
 msgid "valid SHA256 string with %d characters"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1827
-#: htdocs/luci-static/resources/fchomo.js:1830
+#: htdocs/luci-static/resources/fchomo.js:1829
+#: htdocs/luci-static/resources/fchomo.js:1832
 msgid "valid URL"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1852
+#: htdocs/luci-static/resources/fchomo.js:1854
 msgid "valid base64 key with %d characters"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1922
-#: htdocs/luci-static/resources/fchomo.js:1928
+#: htdocs/luci-static/resources/fchomo.js:1924
+#: htdocs/luci-static/resources/fchomo.js:1930
 msgid "valid format: 2x, 2p, 4v"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1843
+#: htdocs/luci-static/resources/fchomo.js:1845
 msgid "valid hex string with %d characters"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1909
+#: htdocs/luci-static/resources/fchomo.js:1911
 msgid "valid key length with %d characters"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1765
+#: htdocs/luci-static/resources/fchomo.js:1767
 msgid "valid port value"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1815
+#: htdocs/luci-static/resources/fchomo.js:1817
 msgid "valid uuid"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:492
+#: htdocs/luci-static/resources/fchomo.js:494
 msgid "vless-mlkem768"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:491
+#: htdocs/luci-static/resources/fchomo.js:493
 msgid "vless-x25519"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:426
+#: htdocs/luci-static/resources/fchomo.js:428
 msgid "xchacha20-ietf-poly1305"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:1198
+#: htdocs/luci-static/resources/view/fchomo/node.js:1241
 msgid "xor"
 msgstr ""
 
@@ -4775,7 +4834,7 @@ msgstr ""
 msgid "yacd-meta"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:2151
+#: htdocs/luci-static/resources/view/fchomo/node.js:2194
 msgid "yamux"
 msgstr ""
 
@@ -4783,18 +4842,18 @@ msgstr ""
 msgid "zashboard"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/fchomo/node.js:604
+#: htdocs/luci-static/resources/view/fchomo/node.js:605
 msgid "zero"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:782
+#: htdocs/luci-static/resources/fchomo.js:784
 msgid "📋"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1583
+#: htdocs/luci-static/resources/fchomo.js:1585
 msgid "🔗"
 msgstr ""
 
-#: htdocs/luci-static/resources/fchomo.js:1562
+#: htdocs/luci-static/resources/fchomo.js:1564
 msgid "🡇"
 msgstr ""

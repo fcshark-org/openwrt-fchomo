@@ -161,14 +161,14 @@ function renderListeners(s, uciconfig, isClient) {
 	/* hm.validateAuth */
 	o = s.taboption('field_general', form.Value, 'username', _('Username'));
 	o.validate = hm.validateAuthUsername;
-	o.depends({type: /^(http|socks|mixed|mieru|trojan|anytls|hysteria2|trusttunnel)$/});
+	o.depends({type: /^(http|socks|mixed|mieru|trojan|anytls|naive|hysteria2|trusttunnel)$/});
 	o.modalonly = true;
 
 	o = s.taboption('field_general', hm.GenValue, 'password', _('Password'));
 	o.password = true;
 	o.validate = hm.validateAuthPassword;
 	o.rmempty = false;
-	o.depends({type: /^(http|socks|mixed|mieru|trojan|anytls|hysteria2|trusttunnel)$/, username: /.+/});
+	o.depends({type: /^(http|socks|mixed|mieru|trojan|anytls|naive|hysteria2|trusttunnel)$/, username: /.+/});
 	o.depends({type: /^(tuic)$/, uuid: /.+/});
 	o.modalonly = true;
 
@@ -500,6 +500,8 @@ function renderListeners(s, uciconfig, isClient) {
 	o.depends('type', 'anytls');
 	o.modalonly = true;
 
+	/* Naive */
+
 	/* Tuic fields */
 	o = s.taboption('field_general', hm.GenValue, 'uuid', _('UUID'));
 	o.rmempty = false;
@@ -613,12 +615,6 @@ function renderListeners(s, uciconfig, isClient) {
 	o.depends('type', 'shadowquic');
 	o.modalonly = true;
 
-	o = s.taboption('field_general', form.Value, 'shadowquic_cwnd', _('Initial congestion window size'));
-	o.datatype = 'uinteger';
-	o.placeholder = '10';
-	o.depends('type', 'shadowquic');
-	o.modalonly = true;
-
 	o = s.taboption('field_general', form.Value, 'shadowquic_max_datagram_frame_size', _('Max datagram frame size'));
 	o.datatype = 'uinteger';
 	o.placeholder = '1400';
@@ -691,7 +687,31 @@ function renderListeners(s, uciconfig, isClient) {
 	hm.congestion_controller.forEach((res) => {
 		o.value.apply(o, res);
 	})
-	o.depends({type: /^(tuic|shadowquic|trusttunnel)$/});
+	o.depends({type: /^(naive|tuic|shadowquic|trusttunnel)$/});
+	o.modalonly = true;
+
+	o = s.taboption('field_general', form.Value, 'cwnd', _('Initial congestion window size'));
+	o.datatype = 'uinteger';
+	o.placeholder = '32';
+	o.validate = function(section_id, value) {
+		const type = this.section.getOption('type').formvalue(section_id);
+		const UIEl = this.getUIElement(section_id);
+
+		let def_cwnd;
+		switch (type) {
+			case 'shadowquic':
+				def_cwnd = '10';
+				break;
+			case 'naive':
+			default:
+				def_cwnd = '32';
+				break;
+		}
+		UIEl.node.querySelector('input').placeholder = def_cwnd;
+
+		return true;
+	}
+	o.depends({type: /^(naive|shadowquic)$/});
 	o.modalonly = true;
 
 	o = s.taboption('field_general', form.ListValue, 'bbr_profile', _('BBR profile'));
@@ -714,7 +734,7 @@ function renderListeners(s, uciconfig, isClient) {
 	o.value('tcp', _('TCP'));
 	o.value('udp', _('UDP'));
 	o.rmempty = false;
-	o.depends({type: /^(trusttunnel|tunnel)$/});
+	o.depends({type: /^(naive|trusttunnel|tunnel)$/});
 	o.modalonly = true;
 
 	o = s.taboption('field_general', form.Flag, 'udp', _('UDP'));
@@ -1070,7 +1090,7 @@ function renderListeners(s, uciconfig, isClient) {
 		let tls_reality = this.section.getUIElement(section_id, 'tls_reality').node.querySelector('input');
 
 		// Force enabled
-		if (['trojan', 'anytls', 'tuic', 'hysteria2', 'shadowquic', 'trusttunnel'].includes(type)) {
+		if (['trojan', 'anytls', 'naive', 'tuic', 'hysteria2', 'shadowquic', 'trusttunnel'].includes(type)) {
 			tls.checked = true;
 			tls.disabled = true;
 		} else {
@@ -1093,7 +1113,7 @@ function renderListeners(s, uciconfig, isClient) {
 
 		return true;
 	}
-	o.depends({type: /^(http|socks|mixed|vmess|vless|trojan|anytls|tuic|hysteria2|hysteria2-realm|shadowquic|trusttunnel)$/});
+	o.depends({type: /^(http|socks|mixed|vmess|vless|trojan|anytls|naive|tuic|hysteria2|hysteria2-realm|shadowquic|trusttunnel)$/});
 	o.modalonly = true;
 
 	o = s.taboption('field_general', form.Flag, 'allow_insecure', _('Allow insecure connections'),
@@ -1169,7 +1189,7 @@ function renderListeners(s, uciconfig, isClient) {
 
 		return true;
 	}
-	o.depends({tls: '1', type: /^(http|socks|mixed|vmess|vless|trojan|anytls|tuic|hysteria2|hysteria2-realm|trusttunnel)$/});
+	o.depends({tls: '1', type: /^(http|socks|mixed|vmess|vless|trojan|anytls|naive|tuic|hysteria2|hysteria2-realm|trusttunnel)$/});
 	o.modalonly = true;
 
 	o = s.taboption('field_tls', form.Button, '_upload_cert', _('Upload certificate'),
@@ -1200,7 +1220,7 @@ function renderListeners(s, uciconfig, isClient) {
 	hm.tls_client_auth_types.forEach((res) => {
 		o.value.apply(o, res);
 	})
-	o.depends({tls: '1', type: /^(http|socks|mixed|vmess|vless|trojan|anytls|tuic|hysteria2|hysteria2-realm|trusttunnel)$/});
+	o.depends({tls: '1', type: /^(http|socks|mixed|vmess|vless|trojan|anytls|naive|tuic|hysteria2|hysteria2-realm|trusttunnel)$/});
 	o.modalonly = true;
 
 	o = s.taboption('field_tls', form.Value, 'tls_client_auth_cert_path', _('Client Auth Certificate path') + _(' (mTLS)'),
@@ -1209,7 +1229,7 @@ function renderListeners(s, uciconfig, isClient) {
 	o.validate = function(/* ... */) {
 		return hm.validateMTLSClientAuth.call(this, 'tls_client_auth_type', ...arguments);
 	}
-	o.depends({tls: '1', type: /^(http|socks|mixed|vmess|vless|trojan|anytls|tuic|hysteria2|hysteria2-realm|trusttunnel)$/});
+	o.depends({tls: '1', type: /^(http|socks|mixed|vmess|vless|trojan|anytls|naive|tuic|hysteria2|hysteria2-realm|trusttunnel)$/});
 	o.modalonly = true;
 
 	o = s.taboption('field_tls', form.Button, '_upload_client_auth_cert', _('Upload certificate') + _(' (mTLS)'),
@@ -1258,13 +1278,13 @@ function renderListeners(s, uciconfig, isClient) {
 
 		return node;
 	}
-	o.depends({tls: '1', type: /^(http|socks|mixed|vmess|vless|trojan|anytls|tuic|hysteria2|hysteria2-realm|trusttunnel)$/});
+	o.depends({tls: '1', type: /^(http|socks|mixed|vmess|vless|trojan|anytls|naive|tuic|hysteria2|hysteria2-realm|trusttunnel)$/});
 	o.modalonly = true;
 
 	o = s.taboption('field_tls', hm.CopyValue, 'tls_ech_config', _('ECH config'),
 		_('This ECH parameter needs to be added to the HTTPS record of the domain.'));
 	o.placeholder = 'AEn+DQBFKwAgACABWIHUGj4u+PIggYXcR5JF0gYk3dCRioBW8uJq9H4mKAAIAAEAAQABAANAEnB1YmxpYy50bHMtZWNoLmRldgAA';
-	o.depends({tls: '1', type: /^(http|socks|mixed|vmess|vless|trojan|anytls|tuic|hysteria2|hysteria2-realm|trusttunnel)$/});
+	o.depends({tls: '1', type: /^(http|socks|mixed|vmess|vless|trojan|anytls|naive|tuic|hysteria2|hysteria2-realm|trusttunnel)$/});
 	o.modalonly = true;
 
 	// uTLS fields

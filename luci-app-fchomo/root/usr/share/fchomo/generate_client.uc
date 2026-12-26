@@ -521,7 +521,7 @@ uci.foreach(uciconf, ucinode, (cfg) => {
 		"target-rematch-name": cfg.target_rematch_name,
 		"target-sub-rule": cfg.target_sub_rule,
 
-		/* HTTP / SOCKS / Shadowsocks / VMess / VLESS / Trojan / TUIC / hysteria2 / ZeroTier / Tailscale / Masque / EasyTier */
+		/* HTTP / SOCKS / Shadowsocks / VMess / VLESS / Trojan / Naive / TUIC / hysteria2 / ZeroTier / Tailscale / Masque / EasyTier */
 		username: cfg.username,
 		uuid: cfg.vmess_uuid || cfg.uuid,
 		cipher: cfg.vmess_chipher || cfg.shadowsocks_chipher,
@@ -587,6 +587,14 @@ uci.foreach(uciconf, ucinode, (cfg) => {
 		"idle-session-check-interval": durationToSecond(cfg.anytls_idle_session_check_interval),
 		"idle-session-timeout": durationToSecond(cfg.anytls_idle_session_timeout),
 		"min-idle-session": strToInt(cfg.anytls_min_idle_session),
+
+		/* Naive */
+		protocol: cfg.naive_protocol,
+		"idle-timeout": durationToSecond(cfg.naive_idle_timeout),
+		"tunnel-timeout": durationToSecond(cfg.naive_tunnel_timeout),
+		"insecure-concurrency": strToInt(cfg.naive_insecure_concurrency),
+		ca: cfg.naive_ca, // Custom Trust Root
+		"extra-headers": isEmpty(cfg.naive_extra_headers) ? null : join('\r\n', cfg.naive_extra_headers),
 
 		/* TUIC */
 		ip: cfg.tuic_ip,
@@ -766,7 +774,7 @@ uci.foreach(uciconf, ucinode, (cfg) => {
 
 		/* SSH / WireGuard / Masque */
 		/* TLS fields */
-		...(strToBool(cfg.tls) ? {tls: cfg.type in ['trojan', 'anytls', 'tuic', 'hysteria', 'hysteria2', 'shadowquic', 'trusttunnel', 'masque'] ? null : true} : {}),
+		...(strToBool(cfg.tls) ? {tls: cfg.type in ['trojan', 'anytls', 'naive', 'tuic', 'hysteria', 'hysteria2', 'shadowquic', 'trusttunnel', 'masque'] ? null : true} : {}),
 		"disable-sni": strToBool(cfg.tls_disable_sni),
 		...(cfg.tls_sni ? arrToObj([[cfg.type in ['vmess', 'vless'] ? 'servername' : 'sni', cfg.tls_sni]]) : {}),
 		fingerprint: cfg.tls_fingerprint,

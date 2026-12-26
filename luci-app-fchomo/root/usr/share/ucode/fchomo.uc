@@ -250,10 +250,10 @@ export function parseListener(cfg, proxyResolver) {
 		rule: cfg.rule,
 		proxy: proxyResolver(cfg.proxy),
 
-		/* HTTP / SOCKS / Mieru / Sudoku-v2 / VMess / VLESS / Trojan / AnyTLS / Tuic / Hysteria2 / TrustTunnel */
-		users: (cfg.type in ['http', 'socks', 'mixed', 'sudoku', 'vmess', 'vless', 'trojan', 'trusttunnel']) ? [
+		/* HTTP / SOCKS / Mieru / Sudoku-v2 / VMess / VLESS / Trojan / AnyTLS / Naive / Tuic / Hysteria2 / TrustTunnel */
+		users: (cfg.type in ['http', 'socks', 'mixed', 'sudoku', 'vmess', 'vless', 'trojan', 'naive', 'trusttunnel']) ? [
 			...((cfg.username || cfg.vmess_uuid) ? [{
-				/* HTTP / SOCKS / Trojan / TrustTunnel */
+				/* HTTP / SOCKS / Trojan / Tuic / TrustTunnel */
 				username: cfg.username,
 				password: cfg.password,
 
@@ -324,6 +324,8 @@ export function parseListener(cfg, proxyResolver) {
 		/* AnyTLS */
 		"padding-scheme": cfg.anytls_padding_scheme,
 
+		/* Naive */
+
 		/* Tuic */
 		"authentication-timeout": durationToSecond(cfg.tuic_authentication_timeout),
 		"max-udp-relay-packet-size": strToInt(cfg.tuic_max_udp_relay_packet_size),
@@ -380,7 +382,6 @@ export function parseListener(cfg, proxyResolver) {
 			proxy: proxyResolver(cfg.plugin_opts_dest_proxy),
 			"rate-limit": strToInt(cfg.plugin_opts_rate_limit)
 		} : null,
-		cwnd: strToInt(cfg.shadowquic_cwnd),
 		"max-datagram-frame-size": strToInt(cfg.shadowquic_max_datagram_frame_size),
 		"recv-window-conn": strToInt(cfg.shadowquic_recv_window_conn),
 		"recv-window": strToInt(cfg.shadowquic_recv_window),
@@ -393,6 +394,7 @@ export function parseListener(cfg, proxyResolver) {
 
 		/* Extra fields */
 		"congestion-controller": cfg.congestion_controller,
+		cwnd: strToInt(cfg.cwnd),
 		"bbr-profile": cfg.bbr_profile,
 		"max-idle-time": durationToSecond(cfg.max_idle_time),
 

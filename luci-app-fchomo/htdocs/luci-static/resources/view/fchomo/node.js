@@ -321,13 +321,13 @@ return view.extend({
 		/* hm.validateAuth */
 		so = ss.taboption('field_general', form.Value, 'username', _('Username'));
 		so.validate = hm.validateAuthUsername;
-		so.depends({type: /^(http|socks5|mieru|trusttunnel|ssh)$/});
+		so.depends({type: /^(http|socks5|mieru|naive|trusttunnel|ssh)$/});
 		so.modalonly = true;
 
 		so = ss.taboption('field_general', form.Value, 'password', _('Password'));
 		so.password = true;
 		so.validate = hm.validateAuthPassword;
-		so.depends({type: /^(http|socks5|mieru|trojan|anytls|tuic|hysteria2|trusttunnel|ssh)$/});
+		so.depends({type: /^(http|socks5|mieru|trojan|anytls|naive|tuic|hysteria2|trusttunnel|ssh)$/});
 		so.modalonly = true;
 
 		so = ss.taboption('field_general', hm.TextValue, 'headers', _('HTTP header'));
@@ -674,6 +674,47 @@ return view.extend({
 		so.datatype = 'uinteger';
 		so.placeholder = '0';
 		so.depends('type', 'anytls');
+		so.modalonly = true;
+
+		/* Naive */
+		so = ss.taboption('field_general', form.ListValue, 'naive_protocol', _('Protocol'));
+		so.default = 'https';
+		so.value('https', _('HTTPS'));
+		so.value('quic', _('QUIC'));
+		so.depends('type', 'naive');
+		so.modalonly = true;
+
+		so = ss.taboption('field_general', form.Value, 'naive_idle_timeout', _('Idle timeout'),
+			_('In seconds.') + ' ' + _('Flow idle timeout. Checked once per minute.') + '</br>' +
+			_('The limit for tunnels that have expired or been rotated is reduced to <code>1/10</code> of the original value.'));
+		so.placeholder = '600';
+		so.validate = hm.validateTimeDuration;
+		so.depends('type', 'naive');
+		so.modalonly = true;
+
+		so = ss.taboption('field_general', form.Value, 'naive_tunnel_timeout', _('Tunnel timeout'),
+			_('In seconds.') + ' ' + _('Rotation cycle for HTTPS and QUIC tunnel partitions.') + '</br>' +
+			_('Upon expiration, the next dial attempt will trigger a rotation. existing streams may continue to be used.'));
+		so.placeholder = '1800';
+		so.validate = hm.validateTimeDuration;
+		so.depends('type', 'naive');
+		so.modalonly = true;
+
+		so = ss.taboption('field_general', form.Value, 'naive_insecure_concurrency', _('Concurrency'),
+			_('Increasing the number of concurrent tunnels reduces the effectiveness of traffic analysis protection.'));
+		so.datatype = 'uinteger';
+		so.placeholder = '2';
+		so.depends('type', 'naive');
+		so.modalonly = true;
+
+		so = ss.taboption('field_general', hm.TextValue, 'naive_ca', _('Custom Trust Root'));
+		so.placeholder = '-----BEGIN CERTIFICATE-----\n...\n-----END CERTIFICATE-----\n';
+		so.depends('type', 'naive');
+		so.modalonly = true;
+
+		so = ss.taboption('field_general', form.DynamicList, 'naive_extra_headers', _('Custom HTTP headers'));
+		so.placeholder = 'X-Example: value';
+		so.depends('type', 'naive');
 		so.modalonly = true;
 
 		/* TUIC fields */
@@ -1503,7 +1544,7 @@ return view.extend({
 			const tls = this.getUIElement(section_id).node.querySelector('input');
 
 			// Force enabled
-			if (['trojan', 'anytls', 'tuic', 'hysteria', 'hysteria2', 'shadowquic', 'trusttunnel', 'masque'].includes(type)) {
+			if (['trojan', 'anytls', 'naive', 'tuic', 'hysteria', 'hysteria2', 'shadowquic', 'trusttunnel', 'masque'].includes(type)) {
 				tls.checked = true;
 				tls.disabled = true;
 			} else {
@@ -1512,7 +1553,7 @@ return view.extend({
 
 			return true;
 		}
-		so.depends({type: /^(http|socks5|vmess|vless|trojan|anytls|tuic|hysteria|hysteria2|shadowquic|trusttunnel|masque)$/});
+		so.depends({type: /^(http|socks5|vmess|vless|trojan|anytls|naive|tuic|hysteria|hysteria2|shadowquic|trusttunnel|masque)$/});
 		so.modalonly = true;
 
 		so = ss.taboption('field_tls', form.Flag, 'tls_disable_sni', _('Disable SNI'),
@@ -1523,7 +1564,7 @@ return view.extend({
 
 		so = ss.taboption('field_tls', form.Value, 'tls_sni', _('TLS SNI'),
 			_('Hostname that the client attempts to connect to at the start of the TLS handshake process.'));
-		so.depends({tls: '1', type: /^(http|vmess|vless|trojan|anytls|hysteria|hysteria2|trusttunnel|masque)$/});
+		so.depends({tls: '1', type: /^(http|vmess|vless|trojan|anytls|naive|hysteria|hysteria2|trusttunnel|masque)$/});
 		so.depends({tls: '1', type: /^(tuic)$/, tls_disable_sni: '0'});
 		so.modalonly = true;
 
@@ -1624,7 +1665,7 @@ return view.extend({
 
 		so = ss.taboption('field_tls', form.Flag, 'tls_ech', _('Enable ECH'));
 		so.default = so.disabled;
-		so.depends({tls: '1', type: /^(vmess|vless|trojan|anytls|tuic|hysteria|hysteria2)$/});
+		so.depends({tls: '1', type: /^(vmess|vless|trojan|anytls|naive|tuic|hysteria|hysteria2)$/});
 		so.depends({type: 'ss', plugin_type: /^(v2ray-plugin|gost-plugin)$/});
 		so.modalonly = true;
 

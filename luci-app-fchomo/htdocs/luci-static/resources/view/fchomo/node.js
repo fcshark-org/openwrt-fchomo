@@ -679,6 +679,7 @@ return view.extend({
 		/* Naive */
 		so = ss.taboption('field_general', form.ListValue, 'naive_protocol', _('Protocol'));
 		so.default = 'https';
+		so.value('http', _('HTTP'));
 		so.value('https', _('HTTPS'));
 		so.value('quic', _('QUIC'));
 		so.depends('type', 'naive');
@@ -1352,14 +1353,14 @@ return view.extend({
 
 		so = ss.taboption('field_general', form.Flag, 'udp', _('Force UDP'));
 		so.default = so.disabled;
-		so.depends({type: /^(rematch|direct|socks5|ss|mieru|vmess|vless|trojan|anytls|trusttunnel|zerotier|wireguard|tailscale|masque|easytier)$/});
+		so.depends({type: /^(rematch|direct|socks5|ss|mieru|vmess|vless|trojan|anytls|naive|trusttunnel|zerotier|wireguard|tailscale|masque|easytier)$/});
 		so.depends({type: 'snell', snell_version: /^(3|4|5|6)$/});
 		so.modalonly = true;
 
 		so = ss.taboption('field_general', form.Flag, 'uot', _('UoT'),
 			_('Enable the SUoT protocol, requires server support. Conflict with Multiplex.'));
 		so.default = so.disabled;
-		so.depends('type', 'ss');
+		so.depends({type: /^(ss|naive)$/});
 		so.modalonly = true;
 
 		so = ss.taboption('field_general', form.ListValue, 'uot_version', _('SUoT version'));

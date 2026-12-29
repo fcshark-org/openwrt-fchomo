@@ -2782,7 +2782,7 @@ return view.extend({
 			// For providers that use private DNS to resolve node domains.
 			const command = '.dns | [keys[] | select(. == "proxy-server-nameserver" or . == "proxy-server-nameserver-policy" or . == "nameserver-policy")]';
 
-			this.callback = L.bind(function(command, section_type, section_id) {
+			this.hm_callback = L.bind(function(command, section_type, section_id) {
 				return hm.yamlfile2json(section_type, section_id, command).then((res) => {
 					if (res.length > 0) {
 						const label = this.map.data.get(this.section.config, section_id, 'label');
@@ -2806,7 +2806,7 @@ return view.extend({
 
 		so = ss.option(form.DummyValue, '_link');
 		so.cfgvalue = hm.renderResLink;
-		so.readonly = features.has_luci_app_tinyfilemanager ? false : _('luci-app-tinyfilemanager is not installed, please install it first.');
+		so.hm_dislink = features.has_luci_app_tinyfilemanager ? false : _('luci-app-tinyfilemanager is not installed, please install it first.');
 		so.editable = true;
 		so.modalonly = false;
 		/* Provider END */

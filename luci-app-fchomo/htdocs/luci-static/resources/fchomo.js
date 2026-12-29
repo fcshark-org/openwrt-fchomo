@@ -1554,8 +1554,8 @@ function renderResDownload(section_id) {
 				if (type === 'http') {
 					return downloadFile(section_type, section_id, url, header).then((res) => {
 						ui.addNotification(null, E('p', _('Download successful.')), 'info');
-						if (this.callback)
-							this.callback(section_type, section_id);
+						if (this.hm_callback)
+							this.hm_callback(section_type, section_id);
 					}).catch((e) => {
 						ui.addNotification(null, E('p', _('Download failed: %s').format(e)), 'error');
 					});
@@ -1644,18 +1644,19 @@ function renderResLink(section_id) {
 	const type = uci.get(this.config, section_id, 'type');
 
 	let node = E([
-		E('span', {
-			title: this.readonly ? this.readonly : null
-		}, [
-			E('button', {
+		((readonly) => {
+			const buttonEl = E('button', {
+				title: _('Edit'),
 				class: 'cbi-button cbi-button-action',
-				disabled: (this.readonly !== false || type === 'inline') || null,
+				disabled: (!!readonly || type === 'inline') || null,
 				click: ui.createHandlerFn(this, (section_type, section_id) => {
 					let path = encodeURIComponent(`${HM_DIR.replace(/^\//, '')}/${section_type}`);
 					return window.open(`${window.location.origin}/tinyfilemanager/index.php?p=${path}&view=${section_id}`, '_blank', 'noopener');
 				}, section_type, section_id)
-			}, [ _('🔗') ])
-		])
+			}, [ _('🔗') ]);
+
+			return readonly ? E('span', { title: readonly }, [ buttonEl ]) : buttonEl;
+		})(this.hm_dislink)
 	]);
 
 	return node;

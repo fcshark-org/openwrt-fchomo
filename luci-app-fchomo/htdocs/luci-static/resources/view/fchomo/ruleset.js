@@ -446,7 +446,7 @@ return view.extend({
 
 		o = s.option(form.DummyValue, '_link');
 		o.cfgvalue = hm.renderResLink;
-		o.readonly = features.has_luci_app_tinyfilemanager ? false : _('luci-app-tinyfilemanager is not installed, please install it first.');
+		o.hm_dislink = features.has_luci_app_tinyfilemanager ? false : _('luci-app-tinyfilemanager is not installed, please install it first.');
 		o.editable = true;
 		o.modalonly = false;
 		/* Rule set END */

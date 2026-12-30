@@ -7,6 +7,11 @@
 [![Static](https://img.shields.io/badge/chat-on%20Telegram-blue?style=flat-square)](https://t.me/fc_shark)
 <!-- ![Codesize](https://img.shields.io/github/languages/code-size/fcshark-org/openwrt-fchomo?style=flat-square) -->
 
+> [!WARNING]\
+> 本项目没有任何门户官网或官方社媒\
+任何宣称为本项目官方的组织或个人皆为不实\
+请谨慎从未知来源下载相关二进制安装包
+
 ## Features
 
 - Gateway Transparent proxy

@@ -642,9 +642,9 @@ const CBIGroupListValue = CBIListValue.extend({
 		if (Array.isArray(key)) {
 			this.grplist[val] ??= [];
 			this.grplist[val].push(key[0]);
-			this.super('value', ...key);
+			this.super('value', key);
 		} else
-			this.super('value', key, val);
+			this.super('value', [ key, val ]);
 	}
 });
 
@@ -1477,7 +1477,7 @@ function loadChoices(preadds, section_id) {
 	for (const arr of preadds || [])
 		this.value(...arr);
 
-	return this.super('load', section_id);
+	return this.super('load', [ section_id ]);
 }
 
 function loadChoicesGetMap(uciconfig, sectiontype, options = {}) {

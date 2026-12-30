@@ -1778,7 +1778,7 @@ return view.extend({
 						.catch(() => {});
 				}
 
-				return this.super('load', section_id);
+				return this.super('load', [ section_id ]);
 			},
 
 			write(section_id, formvalue) {
@@ -1789,7 +1789,7 @@ return view.extend({
 
 				uci.set(this.section.config, section_id, 'zerotier_listen_port', value);
 
-				return this.super(formvalue ? 'write' : 'remove', ...arguments);
+				return this.super(formvalue ? 'write' : 'remove', arguments);
 			}
 		};
 
@@ -1827,7 +1827,7 @@ return view.extend({
 						.catch(() => {});
 				}
 
-				return this.super('load', section_id);
+				return this.super('load', [ section_id ]);
 			},
 
 			write(section_id, formvalue) {
@@ -1836,7 +1836,7 @@ return view.extend({
 
 				uci.set(this.section.config, section_id, 'easytier_listen_port', value);
 
-				return this.super(formvalue ? 'write' : 'remove', ...arguments);
+				return this.super(formvalue ? 'write' : 'remove', arguments);
 			}
 		};
 

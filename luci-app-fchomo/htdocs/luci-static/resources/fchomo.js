@@ -816,6 +816,126 @@ const CBICopyValue = form.Value.extend({
 	}
 });
 
+const CBIResBar = form.DummyValue.extend(/** @lends hm.ResBar.prototype */ {
+	__name__: 'CBI.ResBar',
+
+	editable: true,
+	modalonly: false,
+
+	renderWidget(section_id, opt) {
+		return this.renderResBar(section_id);
+	},
+
+	renderResBar(section_id) {
+		const section_type = this.sectiontype || this.section.sectiontype;
+		const type = uci.get(this.config, section_id, 'type');
+		const url = uci.get(this.config, section_id, 'url');
+		const header = uci.get(this.config, section_id, 'header');
+
+		// https://github.com/openwrt/luci/blob/ff50f328bfa7de48669c3605274138ad77923eb0/modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js#L32
+		function buildSVGQRCode(data, code, options, dummy=false) {
+			const opts = {
+				pixelSize: 4,
+				whiteColor: 'white',
+				blackColor: 'black',
+				ecc: 'M',
+				...options
+			};
+			const svg = uqr.renderSVG(data, opts);
+			if (dummy)
+				return svg;
+			else {
+				code.style.opacity = '';
+				dom.content(code, Object.assign(E(svg), { style: 'width:100%;height:auto' }));
+			}
+		}
+
+		// ResDownload
+		let node = E([
+			E('button', {
+				title: _('Download'),
+				class: 'cbi-button cbi-button-positive',
+				disabled: (type !== 'http') || null,
+				click: ui.createHandlerFn(this, (section_type, section_id, type, url, header) => {
+					if (type === 'http') {
+						return downloadFile(section_type, section_id, url, header).then((res) => {
+							ui.addNotification(null, E('p', _('Download successful.')), 'info');
+							if (this.hm_callback)
+								this.hm_callback(section_type, section_id);
+						}).catch((e) => {
+							ui.addNotification(null, E('p', _('Download failed: %s').format(e)), 'error');
+						});
+					} else
+						return ui.addNotification(null, E('p', _('Unable to download unsupported type: %s').format(type)), 'error');
+				}, section_type, section_id, type, url, header)
+			}, [ _('🡇') ]), //🗘
+
+			// ResQrcode
+			E('button', {
+				title: _('Share to phone'),
+				class: 'cbi-button cbi-button-positive',
+				disabled: (type !== 'http') || null,
+				click: ui.createHandlerFn(this, (type, url) => {
+					if (type === 'http') {
+						return ui.showModal(_('QR Code'), [
+							// https://github.com/openwrt/luci/blob/ff50f328bfa7de48669c3605274138ad77923eb0/modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js#L1780
+							E('div', {
+								class: 'qr-code-display',
+								style: 'display:flex; flex-wrap:wrap; align-items:center; gap:.5em',
+							}, [
+								E('div', {
+									class: 'qr-code',
+									// any width and height should be ~360: enough for QR with K: field and High ECC.
+								}, [
+									// fill initial QR code
+									E(buildSVGQRCode(url, null, {ecc: 'Q'}, true))
+								]),
+								E('pre', {
+									class: 'wifi-qr-code-content',
+									style: 'flex:1; overflow:auto; word-break:break-all; ',
+									click: function(ev) {
+										const sel = window.getSelection();
+										const range = document.createRange();
+
+										range.selectNodeContents(ev.currentTarget);
+
+										sel.removeAllRanges();
+										sel.addRange(range);
+									}
+								}, [ url ])
+							]),
+							E('div', { class: 'right' }, [
+								E('button', {
+									class: 'btn cbi-button-action',
+									click: ui.hideModal
+								}, [ _('Complete') ])
+							])
+						]);
+					} else
+						return ui.addNotification(null, E('p', _('Unsupported type: %s').format(type)), 'error');
+				}, type, url)
+			}, [ _('📲') ]),
+
+			// ResLink
+			((readonly) => {
+				const buttonEl = E('button', {
+					title: _('Edit'),
+					class: 'cbi-button cbi-button-action',
+					disabled: (!!readonly || type === 'inline') || null,
+					click: ui.createHandlerFn(this, (section_type, section_id) => {
+						let path = encodeURIComponent(`${HM_DIR.replace(/^\//, '')}/${section_type}`);
+						return window.open(`${window.location.origin}/tinyfilemanager/index.php?p=${path}&view=${section_id}`, '_blank', 'noopener');
+					}, section_type, section_id)
+				}, [ _('🔗') ]);
+
+				return readonly ? E('span', { title: readonly }, [ buttonEl ]) : buttonEl;
+			})(this.hm_dislink)
+		]);
+
+		return node;
+	}
+});
+
 const CBIparseYaml = baseclass.extend(/** @lends hm.parseYaml.prototype */ {
 	__init__(field, name, cfg) {
 		if (isEmpty(cfg))
@@ -1540,128 +1660,6 @@ function renderHy2Realm(s, uciconfig) {
 	o.modalonly = true;
 }
 
-function renderResDownload(section_id) {
-	const section_type = this.section.sectiontype;
-	const type = uci.get(this.config, section_id, 'type');
-	const url = uci.get(this.config, section_id, 'url');
-	const header = uci.get(this.config, section_id, 'header');
-
-	let node = E([
-		E('button', {
-			class: 'cbi-button cbi-button-positive',
-			disabled: (type !== 'http') || null,
-			click: ui.createHandlerFn(this, (section_type, section_id, type, url, header) => {
-				if (type === 'http') {
-					return downloadFile(section_type, section_id, url, header).then((res) => {
-						ui.addNotification(null, E('p', _('Download successful.')), 'info');
-						if (this.hm_callback)
-							this.hm_callback(section_type, section_id);
-					}).catch((e) => {
-						ui.addNotification(null, E('p', _('Download failed: %s').format(e)), 'error');
-					});
-				} else
-					return ui.addNotification(null, E('p', _('Unable to download unsupported type: %s').format(type)), 'error');
-			}, section_type, section_id, type, url, header)
-		}, [ _('🡇') ]) //🗘
-	]);
-
-	return node;
-}
-
-function renderResQrcode(section_id) {
-	const type = uci.get(this.config, section_id, 'type');
-	const url = uci.get(this.config, section_id, 'url');
-
-	// https://github.com/openwrt/luci/blob/ff50f328bfa7de48669c3605274138ad77923eb0/modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js#L32
-	function buildSVGQRCode(data, code, options, dummy=false) {
-		const opts = {
-			pixelSize: 4,
-			whiteColor: 'white',
-			blackColor: 'black',
-			ecc: 'M',
-			...options
-		};
-		const svg = uqr.renderSVG(data, opts);
-		if (dummy)
-			return svg;
-		else {
-			code.style.opacity = '';
-			dom.content(code, Object.assign(E(svg), { style: 'width:100%;height:auto' }));
-		}
-	}
-
-	let node = E([
-		E('button', {
-			class: 'cbi-button cbi-button-positive',
-			disabled: (type !== 'http') || null,
-			click: ui.createHandlerFn(this, (type, url) => {
-				if (type === 'http') {
-					return ui.showModal(_('QR Code'), [
-						// https://github.com/openwrt/luci/blob/ff50f328bfa7de48669c3605274138ad77923eb0/modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js#L1780
-						E('div', {
-							class: 'qr-code-display',
-							style: 'display:flex; flex-wrap:wrap; align-items:center; gap:.5em',
-						}, [
-							E('div', {
-								class: 'qr-code',
-								// any width and height should be ~360: enough for QR with K: field and High ECC.
-							}, [
-								// fill initial QR code
-								E(buildSVGQRCode(url, null, {ecc: 'Q'}, true))
-							]),
-							E('pre', {
-								class: 'wifi-qr-code-content',
-								style: 'flex:1; overflow:auto; word-break:break-all; ',
-								click: function(ev) {
-									const sel = window.getSelection();
-									const range = document.createRange();
-
-									range.selectNodeContents(ev.currentTarget);
-
-									sel.removeAllRanges();
-									sel.addRange(range);
-								}
-							}, [ url ])
-						]),
-						E('div', { class: 'right' }, [
-							E('button', {
-								class: 'btn cbi-button-action',
-								click: ui.hideModal
-							}, [ _('Complete') ])
-						])
-					]);
-				} else
-					return ui.addNotification(null, E('p', _('Unsupported type: %s').format(type)), 'error');
-			}, type, url)
-		}, [ _('📲') ])
-	]);
-
-	return node;
-}
-
-function renderResLink(section_id) {
-	const section_type = this.section.sectiontype;
-	const type = uci.get(this.config, section_id, 'type');
-
-	let node = E([
-		((readonly) => {
-			const buttonEl = E('button', {
-				title: _('Edit'),
-				class: 'cbi-button cbi-button-action',
-				disabled: (!!readonly || type === 'inline') || null,
-				click: ui.createHandlerFn(this, (section_type, section_id) => {
-					let path = encodeURIComponent(`${HM_DIR.replace(/^\//, '')}/${section_type}`);
-					return window.open(`${window.location.origin}/tinyfilemanager/index.php?p=${path}&view=${section_id}`, '_blank', 'noopener');
-				}, section_type, section_id)
-			}, [ _('🔗') ]);
-
-			return readonly ? E('span', { title: readonly }, [ buttonEl ]) : buttonEl;
-		})(this.hm_dislink)
-	]);
-
-	return node;
-}
-
 function handleGenKey(section_id, option) {
 	const type = this.section.getOption('type')?.formvalue(section_id);
 	const widget = L.bind(function(option) {
@@ -2194,6 +2192,7 @@ return baseclass.extend({
 	GenValue: CBIGenValue,
 	GenText: CBIGenText,
 	CopyValue: CBICopyValue,
+	ResBar: CBIResBar,
 	parseYaml: CBIparseYaml,
 	HandleImport: CBIHandleImport,
 
@@ -2223,9 +2222,6 @@ return baseclass.extend({
 	updateStatus,
 	getDashURL,
 	renderHy2Realm,
-	renderResDownload,
-	renderResQrcode,
-	renderResLink,
 	handleGenKey,
 	handleReload,
 	handleRemoveIdles,

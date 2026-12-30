@@ -2799,6 +2799,11 @@ return view.extend({
 		so.editable = true;
 		so.modalonly = false;
 
+		so = ss.option(form.DummyValue, '_qrcode');
+		so.cfgvalue = hm.renderResQrcode;
+		so.editable = true;
+		so.modalonly = false;
+
 		so = ss.option(form.DummyValue, '_link');
 		so.cfgvalue = hm.renderResLink;
 		so.readonly = features.has_luci_app_tinyfilemanager ? false : _('luci-app-tinyfilemanager is not installed, please install it first.');

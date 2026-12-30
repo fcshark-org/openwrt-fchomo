@@ -6,6 +6,7 @@
 'require rpc';
 'require uci';
 'require ui';
+'require uqr';
 'require validation';
 
 document.querySelector('head').appendChild(E('script', {
@@ -1567,6 +1568,77 @@ function renderResDownload(section_id) {
 	return node;
 }
 
+function renderResQrcode(section_id) {
+	const type = uci.get(this.config, section_id, 'type');
+	const url = uci.get(this.config, section_id, 'url');
+
+	// https://github.com/openwrt/luci/blob/ff50f328bfa7de48669c3605274138ad77923eb0/modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js#L32
+	function buildSVGQRCode(data, code, options, dummy=false) {
+		const opts = {
+			pixelSize: 4,
+			whiteColor: 'white',
+			blackColor: 'black',
+			ecc: 'M',
+			...options
+		};
+		const svg = uqr.renderSVG(data, opts);
+		if (dummy)
+			return svg;
+		else {
+			code.style.opacity = '';
+			dom.content(code, Object.assign(E(svg), { style: 'width:100%;height:auto' }));
+		}
+	}
+
+	let node = E([
+		E('button', {
+			class: 'cbi-button cbi-button-positive',
+			disabled: (type !== 'http') || null,
+			click: ui.createHandlerFn(this, (type, url) => {
+				if (type === 'http') {
+					return ui.showModal(_('QR Code'), [
+						// https://github.com/openwrt/luci/blob/ff50f328bfa7de48669c3605274138ad77923eb0/modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js#L1780
+						E('div', {
+							class: 'qr-code-display',
+							style: 'display:flex; flex-wrap:wrap; align-items:center; gap:.5em',
+						}, [
+							E('div', {
+								class: 'qr-code',
+								// any width and height should be ~360: enough for QR with K: field and High ECC.
+							}, [
+								// fill initial QR code
+								E(buildSVGQRCode(url, null, {ecc: 'Q'}, true))
+							]),
+							E('pre', {
+								class: 'wifi-qr-code-content',
+								style: 'flex:1; overflow:auto; word-break:break-all; ',
+								click: function(ev) {
+									const sel = window.getSelection();
+									const range = document.createRange();
+
+									range.selectNodeContents(ev.currentTarget);
+
+									sel.removeAllRanges();
+									sel.addRange(range);
+								}
+							}, [ url ])
+						]),
+						E('div', { class: 'right' }, [
+							E('button', {
+								class: 'btn cbi-button-action',
+								click: ui.hideModal
+							}, [ _('Complete') ])
+						])
+					]);
+				} else
+					return ui.addNotification(null, E('p', _('Unsupported type: %s').format(type)), 'error');
+			}, type, url)
+		}, [ _('📲') ])
+	]);
+
+	return node;
+}
+
 function renderResLink(section_id) {
 	const section_type = this.section.sectiontype;
 	const type = uci.get(this.config, section_id, 'type');
@@ -2151,6 +2223,7 @@ return baseclass.extend({
 	getDashURL,
 	renderHy2Realm,
 	renderResDownload,
+	renderResQrcode,
 	renderResLink,
 	handleGenKey,
 	handleReload,

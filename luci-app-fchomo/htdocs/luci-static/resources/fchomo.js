@@ -6,7 +6,7 @@
 'require rpc';
 'require uci';
 'require ui';
-'require uqr';
+let uqrPromise; function reqUqr() { return uqrPromise ??= L.require('uqr'); } // @less_25_12
 'require validation';
 
 document.querySelector('head').appendChild(E('script', {
@@ -826,7 +826,12 @@ const CBIResBar = form.DummyValue.extend(/** @lends hm.ResBar.prototype */ {
 		return this.renderResBar(section_id);
 	},
 
-	renderResBar(section_id) {
+	async renderResBar(section_id) {
+		let uqr;
+		try {
+			uqr = await reqUqr();
+		} catch {}
+
 		const section_type = this.sectiontype || this.section.sectiontype;
 		const type = uci.get(this.config, section_id, 'type');
 		const url = uci.get(this.config, section_id, 'url');
@@ -871,50 +876,54 @@ const CBIResBar = form.DummyValue.extend(/** @lends hm.ResBar.prototype */ {
 			}, [ _('🡇') ]), //🗘
 
 			// ResQrcode
-			E('button', {
-				title: _('Share to phone'),
-				class: 'cbi-button cbi-button-positive',
-				disabled: (type !== 'http') || null,
-				click: ui.createHandlerFn(this, (type, url) => {
-					if (type === 'http') {
-						return ui.showModal(_('QR Code'), [
-							// https://github.com/openwrt/luci/blob/ff50f328bfa7de48669c3605274138ad77923eb0/modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js#L1780
-							E('div', {
-								class: 'qr-code-display',
-								style: 'display:flex; flex-wrap:wrap; align-items:center; gap:.5em',
-							}, [
+			((readonly) => {
+				const buttonEl = E('button', {
+					title: _('Share to phone'),
+					class: 'cbi-button cbi-button-positive',
+					disabled: (!!readonly || type !== 'http') || null,
+					click: ui.createHandlerFn(this, (type, url) => {
+						if (type === 'http') {
+							return ui.showModal(_('QR Code'), [
+								// https://github.com/openwrt/luci/blob/ff50f328bfa7de48669c3605274138ad77923eb0/modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js#L1780
 								E('div', {
-									class: 'qr-code',
-									// any width and height should be ~360: enough for QR with K: field and High ECC.
+									class: 'qr-code-display',
+									style: 'display:flex; flex-wrap:wrap; align-items:center; gap:.5em',
 								}, [
-									// fill initial QR code
-									E(buildSVGQRCode(url, null, {ecc: 'Q'}, true))
+									E('div', {
+										class: 'qr-code',
+										// any width and height should be ~360: enough for QR with K: field and High ECC.
+									}, [
+										// fill initial QR code
+										E(buildSVGQRCode(url, null, {ecc: 'Q'}, true))
+									]),
+									E('pre', {
+										class: 'wifi-qr-code-content',
+										style: 'flex:1; overflow:auto; word-break:break-all; ',
+										click: function(ev) {
+											const sel = window.getSelection();
+											const range = document.createRange();
+
+											range.selectNodeContents(ev.currentTarget);
+
+											sel.removeAllRanges();
+											sel.addRange(range);
+										}
+									}, [ url ])
 								]),
-								E('pre', {
-									class: 'wifi-qr-code-content',
-									style: 'flex:1; overflow:auto; word-break:break-all; ',
-									click: function(ev) {
-										const sel = window.getSelection();
-										const range = document.createRange();
+								E('div', { class: 'right' }, [
+									E('button', {
+										class: 'btn cbi-button-action',
+										click: ui.hideModal
+									}, [ _('Complete') ])
+								])
+							]);
+						} else
+							return ui.addNotification(null, E('p', _('Unsupported type: %s').format(type)), 'error');
+					}, type, url)
+				}, [ _('📲') ]);
 
-										range.selectNodeContents(ev.currentTarget);
-
-										sel.removeAllRanges();
-										sel.addRange(range);
-									}
-								}, [ url ])
-							]),
-							E('div', { class: 'right' }, [
-								E('button', {
-									class: 'btn cbi-button-action',
-									click: ui.hideModal
-								}, [ _('Complete') ])
-							])
-						]);
-					} else
-						return ui.addNotification(null, E('p', _('Unsupported type: %s').format(type)), 'error');
-				}, type, url)
-			}, [ _('📲') ]),
+				return readonly ? E('span', { title: _('This feature requires OpenWrt 25.12 or later.') }, [ buttonEl ]) : buttonEl;
+			})(less_25_12),
 
 			// ResLink
 			((readonly) => {
